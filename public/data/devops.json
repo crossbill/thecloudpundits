@@ -1,50 +1,50 @@
 [
   {
-    "title": "Render alternatives in 2026: Railway, Fly.io, Cloud Run, Northflank and more",
-    "desc": "<p><em>Originally published on <a href=\"https://gregale.dev/articles/render-alternatives\" rel=\"noopener noreferrer\">gregale.dev</a>. I build",
-    "link": "https://dev.to/hpoyrazk/render-alternatives-in-2026-railway-flyio-cloud-run-northflank-and-more-21of",
+    "title": "CapLine Ultimate Engineering Suite: Six Independent Platforms for Modern Engineering Teams",
+    "desc": "<p>Most engineering teams end up with a patchwork of tools that don\u2019t integrate well. CapLine Ultimate Engineering Suite takes a different a",
+    "link": "https://dev.to/capcryo/capline-ultimate-engineering-suite-six-independent-platforms-for-modern-engineering-teams-1ll8",
     "topic": "general"
   },
   {
-    "title": "Three pushes in a row: what should your Salesforce CI do with the stale ones?",
-    "desc": "<p>Salesforce runs one deployment per org at a time, and a deployment with tests can take a long time. So what should your CI do when new co",
-    "link": "https://dev.to/diffbridge/three-pushes-in-a-row-what-should-your-salesforce-ci-do-with-the-stale-ones-37ig",
+    "title": "Replacing $49/mo Uptime SaaS with Pure Python: TLS/SSL Cert Expiry, SQLite WAL Incident Cooldowns, and Telegram/Discord Alerts",
+    "desc": "<p>Most indie hackers and small teams pay $29\u2013$79/month for uptime monitoring SaaS just to ping 10 endpoints, watch SSL certificate expirati",
+    "link": "https://dev.to/devboxzeroops/replacing-49mo-uptime-saas-with-pure-python-tlsssl-cert-expiry-sqlite-wal-incident-cooldowns-1g4p",
+    "topic": "secops"
+  },
+  {
+    "title": "El job que audita tus dependencias ten\u00eda permiso de escritura",
+    "desc": "<p>El job que audita tus dependencias ten\u00eda permiso de escritura</p>\n\n<h2>\n  \n  \n  El n\u00famero\n</h2>\n\n<p>49 hallazgos sobre 36 workflows le\u00eddo",
+    "link": "https://dev.to/alexisromtz7/el-job-que-audita-tus-dependencias-tenia-permiso-de-escritura-4na8",
     "topic": "general"
   },
   {
-    "title": "nginx TLS Backend Connections Burning CPU? Check Your Version",
-    "desc": "<p>Saw something odd on a canary last week. One nginx worker chewing 40% CPU while the upstream latency stayed flat. The backend wasn't slow",
-    "link": "https://dev.to/schiff_heimlich/nginx-tls-backend-connections-burning-cpu-check-your-version-2dfg",
+    "title": "AWS Neptune Graph Sessions: Scalable, Cost-Effective Graphs for AI Agents",
+    "desc": "<blockquote>\n<p>Originally published on <a href=\"https://pklavc.com/blog/en/tech/aws-neptune-graph-sessions-ai-agents/?utm_source=devto&utm_",
+    "link": "https://dev.to/pklavc/aws-neptune-graph-sessions-scalable-cost-effective-graphs-for-ai-agents-3iig",
+    "topic": "aws"
+  },
+  {
+    "title": "Persistent Docker Deployments on an Ubuntu VPS (Volumes, Traefik, Backups)",
+    "desc": "<p><strong>To keep Docker data across restarts and rebuilds, store it in named volumes or bind mounts, never only inside the container; then",
+    "link": "https://dev.to/flashrdp/persistent-docker-deployments-on-an-ubuntu-vps-volumes-traefik-backups-hmj",
+    "topic": "docker"
+  },
+  {
+    "title": "Un chatbot sobre Cassandra: el modelo sabe SQL, tu base no",
+    "desc": "<p>La demo de \"preg\u00fantale a tu base de datos en espa\u00f1ol\" se hace en una tarde. Le<br />\npasas el esquema a un modelo de lenguaje, le pides u",
+    "link": "https://dev.to/sebacor13/un-chatbot-sobre-cassandra-el-modelo-sabe-sql-tu-base-no-1j0p",
     "topic": "general"
   },
   {
-    "title": "Automating Ephemeral Hourly Cloud VPS Runners for CI/CD Pipelines",
-    "desc": "<p>Static build servers often sit 80% idle while accumulating stale Docker layers, leaked environment variables, and full monthly invoices. ",
-    "link": "https://dev.to/atieh_commercial_58e3f3d6/automating-ephemeral-hourly-cloud-vps-runners-for-cicd-pipelines-mdi",
+    "title": "Un chatbot sobre Couchbase: el campo que no existe no da error",
+    "desc": "<p>Cuando conectas un modelo de lenguaje a una base de datos, esperas que el<br />\nproblema sea la sintaxis: que el modelo escriba consultas",
+    "link": "https://dev.to/fernan101002/un-chatbot-sobre-couchbase-el-campo-que-no-existe-no-da-error-26lb",
     "topic": "general"
   },
   {
-    "title": "Building a Python Watchdog & Latency Monitor for MetaTrader 5 on Windows VPS",
-    "desc": "<p>Automated Expert Advisors depend on two invariants: the MetaTrader 5 client process (<code>terminal64.exe</code>) must remain resident in",
-    "link": "https://dev.to/atieh_commercial_58e3f3d6/building-a-python-watchdog-latency-monitor-for-metatrader-5-on-windows-vps-5bca",
-    "topic": "general"
-  },
-  {
-    "title": "We Checked 95 WordPress Agencies for xmlrpc.php, REST Users & debug.log \u2014 57.9% Had Live Exposures",
-    "desc": "<p>We recently ran a passive, read-only check across <strong>95 live WordPress and WooCommerce agency websites</strong> (standard HTTP probe",
-    "link": "https://dev.to/rares_corches_0967e149126/we-checked-95-wordpress-agencies-for-xmlrpcphp-rest-users-debuglog-579-had-live-exposures-j9n",
-    "topic": "general"
-  },
-  {
-    "title": "Tuning JVM G1GC Flags & DE-CIX Network Transit for High-Tickrate Game Servers",
-    "desc": "<p>Real-time sandbox game servers operate under a strict 50ms tick budget to maintain 20.0 ticks per second (TPS). Because core world tickin",
-    "link": "https://dev.to/atieh_commercial_58e3f3d6/tuning-jvm-g1gc-flags-de-cix-network-transit-for-high-tickrate-game-servers-5did",
-    "topic": "general"
-  },
-  {
-    "title": "Your cron job stopped running 3 weeks ago. Here's how to find out in 5 minutes instead.",
-    "desc": "<p>Cron has one failure mode that hurts more than any crash: <strong>it fails silently</strong>. The backup script exits 1, the server is re",
-    "link": "https://dev.to/q8mrelm/your-cron-job-stopped-running-3-weeks-ago-heres-how-to-find-out-in-5-minutes-instead-2bah",
+    "title": "Can you run LLM inference on spot GPUs safely?",
+    "desc": "<p>Yes for batch inference, and yes for online serving only if losing every spot replica at once still leaves you a working service. On Nodu",
+    "link": "https://dev.to/viswaretas_kotra/can-you-run-llm-inference-on-spot-gpus-safely-2afe",
     "topic": "general"
   }
 ]
