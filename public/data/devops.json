@@ -1,50 +1,50 @@
 [
   {
-    "title": "Platform Engineering vs DevOps vs SRE: What Actually Differs Day to Day",
-    "desc": "<p>Three job titles, one Kubernetes cluster and a lot of arguments about definitions. Ask five engineers what separates a DevOps engineer, a",
-    "link": "https://dev.to/bhavya_arora/platform-engineering-vs-devops-vs-sre-what-actually-differs-day-to-day-5g7o",
+    "title": "Cloudflare Challenge or Origin Outage? Read the Evidence Before Calling It",
+    "desc": "<p>A failed request behind Cloudflare can be easy to misread. A challenge page is generated at the edge, so seeing it does not prove that th",
+    "link": "https://dev.to/notabis-labs/cloudflare-challenge-or-origin-outage-read-the-evidence-before-calling-it-2fha",
     "topic": "general"
   },
   {
-    "title": "C\u00f3mo migrar Kubernetes on-premise a Amazon EKS: resumen de una gu\u00eda pr\u00e1ctica",
-    "desc": "<blockquote>\n<p>\ud83d\udcd8 Este post es un resumen. La gu\u00eda completa, con los 22 cap\u00edtulos, el c\u00f3digo de Terraform, los scripts, los runbooks y los 1",
-    "link": "https://dev.to/juanhcode/como-migrar-kubernetes-on-premise-a-amazon-eks-resumen-de-una-guia-practica-3f8",
-    "topic": "kubernetes"
-  },
-  {
-    "title": "The drain that hangs",
-    "desc": "<p>This story was written with the assistance of an AI writing program.</p>\n\n<p>A node drain hangs mid-upgrade. The pods refuse to leave. Is",
-    "link": "https://dev.to/adityagupta26/the-drain-that-hangs-38lh",
-    "topic": "general"
-  },
-  {
-    "title": "PostgreSQL DROP TABLE CASCADE: What It Drops, and What It Leaves Broken",
-    "desc": "<p><em>Disclosure: I build <a href=\"https://schemity.com\" rel=\"noopener noreferrer\">Schemity</a>, a desktop ERD tool - this post is from our",
-    "link": "https://dev.to/tbson87/postgresql-drop-table-cascade-what-it-drops-and-what-it-leaves-broken-91e",
-    "topic": "general"
-  },
-  {
-    "title": "MCP server allowlists in Claude Code, GitHub Copilot and Cursor",
-    "desc": "<p><em>Cross-posted from <a href=\"https://socketlist.com/?utm_source=devto&utm_medium=crosspost&utm_campaign=allowlist-guide\" rel=\"noopener ",
-    "link": "https://dev.to/socketlist/mcp-server-allowlists-in-claude-code-github-copilot-and-cursor-55lb",
+    "title": "Claude Sonnet 4.5 shuts down tomorrow: 3 checks for tonight",
+    "desc": "<p><strong>Don't wait: your Sonnet 4.5 calls fail tomorrow. 3 checks first.</strong> <code>claude-sonnet-4-5-20250929</code> shuts down on N",
+    "link": "https://dev.to/getversyka/claude-sonnet-45-shuts-down-tomorrow-3-checks-for-tonight-moa",
     "topic": "anthropic"
   },
   {
-    "title": "Running a 27B Local LLM on M4 Mac mini (16GB): +57.4% Speed & -90.1% Heap",
-    "desc": "<p>Cloud AI coding agents and automated daily pipelines burn through weekly quotas fast when every extraction and classification call goes t",
-    "link": "https://dev.to/autotoollab/running-a-27b-local-llm-on-m4-mac-mini-16gb-574-speed-901-heap-25kd",
+    "title": "How to shrink Docker's disk image on a Mac and get the space back",
+    "desc": "<p>On a Mac, Docker Desktop keeps every image, container, volume and build cache in one disk image, so macOS sees a single big file. To make",
+    "link": "https://dev.to/alicodesdev/how-to-shrink-dockers-disk-image-on-a-mac-and-get-the-space-back-53fm",
+    "topic": "docker"
+  },
+  {
+    "title": "Ramp Just Opened Early Access to Inspect \u2014 the AI Coding Agent Behind 74% of Its Merged PRs",
+    "desc": "<p>Ramp opened early access to Inspect today \u2014 its AI coding agent, the same tool Ramp says now touches nearly three-quarters of everything ",
+    "link": "https://dev.to/paullovelace/ramp-just-opened-early-access-to-inspect-the-ai-coding-agent-behind-74-of-its-merged-prs-3khf",
     "topic": "general"
   },
   {
-    "title": "I Front 14 LLM Providers With One Gateway - Here's the Health Probe That Keeps It Alive",
-    "desc": "<p><em>How to build an endpoint health monitor that catches dead AI endpoints before your users do.</em></p>\n\n\n\n\n<p>If you run anything seri",
-    "link": "https://dev.to/1715404020/i-front-14-llm-providers-with-one-gateway-heres-the-health-probe-that-keeps-it-alive-66f",
+    "title": "Gating Turnstile Purchase Requisitions on Scope Split and MEP Interface Completeness",
+    "desc": "<p>Hardware integration teams lose weeks of assembly time when ERP purchase requisitions release turnstile mechanism orders before mechanica",
+    "link": "https://dev.to/pechon_finzel_baf9cb04c5c/gating-turnstile-purchase-requisitions-on-scope-split-and-mep-interface-completeness-5egg",
     "topic": "general"
   },
   {
-    "title": "Your File Watcher Is Missing Events: Practical inotify on Linux",
-    "desc": "<p>A service watches <code>/srv/data/incoming</code>. It has worked for months. Then one night it stops reacting to new files, and nothing i",
-    "link": "https://dev.to/lyraalishaikh/your-file-watcher-is-missing-events-practical-inotify-on-linux-5bac",
+    "title": "Salesforce deployment failed with no errors? Where the result keeps them",
+    "desc": "<p>\"The deployment failed and there are no errors\" is a common complaint. It usually means the failure is in a part of the result that the t",
+    "link": "https://dev.to/diffbridge/salesforce-deployment-failed-with-no-errors-where-the-result-keeps-them-1af5",
+    "topic": "general"
+  },
+  {
+    "title": "Slack Alerts for the GitHub Events Attackers Leave Behind (Any Plan, One File)",
+    "desc": "<p>In March 2026, attackers with stolen credentials force-pushed 76 of the 77 version tags in <code>aquasecurity/trivy-action</code> to cred",
+    "link": "https://dev.to/saidulbadhon/slack-alerts-for-the-github-events-attackers-leave-behind-any-plan-one-file-1pk5",
+    "topic": "secops"
+  },
+  {
+    "title": "GitHub Actions notifications on your Android phone, and an alert when a schedule stops",
+    "desc": "<p>A failed workflow buzzes your phone with a link to the run. A scheduled workflow sends a silent heartbeat, so you also hear when it stops",
+    "link": "https://dev.to/anypush/github-actions-notifications-on-your-android-phone-and-an-alert-when-a-schedule-stops-5bp6",
     "topic": "general"
   }
 ]
