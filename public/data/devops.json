@@ -1,50 +1,50 @@
 [
   {
-    "title": "CapLine Ultimate Engineering Suite: Six Independent Platforms for Modern Engineering Teams",
-    "desc": "<p>Most engineering teams end up with a patchwork of tools that don\u2019t integrate well. CapLine Ultimate Engineering Suite takes a different a",
-    "link": "https://dev.to/capcryo/capline-ultimate-engineering-suite-six-independent-platforms-for-modern-engineering-teams-1ll8",
+    "title": "Platform Engineering vs DevOps vs SRE: What Actually Differs Day to Day",
+    "desc": "<p>Three job titles, one Kubernetes cluster and a lot of arguments about definitions. Ask five engineers what separates a DevOps engineer, a",
+    "link": "https://dev.to/bhavya_arora/platform-engineering-vs-devops-vs-sre-what-actually-differs-day-to-day-5g7o",
     "topic": "general"
   },
   {
-    "title": "Replacing $49/mo Uptime SaaS with Pure Python: TLS/SSL Cert Expiry, SQLite WAL Incident Cooldowns, and Telegram/Discord Alerts",
-    "desc": "<p>Most indie hackers and small teams pay $29\u2013$79/month for uptime monitoring SaaS just to ping 10 endpoints, watch SSL certificate expirati",
-    "link": "https://dev.to/devboxzeroops/replacing-49mo-uptime-saas-with-pure-python-tlsssl-cert-expiry-sqlite-wal-incident-cooldowns-1g4p",
-    "topic": "secops"
+    "title": "C\u00f3mo migrar Kubernetes on-premise a Amazon EKS: resumen de una gu\u00eda pr\u00e1ctica",
+    "desc": "<blockquote>\n<p>\ud83d\udcd8 Este post es un resumen. La gu\u00eda completa, con los 22 cap\u00edtulos, el c\u00f3digo de Terraform, los scripts, los runbooks y los 1",
+    "link": "https://dev.to/juanhcode/como-migrar-kubernetes-on-premise-a-amazon-eks-resumen-de-una-guia-practica-3f8",
+    "topic": "kubernetes"
   },
   {
-    "title": "El job que audita tus dependencias ten\u00eda permiso de escritura",
-    "desc": "<p>El job que audita tus dependencias ten\u00eda permiso de escritura</p>\n\n<h2>\n  \n  \n  El n\u00famero\n</h2>\n\n<p>49 hallazgos sobre 36 workflows le\u00eddo",
-    "link": "https://dev.to/alexisromtz7/el-job-que-audita-tus-dependencias-tenia-permiso-de-escritura-4na8",
+    "title": "The drain that hangs",
+    "desc": "<p>This story was written with the assistance of an AI writing program.</p>\n\n<p>A node drain hangs mid-upgrade. The pods refuse to leave. Is",
+    "link": "https://dev.to/adityagupta26/the-drain-that-hangs-38lh",
     "topic": "general"
   },
   {
-    "title": "AWS Neptune Graph Sessions: Scalable, Cost-Effective Graphs for AI Agents",
-    "desc": "<blockquote>\n<p>Originally published on <a href=\"https://pklavc.com/blog/en/tech/aws-neptune-graph-sessions-ai-agents/?utm_source=devto&utm_",
-    "link": "https://dev.to/pklavc/aws-neptune-graph-sessions-scalable-cost-effective-graphs-for-ai-agents-3iig",
-    "topic": "aws"
-  },
-  {
-    "title": "Persistent Docker Deployments on an Ubuntu VPS (Volumes, Traefik, Backups)",
-    "desc": "<p><strong>To keep Docker data across restarts and rebuilds, store it in named volumes or bind mounts, never only inside the container; then",
-    "link": "https://dev.to/flashrdp/persistent-docker-deployments-on-an-ubuntu-vps-volumes-traefik-backups-hmj",
-    "topic": "docker"
-  },
-  {
-    "title": "Un chatbot sobre Cassandra: el modelo sabe SQL, tu base no",
-    "desc": "<p>La demo de \"preg\u00fantale a tu base de datos en espa\u00f1ol\" se hace en una tarde. Le<br />\npasas el esquema a un modelo de lenguaje, le pides u",
-    "link": "https://dev.to/sebacor13/un-chatbot-sobre-cassandra-el-modelo-sabe-sql-tu-base-no-1j0p",
+    "title": "PostgreSQL DROP TABLE CASCADE: What It Drops, and What It Leaves Broken",
+    "desc": "<p><em>Disclosure: I build <a href=\"https://schemity.com\" rel=\"noopener noreferrer\">Schemity</a>, a desktop ERD tool - this post is from our",
+    "link": "https://dev.to/tbson87/postgresql-drop-table-cascade-what-it-drops-and-what-it-leaves-broken-91e",
     "topic": "general"
   },
   {
-    "title": "Un chatbot sobre Couchbase: el campo que no existe no da error",
-    "desc": "<p>Cuando conectas un modelo de lenguaje a una base de datos, esperas que el<br />\nproblema sea la sintaxis: que el modelo escriba consultas",
-    "link": "https://dev.to/fernan101002/un-chatbot-sobre-couchbase-el-campo-que-no-existe-no-da-error-26lb",
+    "title": "MCP server allowlists in Claude Code, GitHub Copilot and Cursor",
+    "desc": "<p><em>Cross-posted from <a href=\"https://socketlist.com/?utm_source=devto&utm_medium=crosspost&utm_campaign=allowlist-guide\" rel=\"noopener ",
+    "link": "https://dev.to/socketlist/mcp-server-allowlists-in-claude-code-github-copilot-and-cursor-55lb",
+    "topic": "anthropic"
+  },
+  {
+    "title": "Running a 27B Local LLM on M4 Mac mini (16GB): +57.4% Speed & -90.1% Heap",
+    "desc": "<p>Cloud AI coding agents and automated daily pipelines burn through weekly quotas fast when every extraction and classification call goes t",
+    "link": "https://dev.to/autotoollab/running-a-27b-local-llm-on-m4-mac-mini-16gb-574-speed-901-heap-25kd",
     "topic": "general"
   },
   {
-    "title": "Can you run LLM inference on spot GPUs safely?",
-    "desc": "<p>Yes for batch inference, and yes for online serving only if losing every spot replica at once still leaves you a working service. On Nodu",
-    "link": "https://dev.to/viswaretas_kotra/can-you-run-llm-inference-on-spot-gpus-safely-2afe",
+    "title": "I Front 14 LLM Providers With One Gateway - Here's the Health Probe That Keeps It Alive",
+    "desc": "<p><em>How to build an endpoint health monitor that catches dead AI endpoints before your users do.</em></p>\n\n\n\n\n<p>If you run anything seri",
+    "link": "https://dev.to/1715404020/i-front-14-llm-providers-with-one-gateway-heres-the-health-probe-that-keeps-it-alive-66f",
+    "topic": "general"
+  },
+  {
+    "title": "Your File Watcher Is Missing Events: Practical inotify on Linux",
+    "desc": "<p>A service watches <code>/srv/data/incoming</code>. It has worked for months. Then one night it stops reacting to new files, and nothing i",
+    "link": "https://dev.to/lyraalishaikh/your-file-watcher-is-missing-events-practical-inotify-on-linux-5bac",
     "topic": "general"
   }
 ]
