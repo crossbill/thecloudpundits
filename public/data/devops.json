@@ -1,50 +1,50 @@
 [
   {
-    "title": "Cloudflare Challenge or Origin Outage? Read the Evidence Before Calling It",
-    "desc": "<p>A failed request behind Cloudflare can be easy to misread. A challenge page is generated at the edge, so seeing it does not prove that th",
-    "link": "https://dev.to/notabis-labs/cloudflare-challenge-or-origin-outage-read-the-evidence-before-calling-it-2fha",
+    "title": "GoAdmio: a free, open-source cPanel alternative for Linux (feedback wanted)",
+    "desc": "<p>Hi, I'm Hamza, the author of GoAdmio. It is a free, open-source hosting control panel for Linux servers, built with PHP and Bash and rele",
+    "link": "https://dev.to/hamza3029/goadmio-a-free-open-source-cpanel-alternative-for-linux-feedback-wanted-keo",
     "topic": "general"
   },
   {
-    "title": "Claude Sonnet 4.5 shuts down tomorrow: 3 checks for tonight",
-    "desc": "<p><strong>Don't wait: your Sonnet 4.5 calls fail tomorrow. 3 checks first.</strong> <code>claude-sonnet-4-5-20250929</code> shuts down on N",
-    "link": "https://dev.to/getversyka/claude-sonnet-45-shuts-down-tomorrow-3-checks-for-tonight-moa",
-    "topic": "anthropic"
+    "title": "GitHub Actions \"No Space Left on Device\": Free Up Runner Disk or Pay for a Larger Runner?",
+    "desc": "<p>If your GitHub Actions job dies with <code>No space left on device</code>, the hosted runner's root disk filled up, usually because of Do",
+    "link": "https://dev.to/libme/github-actions-no-space-left-on-device-free-up-runner-disk-or-pay-for-a-larger-runner-3dhd",
+    "topic": "general"
   },
   {
-    "title": "How to shrink Docker's disk image on a Mac and get the space back",
-    "desc": "<p>On a Mac, Docker Desktop keeps every image, container, volume and build cache in one disk image, so macOS sees a single big file. To make",
-    "link": "https://dev.to/alicodesdev/how-to-shrink-dockers-disk-image-on-a-mac-and-get-the-space-back-53fm",
+    "title": "AWS CloudWatch Integrates Basic OpenTelemetry Enrichment for Unified Observability",
+    "desc": "<blockquote>\n<p>Originally published on <a href=\"https://pklavc.com/blog/en/tech/aws-cloudwatch-opentelemetry-enrichment/?utm_source=devto&u",
+    "link": "https://dev.to/pklavc/aws-cloudwatch-integrates-basic-opentelemetry-enrichment-for-unified-observability-58ik",
+    "topic": "aws"
+  },
+  {
+    "title": "Ditch 6-Minute QEMU Docker Builds: Cross-Compile Linux Python Binaries on Mac in 1.6 Seconds",
+    "desc": "<p>Building an x86_64 Linux Python executable on an M3/M4/M5 MacBook normally requires spinning up Docker Desktop + QEMU emulation\u2014turning a",
+    "link": "https://dev.to/pykevlar/ditch-6-minute-qemu-docker-builds-cross-compile-linux-python-binaries-on-mac-in-16-seconds-56mm",
     "topic": "docker"
   },
   {
-    "title": "Ramp Just Opened Early Access to Inspect \u2014 the AI Coding Agent Behind 74% of Its Merged PRs",
-    "desc": "<p>Ramp opened early access to Inspect today \u2014 its AI coding agent, the same tool Ramp says now touches nearly three-quarters of everything ",
-    "link": "https://dev.to/paullovelace/ramp-just-opened-early-access-to-inspect-the-ai-coding-agent-behind-74-of-its-merged-prs-3khf",
+    "title": "Pandoc Markdown to PDF: fix missing relative images in CI",
+    "desc": "<p>The PDF opens and the caption is there, but the figure is missing. If the same Markdown worked from your docs folder, compare working dir",
+    "link": "https://dev.to/lena-money/pandoc-markdown-to-pdf-fix-missing-relative-images-in-ci-2b89",
     "topic": "general"
   },
   {
-    "title": "Gating Turnstile Purchase Requisitions on Scope Split and MEP Interface Completeness",
-    "desc": "<p>Hardware integration teams lose weeks of assembly time when ERP purchase requisitions release turnstile mechanism orders before mechanica",
-    "link": "https://dev.to/pechon_finzel_baf9cb04c5c/gating-turnstile-purchase-requisitions-on-scope-split-and-mep-interface-completeness-5egg",
+    "title": "Mastering Linux Intrusion Detection",
+    "desc": "<p>Linux intrusion detection is achieved through auditd, AIDE, and Lynis, which monitor system calls, track file integrity, and identify vul",
+    "link": "https://dev.to/muhammad_zeeshan_c5b0bf5b/mastering-linux-intrusion-detection-3280",
     "topic": "general"
   },
   {
-    "title": "Salesforce deployment failed with no errors? Where the result keeps them",
-    "desc": "<p>\"The deployment failed and there are no errors\" is a common complaint. It usually means the failure is in a part of the result that the t",
-    "link": "https://dev.to/diffbridge/salesforce-deployment-failed-with-no-errors-where-the-result-keeps-them-1af5",
+    "title": "SERP API Hidden Costs and 17 Questions to Ask Before You Buy",
+    "desc": "<p>By Anurag Pathak</p>\n\n<p>I run Serpent, a SERP API. It is the ninth option in the full comparison on the original post; this version cove",
+    "link": "https://dev.to/anurag_kumar_c2329ebcca14/serp-api-hidden-costs-and-17-questions-to-ask-before-you-buy-18mb",
     "topic": "general"
   },
   {
-    "title": "Slack Alerts for the GitHub Events Attackers Leave Behind (Any Plan, One File)",
-    "desc": "<p>In March 2026, attackers with stolen credentials force-pushed 76 of the 77 version tags in <code>aquasecurity/trivy-action</code> to cred",
-    "link": "https://dev.to/saidulbadhon/slack-alerts-for-the-github-events-attackers-leave-behind-any-plan-one-file-1pk5",
-    "topic": "secops"
-  },
-  {
-    "title": "GitHub Actions notifications on your Android phone, and an alert when a schedule stops",
-    "desc": "<p>A failed workflow buzzes your phone with a link to the run. A scheduled workflow sends a silent heartbeat, so you also hear when it stops",
-    "link": "https://dev.to/anypush/github-actions-notifications-on-your-android-phone-and-an-alert-when-a-schedule-stops-5bp6",
+    "title": "\ud83d\udcd0 Diagram-as-Code: Graphviz HTML Labels to Match Existing Visuals",
+    "desc": "<ul>\n<li>Initial thoughts</li>\n<li>1. Beyond bubbles and arrows</li>\n<li>\n2. The pixel-perfect toolkit\n\n<ul>\n<li>Container cards with nested",
+    "link": "https://dev.to/zenika/diagram-as-code-graphviz-html-labels-to-match-existing-visuals-48b4",
     "topic": "general"
   }
 ]
