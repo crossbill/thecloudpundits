@@ -1,50 +1,50 @@
 [
   {
-    "title": "The Agent Containment Stack: Sandbox, Egress, Identity",
-    "desc": "<p><em>Originally published at <a href=\"https://webofmike.com/agent-containment-stack/\" rel=\"noopener noreferrer\">webofmike.com</a> on 2026-",
-    "link": "https://dev.to/webofmike/the-agent-containment-stack-sandbox-egress-identity-1aib",
-    "topic": "general"
-  },
-  {
-    "title": "What Is SPIFFE? SPIFFE IDs and SVIDs Explained",
-    "desc": "<p><em>Originally published at <a href=\"https://webofmike.com/spiffe-id-and-svid/\" rel=\"noopener noreferrer\">webofmike.com</a> on 2026-11-22",
-    "link": "https://dev.to/webofmike/what-is-spiffe-spiffe-ids-and-svids-explained-53e7",
-    "topic": "general"
-  },
-  {
-    "title": "Production Engineering Guide: Implementing Instant Postgres APIs & SDKs in Next.js",
-    "desc": "<h3>\n  \n  \n  The Shift Toward Instant Postgres Data Layers\n</h3>\n\n<p>In modern web engineering, writing boilerplate REST endpoints or custom",
-    "link": "https://dev.to/abinschandran/production-engineering-guide-implementing-instant-postgres-apis-sdks-in-nextjs-2gb0",
-    "topic": "general"
-  },
-  {
-    "title": "GitHub's Open Source License Compliance Is GA, and It Can Block Your Merges",
-    "desc": "<p><a href=\"https://mangodeveloper.com/articles/github-security-advisory-permissions-custom-repository-roles-ga\" rel=\"noopener noreferrer\">G",
-    "link": "https://dev.to/mango7777/githubs-open-source-license-compliance-is-ga-and-it-can-block-your-merges-6fd",
-    "topic": "general"
-  },
-  {
-    "title": "Why Most \"Reward\" GitHub Issues Pay $0 \u2014 And How to Filter Real Bounties With Python",
-    "desc": "<p>If you've ever spent a weekend fixing an open-source issue labeled <code>\ud83d\udcb0 Reward</code> or <code>bounty</code> only to realize there is ",
-    "link": "https://dev.to/anhdttlop9a8hue/why-most-reward-github-issues-pay-0-and-how-to-filter-real-bounties-with-python-4amk",
-    "topic": "general"
-  },
-  {
-    "title": "Host Key Verification Failed: Causes and Safe Fixes (2026)",
-    "desc": "<p>Your deploy job, <code>git pull</code> or <code>scp</code> stops with one line:<br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pr",
-    "link": "https://dev.to/masitings/host-key-verification-failed-causes-and-safe-fixes-2026-301k",
-    "topic": "general"
-  },
-  {
-    "title": "Build a Zero-Dependency Python Uptime & SSL Expiry Monitor (No Docker Needed)",
-    "desc": "<p>Most uptime monitoring setups either cost $15\u2013$30/month for a SaaS plan or require spinning up Docker + Redis + Postgres just to ping fiv",
-    "link": "https://dev.to/anhdttlop9a8hue/build-a-zero-dependency-python-uptime-ssl-expiry-monitor-no-docker-needed-3agh",
+    "title": "How to install RustFS (S3) with Docker and Caddy on a VPS",
+    "desc": "<p><strong>RustFS</strong> is an Amazon S3-compatible object storage server written in Rust under the Apache 2.0 license, with a built-in we",
+    "link": "https://dev.to/nuvits/how-to-install-rustfs-s3-with-docker-and-caddy-on-a-vps-5ahc",
     "topic": "docker"
   },
   {
-    "title": "Shipping a Commercial PySide6 or PyQt6 Desktop App? Why Anyone Can Unpack Your .exe in 5 Seconds",
-    "desc": "<p>Desktop Python frameworks like PySide6, PyQt6, and CustomTkinter let small teams build polished commercial software fast\u2014until your first",
-    "link": "https://dev.to/pykevlar/shipping-a-commercial-pyside6-or-pyqt6-desktop-app-why-anyone-can-unpack-your-exe-in-5-seconds-2ibl",
+    "title": "First steps to secure an Ubuntu 24.04 VPS",
+    "desc": "<p>Within minutes of bringing an <strong>Ubuntu 24.04 LTS VPS</strong> online with a public IPv4 address, automated scanners start trying pa",
+    "link": "https://dev.to/nuvits/first-steps-to-secure-an-ubuntu-2404-vps-3444",
+    "topic": "general"
+  },
+  {
+    "title": "Why pg_dump Alone Breaks Supabase Migrations: Roles, pg_cron, Storage Owners, and Vault",
+    "desc": "<p>On paper, moving a Supabase project between Supabase Cloud and a self-hosted VPS sounds like a one-liner:<br />\n</p>\n\n<div class=\"highlig",
+    "link": "https://dev.to/hoagminh/why-pgdump-alone-breaks-supabase-migrations-roles-pgcron-storage-owners-and-vault-1k3k",
+    "topic": "general"
+  },
+  {
+    "title": "HTTP 429 During Monitoring: Trace the Limit Before Changing Cadence",
+    "desc": "<p>An HTTP 429 tells you that the request was rate-limited. It does not identify the decision-maker by itself: the application, an API quota",
+    "link": "https://dev.to/notabis-labs/http-429-during-monitoring-trace-the-limit-before-changing-cadence-38jl",
+    "topic": "general"
+  },
+  {
+    "title": "Claude Sonnet 4.5 shuts down today. What a missed one looks like, and the 15-minute fix",
+    "desc": "<p><strong>Stop: your Claude Sonnet 4.5 ID fails today. Don't wait.</strong> <code>claude-sonnet-4-5-20250929</code> shuts down today, Novem",
+    "link": "https://dev.to/getversyka/claude-sonnet-45-shuts-down-today-what-a-missed-one-looks-like-and-the-15-minute-fix-1nle",
+    "topic": "anthropic"
+  },
+  {
+    "title": "gRPC Reflection Lockdown & Zero-Trust Redis/Valkey ACL Hardening for High-Throughput Backends",
+    "desc": "<p>High-throughput service meshes and in-memory caches frequently fail security audits for the same architectural reason: permissive default",
+    "link": "https://dev.to/karanyadav97/grpc-reflection-lockdown-zero-trust-redisvalkey-acl-hardening-for-high-throughput-backends-14bm",
+    "topic": "general"
+  },
+  {
+    "title": "Upskilling and Earning Technical Credentials While Relocating or Switching Careers",
+    "desc": "<p>Relocating to a new country, transitioning into a new industry, or rebuilding a technical career from scratch often means balancing immed",
+    "link": "https://dev.to/oliver9870/upskilling-and-earning-technical-credentials-while-relocating-or-switching-careers-16k3",
+    "topic": "general"
+  },
+  {
+    "title": "Del commit a producci\u00f3n: pruebas automatizadas con GitLab CI/CD, Playwright y despliegue gratis en Render",
+    "desc": "<p>\u00bfCu\u00e1ntas veces subiste un cambio \"peque\u00f1o\" y rompiste algo que ya funcionaba? La soluci\u00f3n no es probar a mano con m\u00e1s cuidado: es que <st",
+    "link": "https://dev.to/jhonyvargas/del-commit-a-produccion-pruebas-automatizadas-con-gitlab-cicd-playwright-y-despliegue-gratis-en-509m",
     "topic": "general"
   }
 ]
