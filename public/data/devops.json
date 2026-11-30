@@ -1,50 +1,50 @@
 [
   {
-    "title": "GoAdmio: a free, open-source cPanel alternative for Linux (feedback wanted)",
-    "desc": "<p>Hi, I'm Hamza, the author of GoAdmio. It is a free, open-source hosting control panel for Linux servers, built with PHP and Bash and rele",
-    "link": "https://dev.to/hamza3029/goadmio-a-free-open-source-cpanel-alternative-for-linux-feedback-wanted-keo",
+    "title": "The Agent Containment Stack: Sandbox, Egress, Identity",
+    "desc": "<p><em>Originally published at <a href=\"https://webofmike.com/agent-containment-stack/\" rel=\"noopener noreferrer\">webofmike.com</a> on 2026-",
+    "link": "https://dev.to/webofmike/the-agent-containment-stack-sandbox-egress-identity-1aib",
     "topic": "general"
   },
   {
-    "title": "GitHub Actions \"No Space Left on Device\": Free Up Runner Disk or Pay for a Larger Runner?",
-    "desc": "<p>If your GitHub Actions job dies with <code>No space left on device</code>, the hosted runner's root disk filled up, usually because of Do",
-    "link": "https://dev.to/libme/github-actions-no-space-left-on-device-free-up-runner-disk-or-pay-for-a-larger-runner-3dhd",
+    "title": "What Is SPIFFE? SPIFFE IDs and SVIDs Explained",
+    "desc": "<p><em>Originally published at <a href=\"https://webofmike.com/spiffe-id-and-svid/\" rel=\"noopener noreferrer\">webofmike.com</a> on 2026-11-22",
+    "link": "https://dev.to/webofmike/what-is-spiffe-spiffe-ids-and-svids-explained-53e7",
     "topic": "general"
   },
   {
-    "title": "AWS CloudWatch Integrates Basic OpenTelemetry Enrichment for Unified Observability",
-    "desc": "<blockquote>\n<p>Originally published on <a href=\"https://pklavc.com/blog/en/tech/aws-cloudwatch-opentelemetry-enrichment/?utm_source=devto&u",
-    "link": "https://dev.to/pklavc/aws-cloudwatch-integrates-basic-opentelemetry-enrichment-for-unified-observability-58ik",
-    "topic": "aws"
+    "title": "Production Engineering Guide: Implementing Instant Postgres APIs & SDKs in Next.js",
+    "desc": "<h3>\n  \n  \n  The Shift Toward Instant Postgres Data Layers\n</h3>\n\n<p>In modern web engineering, writing boilerplate REST endpoints or custom",
+    "link": "https://dev.to/abinschandran/production-engineering-guide-implementing-instant-postgres-apis-sdks-in-nextjs-2gb0",
+    "topic": "general"
   },
   {
-    "title": "Ditch 6-Minute QEMU Docker Builds: Cross-Compile Linux Python Binaries on Mac in 1.6 Seconds",
-    "desc": "<p>Building an x86_64 Linux Python executable on an M3/M4/M5 MacBook normally requires spinning up Docker Desktop + QEMU emulation\u2014turning a",
-    "link": "https://dev.to/pykevlar/ditch-6-minute-qemu-docker-builds-cross-compile-linux-python-binaries-on-mac-in-16-seconds-56mm",
+    "title": "GitHub's Open Source License Compliance Is GA, and It Can Block Your Merges",
+    "desc": "<p><a href=\"https://mangodeveloper.com/articles/github-security-advisory-permissions-custom-repository-roles-ga\" rel=\"noopener noreferrer\">G",
+    "link": "https://dev.to/mango7777/githubs-open-source-license-compliance-is-ga-and-it-can-block-your-merges-6fd",
+    "topic": "general"
+  },
+  {
+    "title": "Why Most \"Reward\" GitHub Issues Pay $0 \u2014 And How to Filter Real Bounties With Python",
+    "desc": "<p>If you've ever spent a weekend fixing an open-source issue labeled <code>\ud83d\udcb0 Reward</code> or <code>bounty</code> only to realize there is ",
+    "link": "https://dev.to/anhdttlop9a8hue/why-most-reward-github-issues-pay-0-and-how-to-filter-real-bounties-with-python-4amk",
+    "topic": "general"
+  },
+  {
+    "title": "Host Key Verification Failed: Causes and Safe Fixes (2026)",
+    "desc": "<p>Your deploy job, <code>git pull</code> or <code>scp</code> stops with one line:<br />\n</p>\n\n<div class=\"highlight js-code-highlight\">\n<pr",
+    "link": "https://dev.to/masitings/host-key-verification-failed-causes-and-safe-fixes-2026-301k",
+    "topic": "general"
+  },
+  {
+    "title": "Build a Zero-Dependency Python Uptime & SSL Expiry Monitor (No Docker Needed)",
+    "desc": "<p>Most uptime monitoring setups either cost $15\u2013$30/month for a SaaS plan or require spinning up Docker + Redis + Postgres just to ping fiv",
+    "link": "https://dev.to/anhdttlop9a8hue/build-a-zero-dependency-python-uptime-ssl-expiry-monitor-no-docker-needed-3agh",
     "topic": "docker"
   },
   {
-    "title": "Pandoc Markdown to PDF: fix missing relative images in CI",
-    "desc": "<p>The PDF opens and the caption is there, but the figure is missing. If the same Markdown worked from your docs folder, compare working dir",
-    "link": "https://dev.to/lena-money/pandoc-markdown-to-pdf-fix-missing-relative-images-in-ci-2b89",
-    "topic": "general"
-  },
-  {
-    "title": "Mastering Linux Intrusion Detection",
-    "desc": "<p>Linux intrusion detection is achieved through auditd, AIDE, and Lynis, which monitor system calls, track file integrity, and identify vul",
-    "link": "https://dev.to/muhammad_zeeshan_c5b0bf5b/mastering-linux-intrusion-detection-3280",
-    "topic": "general"
-  },
-  {
-    "title": "SERP API Hidden Costs and 17 Questions to Ask Before You Buy",
-    "desc": "<p>By Anurag Pathak</p>\n\n<p>I run Serpent, a SERP API. It is the ninth option in the full comparison on the original post; this version cove",
-    "link": "https://dev.to/anurag_kumar_c2329ebcca14/serp-api-hidden-costs-and-17-questions-to-ask-before-you-buy-18mb",
-    "topic": "general"
-  },
-  {
-    "title": "\ud83d\udcd0 Diagram-as-Code: Graphviz HTML Labels to Match Existing Visuals",
-    "desc": "<ul>\n<li>Initial thoughts</li>\n<li>1. Beyond bubbles and arrows</li>\n<li>\n2. The pixel-perfect toolkit\n\n<ul>\n<li>Container cards with nested",
-    "link": "https://dev.to/zenika/diagram-as-code-graphviz-html-labels-to-match-existing-visuals-48b4",
+    "title": "Shipping a Commercial PySide6 or PyQt6 Desktop App? Why Anyone Can Unpack Your .exe in 5 Seconds",
+    "desc": "<p>Desktop Python frameworks like PySide6, PyQt6, and CustomTkinter let small teams build polished commercial software fast\u2014until your first",
+    "link": "https://dev.to/pykevlar/shipping-a-commercial-pyside6-or-pyqt6-desktop-app-why-anyone-can-unpack-your-exe-in-5-seconds-2ibl",
     "topic": "general"
   }
 ]
