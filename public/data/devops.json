@@ -1,50 +1,50 @@
 [
   {
-    "title": "How to install RustFS (S3) with Docker and Caddy on a VPS",
-    "desc": "<p><strong>RustFS</strong> is an Amazon S3-compatible object storage server written in Rust under the Apache 2.0 license, with a built-in we",
-    "link": "https://dev.to/nuvits/how-to-install-rustfs-s3-with-docker-and-caddy-on-a-vps-5ahc",
-    "topic": "docker"
-  },
-  {
-    "title": "First steps to secure an Ubuntu 24.04 VPS",
-    "desc": "<p>Within minutes of bringing an <strong>Ubuntu 24.04 LTS VPS</strong> online with a public IPv4 address, automated scanners start trying pa",
-    "link": "https://dev.to/nuvits/first-steps-to-secure-an-ubuntu-2404-vps-3444",
+    "title": "Publish an AI-Built Website Through a Controlled Release Workflow",
+    "desc": "<p>Publish an AI-built website by validating the generated project, producing a reproducible production build, deploying it through an authe",
+    "link": "https://dev.to/yuan_leon_c6eefdcc3877be0/publish-an-ai-built-website-through-a-controlled-release-workflow-3m0a",
     "topic": "general"
   },
   {
-    "title": "Why pg_dump Alone Breaks Supabase Migrations: Roles, pg_cron, Storage Owners, and Vault",
-    "desc": "<p>On paper, moving a Supabase project between Supabase Cloud and a self-hosted VPS sounds like a one-liner:<br />\n</p>\n\n<div class=\"highlig",
-    "link": "https://dev.to/hoagminh/why-pgdump-alone-breaks-supabase-migrations-roles-pgcron-storage-owners-and-vault-1k3k",
+    "title": "Immutable Static Firmware Archives: Serving SHA-256 Checksums and USB Recovery Guides Offline",
+    "desc": "<p><strong><a href=\"https://nandai.org/download\" rel=\"noopener noreferrer\">Download Destiny 2.0 for Mac (Apple Silicon M1\u2013M4 \u00b7 271 MB \u00b7 Zero",
+    "link": "https://dev.to/karanyadav97/immutable-static-firmware-archives-serving-sha-256-checksums-and-usb-recovery-guides-offline-2afi",
     "topic": "general"
   },
   {
-    "title": "HTTP 429 During Monitoring: Trace the Limit Before Changing Cadence",
-    "desc": "<p>An HTTP 429 tells you that the request was rate-limited. It does not identify the decision-maker by itself: the application, an API quota",
-    "link": "https://dev.to/notabis-labs/http-429-during-monitoring-trace-the-limit-before-changing-cadence-38jl",
+    "title": "DigitalOcean Droplets vs. ENTRONYX Public Cloud: a list-price comparison (November 2026)",
+    "desc": "<p>This note compares published list prices for DigitalOcean Droplets and ENTRONYX CLOUD Public Cloud instances, with a focus on US regions ",
+    "link": "https://dev.to/entronyx/digitalocean-droplets-vs-entronyx-public-cloud-a-list-price-comparison-november-2026-43k",
     "topic": "general"
   },
   {
-    "title": "Claude Sonnet 4.5 shuts down today. What a missed one looks like, and the 15-minute fix",
-    "desc": "<p><strong>Stop: your Claude Sonnet 4.5 ID fails today. Don't wait.</strong> <code>claude-sonnet-4-5-20250929</code> shuts down today, Novem",
-    "link": "https://dev.to/getversyka/claude-sonnet-45-shuts-down-today-what-a-missed-one-looks-like-and-the-15-minute-fix-1nle",
-    "topic": "anthropic"
+    "title": "AWS EC2 M9gd instances with Graviton5 processors and Nitro Isolation Engine now available, supporting agentic AI and mat",
+    "desc": "<blockquote>\n<p>Originally published on <a href=\"https://pklavc.com/blog/en/tech/aws-ec2-m9gd-graviton5-nitro-isolation-engine-agentic-ai-se",
+    "link": "https://dev.to/pklavc/aws-ec2-m9gd-instances-with-graviton5-processors-and-nitro-isolation-engine-now-available-idh",
+    "topic": "aws"
   },
   {
-    "title": "gRPC Reflection Lockdown & Zero-Trust Redis/Valkey ACL Hardening for High-Throughput Backends",
-    "desc": "<p>High-throughput service meshes and in-memory caches frequently fail security audits for the same architectural reason: permissive default",
-    "link": "https://dev.to/karanyadav97/grpc-reflection-lockdown-zero-trust-redisvalkey-acl-hardening-for-high-throughput-backends-14bm",
+    "title": "Choosing On-Premises Ticket Management Software: A Practitioner\u2019s Guide",
+    "desc": "<p>Choosing on-premises ticket management software involves more than confirming that a product can run in your environment. You also need t",
+    "link": "https://dev.to/subramanyamc/choosing-on-premises-ticket-management-software-a-practitioners-guide-4m0d",
     "topic": "general"
   },
   {
-    "title": "Upskilling and Earning Technical Credentials While Relocating or Switching Careers",
-    "desc": "<p>Relocating to a new country, transitioning into a new industry, or rebuilding a technical career from scratch often means balancing immed",
-    "link": "https://dev.to/oliver9870/upskilling-and-earning-technical-credentials-while-relocating-or-switching-careers-16k3",
+    "title": "DDoS Protection Pricing in 2027: Billing Models and Hidden Costs",
+    "desc": "<h1>\n  \n  \n  DDoS Protection Pricing in 2027: Billing Models and Hidden Costs\n</h1>\n\n<p><em>Disclosure: I work at SkyCloud Computing (\u9a30\u96f2\u904b\u7b97).",
+    "link": "https://dev.to/skycloud_computing/ddos-protection-pricing-in-2027-billing-models-and-hidden-costs-13ej",
     "topic": "general"
   },
   {
-    "title": "Del commit a producci\u00f3n: pruebas automatizadas con GitLab CI/CD, Playwright y despliegue gratis en Render",
-    "desc": "<p>\u00bfCu\u00e1ntas veces subiste un cambio \"peque\u00f1o\" y rompiste algo que ya funcionaba? La soluci\u00f3n no es probar a mano con m\u00e1s cuidado: es que <st",
-    "link": "https://dev.to/jhonyvargas/del-commit-a-produccion-pruebas-automatizadas-con-gitlab-cicd-playwright-y-despliegue-gratis-en-509m",
+    "title": "Building vquery: how AI helped us secure ESXi",
+    "desc": "<p>In six weeks, one engineer working with an AI coding agent built vquery: agentless security for VMware ESXi and vCenter, now watching eve",
+    "link": "https://dev.to/daya_sankar_199320fda6882/building-vquery-how-ai-helped-us-secure-esxi-pck",
+    "topic": "general"
+  },
+  {
+    "title": "Autovacuum ran 443,863 times and cleaned nothing: orphan queries on a read replica",
+    "desc": "<p><em>Originally published at <a href=\"https://stebas.com/posts/vacuum-cannot-clean-xmin-pinned-by-replica/\" rel=\"noopener noreferrer\">steb",
+    "link": "https://dev.to/stebas/autovacuum-ran-443863-times-and-cleaned-nothing-orphan-queries-on-a-read-replica-5af6",
     "topic": "general"
   }
 ]

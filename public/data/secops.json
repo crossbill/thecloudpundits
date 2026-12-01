@@ -1,5 +1,23 @@
 [
   {
+    "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+    "desc": "<p>pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it.</p>\n<p>",
+    "link": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+    "topic": "general"
+  },
+  {
+    "title": "\u20184HTTP2SHELL\u2019 Cacti Vulnerability Exploited in Attacks",
+    "desc": "<p>The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server.</p>\n<p>The post <a href=\"https://www.sec",
+    "link": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+    "topic": "secops"
+  },
+  {
+    "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+    "desc": "<p>The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some ",
+    "link": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+    "topic": "secops"
+  },
+  {
     "title": "Quantum and Cybersecurity \u2013 Everything You Wanted to Know, but Were Afraid to Ask",
     "desc": "<p>Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today\u2019s encryption.</p>\n<p",
     "link": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
@@ -27,24 +45,6 @@
     "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
     "desc": "<p>Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment system",
     "link": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
-    "topic": "secops"
-  },
-  {
-    "title": "100,000 Potentially Impacted by Colorado Data Breach",
-    "desc": "<p>Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data.</p>\n<p>The post ",
-    "link": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
-    "topic": "secops"
-  },
-  {
-    "title": "Hex Package Manager Warns of Potential Data Breach",
-    "desc": "<p>A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads ",
-    "link": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
-    "topic": "secops"
-  },
-  {
-    "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
-    "desc": "<p>SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code.</p>\n<",
-    "link": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
     "topic": "secops"
   }
 ]
