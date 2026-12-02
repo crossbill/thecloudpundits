@@ -1,5 +1,17 @@
 [
   {
+    "title": "AWS builds for more ambitious agents",
+    "desc": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agen",
+    "link": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+    "topic": "aws"
+  },
+  {
+    "title": "AWS is making a higher standard of security possible",
+    "desc": "At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, a",
+    "link": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+    "topic": "aws"
+  },
+  {
     "title": "AWS builds new paths from idea to app for developers",
     "desc": "AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, s",
     "link": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
@@ -34,17 +46,5 @@
     "desc": "AWS Emulator is a free, open-source local emulator in Rust that lets developers test applications against nearly every AWS service on their ",
     "link": "https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator/",
     "topic": "aws"
-  },
-  {
-    "title": "AWS Weekly Roundup: AgentCore Runtime V2, Amazon DynamoDB bulk put items, and more (November 9, 2026)",
-    "desc": "Most of the cost of adopting something new isn\u2019t the new thing, it\u2019s the move. Moving a Hive table to Apache Iceberg has typically meant wee",
-    "link": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-agentcore-runtime-v2-amazon-dynamodb-bulk-put-items-and-more-november-9-2026/",
-    "topic": "aws"
-  },
-  {
-    "title": "Amazon S3 Tables now offer managed migration of Apache Hive tables to Apache Iceberg",
-    "desc": "You can now migrate existing Apache Hive datasets in Amazon S3 to fully managed Apache Iceberg tables in Amazon S3 Tables, with no pipelines",
-    "link": "https://aws.amazon.com/blogs/aws/amazon-s3-tables-now-offer-managed-migration-of-apache-hive-tables-to-apache-iceberg/",
-    "topic": "general"
   }
 ]

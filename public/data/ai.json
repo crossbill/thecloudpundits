@@ -1,15 +1,21 @@
 [
   {
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "desc": "",
+    "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "topic": "general"
+  },
+  {
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "desc": "",
+    "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "topic": "general"
+  },
+  {
     "title": "State of Open Source on Hugging Face: Fall 2026",
     "desc": "",
     "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
     "topic": "huggingface"
-  },
-  {
-    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-    "desc": "",
-    "link": "https://huggingface.co/blog/allenai/olmicro",
-    "topic": "general"
   },
   {
     "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
@@ -39,12 +45,6 @@
     "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
     "desc": "",
     "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "topic": "general"
-  },
-  {
-    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-    "desc": "",
-    "link": "https://huggingface.co/blog/training-swarms",
     "topic": "general"
   }
 ]

@@ -1,50 +1,50 @@
 [
   {
-    "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
-    "desc": "<p>pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it.</p>\n<p>",
-    "link": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+    "title": "easyDNS Data Breach Impacts Customer Information",
+    "desc": "<p>The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes.</p>\n<p>The post <a hr",
+    "link": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+    "topic": "secops"
+  },
+  {
+    "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+    "desc": "<p>It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks.</p>\n<p>The post <a h",
+    "link": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+    "topic": "secops"
+  },
+  {
+    "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+    "desc": "<p>The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign.</p>\n<p>The ",
+    "link": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+    "topic": "anthropic"
+  },
+  {
+    "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+    "desc": "<p>The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials.</p>\n<p>The post <a href=\"https",
+    "link": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
     "topic": "general"
   },
   {
-    "title": "\u20184HTTP2SHELL\u2019 Cacti Vulnerability Exploited in Attacks",
-    "desc": "<p>The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server.</p>\n<p>The post <a href=\"https://www.sec",
-    "link": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+    "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+    "desc": "<p>The Office of the Chief Information Officer said the activity was detected over the past several weeks.</p>\n<p>The post <a href=\"https://",
+    "link": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
     "topic": "secops"
   },
   {
-    "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
-    "desc": "<p>The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some ",
-    "link": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+    "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+    "desc": "<p>Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution.</",
+    "link": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
     "topic": "secops"
   },
   {
-    "title": "Quantum and Cybersecurity \u2013 Everything You Wanted to Know, but Were Afraid to Ask",
-    "desc": "<p>Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today\u2019s encryption.</p>\n<p",
-    "link": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
-    "topic": "secops"
-  },
-  {
-    "title": "Boston Scientific Data Breach Exposes 177,000 People",
-    "desc": "<p>The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. </p>\n<p>The post <a href=\"https://www.s",
-    "link": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
-    "topic": "secops"
-  },
-  {
-    "title": "UK\u2019s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
-    "desc": "<p>The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack.</p>\n<p>The post <a href=\"",
-    "link": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
-    "topic": "secops"
-  },
-  {
-    "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-    "desc": "<p>The incident is under investigation with the White House\u2019s National Security Council and Homeland Security Council.</p>\n<p>The post <a hr",
-    "link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+    "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+    "desc": "<p>Japan\u2019s largest power producer confirms hackers stole 400 records, potentially including email addresses and business partner information",
+    "link": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
     "topic": "general"
   },
   {
-    "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
-    "desc": "<p>Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment system",
-    "link": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
-    "topic": "secops"
+    "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+    "desc": "<p>Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standar",
+    "link": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+    "topic": "anthropic"
   }
 ]
