@@ -1,5 +1,11 @@
 [
   {
+    "title": "AWS helps agents do more with your data",
+    "desc": "New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AW",
+    "link": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+    "topic": "aws"
+  },
+  {
     "title": "AWS builds for more ambitious agents",
     "desc": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agen",
     "link": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
@@ -39,12 +45,6 @@
     "title": "AWS Weekly Roundup: AWS Nitro Sandboxes, AWS Emulator, and more (November 16, 2026)",
     "desc": "A second delivery of the same message can reveal more about an application than its happy-path demo. I like tools that make those cases easi",
     "link": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-nitro-sandboxes-aws-emulator-and-more-november-16-2026/",
-    "topic": "aws"
-  },
-  {
-    "title": "Test your applications against AWS locally with AWS Emulator",
-    "desc": "AWS Emulator is a free, open-source local emulator in Rust that lets developers test applications against nearly every AWS service on their ",
-    "link": "https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator/",
     "topic": "aws"
   }
 ]
