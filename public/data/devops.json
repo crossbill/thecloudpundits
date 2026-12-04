@@ -1,50 +1,50 @@
 [
   {
-    "title": "Is Your Cloud Infrastructure Secure? Unveiling Risks through Cloud Penetration Testing?",
-    "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cfor",
-    "link": "https://dev.to/sachin_kumar_df13d771f32b/is-your-cloud-infrastructure-secure-unveiling-risks-through-cloud-penetration-testing-30e",
+    "title": "Free tier, credits or trial? 63 AI agent sandboxes sorted by what \"free\" really means",
+    "desc": "<p>Almost every AI agent sandbox says \"start free\". That word hides three very different deals.</p>\n\n<p>We track 63 code sandboxes for AI ag",
+    "link": "https://dev.to/aisandboxhunt/free-tier-credits-or-trial-63-ai-agent-sandboxes-sorted-by-what-free-really-means-2n6e",
     "topic": "general"
   },
   {
-    "title": "One AI Platform for the Whole Company: Single Vendor, Multi-Model Workspace, Gateway, Cloud Catalogue or Build Your Own",
-    "desc": "<p><em>Originally published at <a href=\"https://ambrain.org/blog/multi-model-ai-platform-single-vendor-gateway-or-build/\" rel=\"noopener nore",
-    "link": "https://dev.to/ambrainorg/one-ai-platform-for-the-whole-company-single-vendor-multi-model-workspace-gateway-cloud-g3f",
+    "title": "The index was there, but Postgres could not use it: inside Hanko's November 30 slowdown",
+    "desc": "<p>At 13:58 UTC on Monday 30 November 2026, sign-in on Hanko Cloud started taking longer than usual. Registration slowed. Session validation",
+    "link": "https://dev.to/kashif_manzer/the-index-was-there-but-postgres-could-not-use-it-inside-hankos-november-30-slowdown-7k1",
     "topic": "general"
   },
   {
-    "title": "How to Get WordPress Update Notifications in Slack (Plugins, Themes and Core)",
-    "desc": "<p><em>Originally published on <a href=\"https://adityashah.blog/wordpress-update-notifications-slack/\" rel=\"noopener noreferrer\">adityashah.",
-    "link": "https://dev.to/ethicaladitya/how-to-get-wordpress-update-notifications-in-slack-plugins-themes-and-core-299j",
+    "title": "What Does a Modern QA Team Structure Look Like in 2026?",
+    "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https",
+    "link": "https://dev.to/benjohnson77/what-does-a-modern-qa-team-structure-look-like-in-2026-3jk8",
     "topic": "general"
   },
   {
-    "title": "Stolen Credentials, Trusted Emails and the Cost of a Breach",
-    "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cfor",
-    "link": "https://dev.to/anitha_sugumari_168f42f99/stolen-credentials-trusted-emails-and-the-cost-of-a-breach-32lo",
-    "topic": "secops"
-  },
-  {
-    "title": "How to Keep .env Secrets Safe From AI Coding Agents",
-    "desc": "<p><em>Originally published at <a href=\"https://muhammadmoiz.dev/blog/env-secrets-ai-coding-agents\" rel=\"noopener noreferrer\">muhammadmoiz.d",
-    "link": "https://dev.to/muhammadmoiz269/how-to-keep-env-secrets-safe-from-ai-coding-agents-2dfh",
+    "title": "Asahi Linux on M3 Is Ready for Serious Testing, Not Blind Production Rollouts",
+    "desc": "<h2>\n  \n  \n  TL;DR\n</h2>\n\n<ul>\n<li>Asahi Linux has merged official support for M3-series Macs into the installer, and the project says almos",
+    "link": "https://dev.to/neticslabs/asahi-linux-on-m3-is-ready-for-serious-testing-not-blind-production-rollouts-4kbd",
     "topic": "general"
   },
   {
-    "title": "Deploy Files Over SFTP Without Exposing Half-Written Configs",
-    "desc": "<p>Overwriting a live file directly with SFTP is risky. If the connection drops during an upload, the destination may already have been trun",
-    "link": "https://dev.to/__3381495fd2b/deploy-files-over-sftp-without-exposing-half-written-configs-b5i",
+    "title": "The bug in our secret scanner that canaries could not find",
+    "desc": "<p>Before any kit we sell is zipped, a gate scans it for the actual values of our own secrets. Every scan starts by planting canaries, one o",
+    "link": "https://dev.to/aipredictions_dev/the-bug-in-our-secret-scanner-that-canaries-could-not-find-1epa",
     "topic": "general"
   },
   {
-    "title": "Connect Your Local App to a Remote Docker Compose Database Over SSH",
-    "desc": "<p>A local development app sometimes needs data from a database running in a remote Docker Compose stack. Opening the database port to the i",
-    "link": "https://dev.to/__3381495fd2b/connect-your-local-app-to-a-remote-docker-compose-database-over-ssh-1gke",
-    "topic": "docker"
+    "title": "NetBSD 9.5 Closes the 9.x Branch: Plan the Migration Before the Pullups Stop",
+    "desc": "<h2>\n  \n  \n  TL;DR\n</h2>\n\n<ul>\n<li>NetBSD 9.5 is the fifth and final release from the NetBSD 9 stable branch. It brings a selected set of fi",
+    "link": "https://dev.to/neticslabs/netbsd-95-closes-the-9x-branch-plan-the-migration-before-the-pullups-stop-2nfl",
+    "topic": "general"
   },
   {
-    "title": "Resume Interrupted File Transfers with rsync over SSH",
-    "desc": "<p>A dropped SSH connection does not have to mean starting a large upload from zero. With <code>rsync</code> over SSH, you can retain a part",
-    "link": "https://dev.to/__3381495fd2b/resume-interrupted-file-transfers-with-rsync-over-ssh-nl9",
+    "title": "Linux Kernel Tuning for High-Performance Servers",
+    "desc": "<h1>\n  \n  \n  Linux Kernel Tuning for High-Performance Servers\n</h1>\n\n<p>The Linux kernel ships with safe defaults, not fast ones. The defaul",
+    "link": "https://dev.to/shuvo_h/linux-kernel-tuning-for-high-performance-servers-49e2",
+    "topic": "general"
+  },
+  {
+    "title": "My 4-Month-Old Site Passed VirusTotal (0/93) \u2014 But Was Silently Blocked as \"Gambling\" by Enterprise Firewalls",
+    "desc": "<p>When you launch a new site, it's easy to assume that if HTTPS works, Google Safe Browsing is green, and VirusTotal shows <code>0/93</code",
+    "link": "https://dev.to/canadareferralcodes/my-4-month-old-site-passed-virustotal-093-but-was-silently-blocked-as-gambling-by-enterprise-1p62",
     "topic": "general"
   }
 ]
