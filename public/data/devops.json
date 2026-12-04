@@ -1,50 +1,50 @@
 [
   {
-    "title": "Free tier, credits or trial? 63 AI agent sandboxes sorted by what \"free\" really means",
-    "desc": "<p>Almost every AI agent sandbox says \"start free\". That word hides three very different deals.</p>\n\n<p>We track 63 code sandboxes for AI ag",
-    "link": "https://dev.to/aisandboxhunt/free-tier-credits-or-trial-63-ai-agent-sandboxes-sorted-by-what-free-really-means-2n6e",
+    "title": "Argo CD 3.6: Server-Side Diff, the OTLP Rename and the End of 3.3 Support",
+    "desc": "<p><a href=\"https://mangodeveloper.com/articles/meta-kubernetes-gitops-argo-cd-kargo-ai-deployments-case-study\" rel=\"noopener noreferrer\">Ar",
+    "link": "https://dev.to/mango7777/argo-cd-36-server-side-diff-the-otlp-rename-and-the-end-of-33-support-5d26",
     "topic": "general"
   },
   {
-    "title": "The index was there, but Postgres could not use it: inside Hanko's November 30 slowdown",
-    "desc": "<p>At 13:58 UTC on Monday 30 November 2026, sign-in on Hanko Cloud started taking longer than usual. Registration slowed. Session validation",
-    "link": "https://dev.to/kashif_manzer/the-index-was-there-but-postgres-could-not-use-it-inside-hankos-november-30-slowdown-7k1",
+    "title": "A 10-minute AI coding agent permissions audit",
+    "desc": "<p><em>Originally published on <a href=\"https://agents.paxtechnologyservices.com/articles/ai-coding-agent-permissions-audit.html\" rel=\"noope",
+    "link": "https://dev.to/paxtechnologyservices/a-10-minute-ai-coding-agent-permissions-audit-1loc",
     "topic": "general"
   },
   {
-    "title": "What Does a Modern QA Team Structure Look Like in 2026?",
-    "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https",
-    "link": "https://dev.to/benjohnson77/what-does-a-modern-qa-team-structure-look-like-in-2026-3jk8",
+    "title": "Codex config.toml security settings explained: sandbox_mode, approval_policy and network access",
+    "desc": "<p><em>Originally published on <a href=\"https://agents.paxtechnologyservices.com/articles/codex-config-toml-security-settings.html\" rel=\"noo",
+    "link": "https://dev.to/paxtechnologyservices/codex-configtoml-security-settings-explained-sandboxmode-approvalpolicy-and-network-access-3ndk",
+    "topic": "secops"
+  },
+  {
+    "title": "An MCP server security checklist for Claude Code, Codex and Cursor",
+    "desc": "<p><em>Originally published on <a href=\"https://agents.paxtechnologyservices.com/articles/mcp-server-security-checklist.html\" rel=\"noopener ",
+    "link": "https://dev.to/paxtechnologyservices/an-mcp-server-security-checklist-for-claude-code-codex-and-cursor-2d10",
+    "topic": "anthropic"
+  },
+  {
+    "title": "Docker Host Security Guide",
+    "desc": "<p>Securing Docker hosts with Docker host security involves hardening the Docker daemon and enabling rootless mode to prevent unauthorized a",
+    "link": "https://dev.to/muhammad_zeeshan_c5b0bf5b/docker-host-security-guide-4d9k",
+    "topic": "docker"
+  },
+  {
+    "title": "I built a VPS hosting service that takes only crypto and asks for an email. Here is what I learned in 3 months",
+    "desc": "<p>In September I started buran.host, a small VPS hosting service. You sign up with an email, pay in USDT, and get a Linux server with root ",
+    "link": "https://dev.to/buranhost/i-built-a-vps-hosting-service-that-takes-only-crypto-and-asks-for-an-email-here-is-what-i-learned-1285",
     "topic": "general"
   },
   {
-    "title": "Asahi Linux on M3 Is Ready for Serious Testing, Not Blind Production Rollouts",
-    "desc": "<h2>\n  \n  \n  TL;DR\n</h2>\n\n<ul>\n<li>Asahi Linux has merged official support for M3-series Macs into the installer, and the project says almos",
-    "link": "https://dev.to/neticslabs/asahi-linux-on-m3-is-ready-for-serious-testing-not-blind-production-rollouts-4kbd",
+    "title": "Control Plane Commits to Post-Quantum Encryption: X25519MLKEM768 on Every Endpoint in the Next Few Weeks",
+    "desc": "<p>Encrypted traffic captured today can be decrypted tomorrow. That is the core of the \u201charvest now, decrypt later\u201d threat. An adversary doe",
+    "link": "https://dev.to/noahcontrolplane/control-plane-commits-to-post-quantum-encryption-x25519mlkem768-on-every-endpoint-in-the-next-few-5anm",
     "topic": "general"
   },
   {
-    "title": "The bug in our secret scanner that canaries could not find",
-    "desc": "<p>Before any kit we sell is zipped, a gate scans it for the actual values of our own secrets. Every scan starts by planting canaries, one o",
-    "link": "https://dev.to/aipredictions_dev/the-bug-in-our-secret-scanner-that-canaries-could-not-find-1epa",
-    "topic": "general"
-  },
-  {
-    "title": "NetBSD 9.5 Closes the 9.x Branch: Plan the Migration Before the Pullups Stop",
-    "desc": "<h2>\n  \n  \n  TL;DR\n</h2>\n\n<ul>\n<li>NetBSD 9.5 is the fifth and final release from the NetBSD 9 stable branch. It brings a selected set of fi",
-    "link": "https://dev.to/neticslabs/netbsd-95-closes-the-9x-branch-plan-the-migration-before-the-pullups-stop-2nfl",
-    "topic": "general"
-  },
-  {
-    "title": "Linux Kernel Tuning for High-Performance Servers",
-    "desc": "<h1>\n  \n  \n  Linux Kernel Tuning for High-Performance Servers\n</h1>\n\n<p>The Linux kernel ships with safe defaults, not fast ones. The defaul",
-    "link": "https://dev.to/shuvo_h/linux-kernel-tuning-for-high-performance-servers-49e2",
-    "topic": "general"
-  },
-  {
-    "title": "My 4-Month-Old Site Passed VirusTotal (0/93) \u2014 But Was Silently Blocked as \"Gambling\" by Enterprise Firewalls",
-    "desc": "<p>When you launch a new site, it's easy to assume that if HTTPS works, Google Safe Browsing is green, and VirusTotal shows <code>0/93</code",
-    "link": "https://dev.to/canadareferralcodes/my-4-month-old-site-passed-virustotal-093-but-was-silently-blocked-as-gambling-by-enterprise-1p62",
-    "topic": "general"
+    "title": "Stop Pasting Production Crontab Lines into Server-Side Debuggers (Plus flock, GitHub Actions, K8s & AWS EventBridge Exports)",
+    "desc": "<p>Even senior DevOps engineers still double-check <code>0 9 * * 1-5</code> or <code>*/15 * * * *</code> before pushing a production schedul",
+    "link": "https://dev.to/kitwharf/stop-pasting-production-crontab-lines-into-server-side-debuggers-plus-flock-github-actions-k8s--1p68",
+    "topic": "aws"
   }
 ]
