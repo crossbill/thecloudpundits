@@ -1,50 +1,50 @@
 [
   {
-    "title": "The Agent SDLC: A Demo Is Not a System",
-    "desc": "<blockquote>\n<p><strong>The Pain</strong>: The demo is impressive. Three months later, the team is still saying \u201cchange the prompt\u201d in a gro",
-    "link": "https://dev.to/weiwuji/the-agent-sdlc-a-demo-is-not-a-system-44li",
+    "title": "Vulnerability Remediation Needs Production Context, Not Another Bigger Scanner",
+    "desc": "<h2>\n  \n  \n  TL;DR\n</h2>\n\n<p>Cloudflare\u2019s early-access Vulnerability Discovery and Remediation service makes a useful argument: a vulnerabil",
+    "link": "https://dev.to/neticslabs/vulnerability-remediation-needs-production-context-not-another-bigger-scanner-201c",
+    "topic": "secops"
+  },
+  {
+    "title": "Your WAF Is Probably Blocking ChatGPT-User. Here's a CI Test That Catches It.",
+    "desc": "<p>Here's a failure that's very common and almost never noticed:</p>\n\n<ol>\n<li>The marketing team asks \"can ChatGPT and Perplexity cite our ",
+    "link": "https://dev.to/furqank729/your-waf-is-probably-blocking-chatgpt-user-heres-a-ci-test-that-catches-it-51m7",
+    "topic": "openai"
+  },
+  {
+    "title": "Your AI Agents Will Fail Before Your Browser Does: Preparing for the March 15, 2027, P-256 TLS Shift",
+    "desc": "<p>Chrome is not banning ECDSA. ECDSA is the signature scheme behind most certificates on the internet, and P-256 is its most common curve. ",
+    "link": "https://dev.to/phantom-byte/your-ai-agents-will-fail-before-your-browser-does-preparing-for-the-march-15-2027-p-256-tls-shift-2bde",
     "topic": "general"
   },
   {
-    "title": "*/5 the same syntax as a systemd timer?",
-    "desc": "<p>Search for <strong>is */5 the same syntax as a systemd timer</strong> and the answer is <strong>no</strong>.<br />\n</p>\n\n<div class=\"high",
-    "link": "https://dev.to/ameenusman/5-the-same-syntax-as-a-systemd-timer-554m",
+    "title": "Mailgun mail failing DMARC? Align DKIM and SPF to your domain",
+    "desc": "<p>Your app sends through Mailgun. The messages go out, and then a receiver reports an SPF, DKIM or DMARC failure.</p>\n\n<p>Mailgun sends fro",
+    "link": "https://dev.to/dnsplumber/mailgun-mail-failing-dmarc-align-dkim-and-spf-to-your-domain-2e94",
     "topic": "general"
   },
   {
-    "title": "Why Standard Python Obfuscators Break FastAPI & Pydantic v2 Type Annotations (And How AST Vaults Fix It)",
-    "desc": "<p>Try running a naive Python identifier obfuscator on a production FastAPI + Pydantic v2 + SQLAlchemy 2.0 codebase and your app won't even ",
-    "link": "https://dev.to/pykevlar/why-standard-python-obfuscators-break-fastapi-pydantic-v2-type-annotations-and-how-ast-vaults-253b",
+    "title": "Why Feature Flag Bills Track Replicas, Not Users",
+    "desc": "<p>One feature flag estate, fifteen services, three environments and four replicas per environment, costs $2,074.87 a month on LaunchDarkly ",
+    "link": "https://dev.to/_d9e0e8cf1d78750485f339/why-feature-flag-bills-track-replicas-not-users-18bn",
     "topic": "general"
   },
   {
-    "title": "Stuck rollouts: Kubernetes reports the stall",
-    "desc": "<p>This story was written with the assistance of an AI writing program.</p>\n\n<p>A slow rollout and a stalled one can look the same from <cod",
-    "link": "https://dev.to/adityagupta26/stuck-rollouts-kubernetes-reports-the-stall-meo",
-    "topic": "kubernetes"
+    "title": "AWS VPC Deep Dive: Subnets, NAT Gateways & Security Groups",
+    "desc": "<p>Every resource you run on AWS \u2014 an EC2 instance, a database, a load balancer \u2014 lives inside a Virtual Private Cloud. The VPC is your isol",
+    "link": "https://dev.to/shuvo_h/aws-vpc-deep-dive-subnets-nat-gateways-security-groups-59gm",
+    "topic": "aws"
   },
   {
-    "title": "Tests Are Your Agent's Eyes",
-    "desc": "<p>The agent said \"done.\" The tests disagreed.</p>\n\n<p>That's the moment that matters. Not the moment the agent stops typing \u2014 the moment so",
-    "link": "https://dev.to/htekdev/tests-are-your-agents-eyes-112e",
+    "title": "Your CI Doesn't Need a Model API Key Anymore (Mostly)",
+    "desc": "<h3>\n  \n  \n  Workload identity federation can replace stored model keys in GitHub Actions. How it works, the rule to get right, and a key au",
+    "link": "https://dev.to/redlex/your-ci-doesnt-need-a-model-api-key-anymore-mostly-4lii",
     "topic": "general"
   },
   {
-    "title": "What Does Docker Engine 29.9.3 Actually Fix on a Swarm Host?",
-    "desc": "<p>Patch notes for a Docker point release usually read like a list of other people's problems. This one is worth a slower read if you run Sw",
-    "link": "https://dev.to/mango7777/what-does-docker-engine-2993-actually-fix-on-a-swarm-host-3kbb",
-    "topic": "docker"
-  },
-  {
-    "title": "A stranger reran my 14-dataset log parser and got the same numbers \u2014 here is the receipt",
-    "desc": "<p>I ship an offline, non-LLM log parser. The claim I care about is narrow: on LogHub-2.0, 14 datasets, Content protocol, macro-averaged PA/",
-    "link": "https://dev.to/huchenyu/a-stranger-reran-my-14-dataset-log-parser-and-got-the-same-numbers-here-is-the-receipt-1cef",
-    "topic": "general"
-  },
-  {
-    "title": "The last two weeks of a custom software project decide whether it gets used",
-    "desc": "<p>Nobody remembers the demo. They remember whether the thing still worked three weeks after handover. And almost everything that determines",
-    "link": "https://dev.to/jacksoul_c3a27b9c8184/the-last-two-weeks-of-a-custom-software-project-decide-whether-it-gets-used-292l",
+    "title": "How to Self-Host Production ERPNext v16 on Hostinger KVM",
+    "desc": "<blockquote>\n<p>\ud83d\udca1 <em>Originally published on <a href=\"https://bijaktechnology.com/en/blog/cara-self-host-erpnext-v16-produksi-hostinger-vps",
+    "link": "https://dev.to/bijaktechnology/how-to-self-host-production-erpnext-v16-on-hostinger-kvm-38o6",
     "topic": "general"
   }
 ]
