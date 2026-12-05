@@ -1,50 +1,50 @@
 [
   {
-    "title": "Argo CD 3.6: Server-Side Diff, the OTLP Rename and the End of 3.3 Support",
-    "desc": "<p><a href=\"https://mangodeveloper.com/articles/meta-kubernetes-gitops-argo-cd-kargo-ai-deployments-case-study\" rel=\"noopener noreferrer\">Ar",
-    "link": "https://dev.to/mango7777/argo-cd-36-server-side-diff-the-otlp-rename-and-the-end-of-33-support-5d26",
+    "title": "The Agent SDLC: A Demo Is Not a System",
+    "desc": "<blockquote>\n<p><strong>The Pain</strong>: The demo is impressive. Three months later, the team is still saying \u201cchange the prompt\u201d in a gro",
+    "link": "https://dev.to/weiwuji/the-agent-sdlc-a-demo-is-not-a-system-44li",
     "topic": "general"
   },
   {
-    "title": "A 10-minute AI coding agent permissions audit",
-    "desc": "<p><em>Originally published on <a href=\"https://agents.paxtechnologyservices.com/articles/ai-coding-agent-permissions-audit.html\" rel=\"noope",
-    "link": "https://dev.to/paxtechnologyservices/a-10-minute-ai-coding-agent-permissions-audit-1loc",
+    "title": "*/5 the same syntax as a systemd timer?",
+    "desc": "<p>Search for <strong>is */5 the same syntax as a systemd timer</strong> and the answer is <strong>no</strong>.<br />\n</p>\n\n<div class=\"high",
+    "link": "https://dev.to/ameenusman/5-the-same-syntax-as-a-systemd-timer-554m",
     "topic": "general"
   },
   {
-    "title": "Codex config.toml security settings explained: sandbox_mode, approval_policy and network access",
-    "desc": "<p><em>Originally published on <a href=\"https://agents.paxtechnologyservices.com/articles/codex-config-toml-security-settings.html\" rel=\"noo",
-    "link": "https://dev.to/paxtechnologyservices/codex-configtoml-security-settings-explained-sandboxmode-approvalpolicy-and-network-access-3ndk",
-    "topic": "secops"
+    "title": "Why Standard Python Obfuscators Break FastAPI & Pydantic v2 Type Annotations (And How AST Vaults Fix It)",
+    "desc": "<p>Try running a naive Python identifier obfuscator on a production FastAPI + Pydantic v2 + SQLAlchemy 2.0 codebase and your app won't even ",
+    "link": "https://dev.to/pykevlar/why-standard-python-obfuscators-break-fastapi-pydantic-v2-type-annotations-and-how-ast-vaults-253b",
+    "topic": "general"
   },
   {
-    "title": "An MCP server security checklist for Claude Code, Codex and Cursor",
-    "desc": "<p><em>Originally published on <a href=\"https://agents.paxtechnologyservices.com/articles/mcp-server-security-checklist.html\" rel=\"noopener ",
-    "link": "https://dev.to/paxtechnologyservices/an-mcp-server-security-checklist-for-claude-code-codex-and-cursor-2d10",
-    "topic": "anthropic"
+    "title": "Stuck rollouts: Kubernetes reports the stall",
+    "desc": "<p>This story was written with the assistance of an AI writing program.</p>\n\n<p>A slow rollout and a stalled one can look the same from <cod",
+    "link": "https://dev.to/adityagupta26/stuck-rollouts-kubernetes-reports-the-stall-meo",
+    "topic": "kubernetes"
   },
   {
-    "title": "Docker Host Security Guide",
-    "desc": "<p>Securing Docker hosts with Docker host security involves hardening the Docker daemon and enabling rootless mode to prevent unauthorized a",
-    "link": "https://dev.to/muhammad_zeeshan_c5b0bf5b/docker-host-security-guide-4d9k",
+    "title": "Tests Are Your Agent's Eyes",
+    "desc": "<p>The agent said \"done.\" The tests disagreed.</p>\n\n<p>That's the moment that matters. Not the moment the agent stops typing \u2014 the moment so",
+    "link": "https://dev.to/htekdev/tests-are-your-agents-eyes-112e",
+    "topic": "general"
+  },
+  {
+    "title": "What Does Docker Engine 29.9.3 Actually Fix on a Swarm Host?",
+    "desc": "<p>Patch notes for a Docker point release usually read like a list of other people's problems. This one is worth a slower read if you run Sw",
+    "link": "https://dev.to/mango7777/what-does-docker-engine-2993-actually-fix-on-a-swarm-host-3kbb",
     "topic": "docker"
   },
   {
-    "title": "I built a VPS hosting service that takes only crypto and asks for an email. Here is what I learned in 3 months",
-    "desc": "<p>In September I started buran.host, a small VPS hosting service. You sign up with an email, pay in USDT, and get a Linux server with root ",
-    "link": "https://dev.to/buranhost/i-built-a-vps-hosting-service-that-takes-only-crypto-and-asks-for-an-email-here-is-what-i-learned-1285",
+    "title": "A stranger reran my 14-dataset log parser and got the same numbers \u2014 here is the receipt",
+    "desc": "<p>I ship an offline, non-LLM log parser. The claim I care about is narrow: on LogHub-2.0, 14 datasets, Content protocol, macro-averaged PA/",
+    "link": "https://dev.to/huchenyu/a-stranger-reran-my-14-dataset-log-parser-and-got-the-same-numbers-here-is-the-receipt-1cef",
     "topic": "general"
   },
   {
-    "title": "Control Plane Commits to Post-Quantum Encryption: X25519MLKEM768 on Every Endpoint in the Next Few Weeks",
-    "desc": "<p>Encrypted traffic captured today can be decrypted tomorrow. That is the core of the \u201charvest now, decrypt later\u201d threat. An adversary doe",
-    "link": "https://dev.to/noahcontrolplane/control-plane-commits-to-post-quantum-encryption-x25519mlkem768-on-every-endpoint-in-the-next-few-5anm",
+    "title": "The last two weeks of a custom software project decide whether it gets used",
+    "desc": "<p>Nobody remembers the demo. They remember whether the thing still worked three weeks after handover. And almost everything that determines",
+    "link": "https://dev.to/jacksoul_c3a27b9c8184/the-last-two-weeks-of-a-custom-software-project-decide-whether-it-gets-used-292l",
     "topic": "general"
-  },
-  {
-    "title": "Stop Pasting Production Crontab Lines into Server-Side Debuggers (Plus flock, GitHub Actions, K8s & AWS EventBridge Exports)",
-    "desc": "<p>Even senior DevOps engineers still double-check <code>0 9 * * 1-5</code> or <code>*/15 * * * *</code> before pushing a production schedul",
-    "link": "https://dev.to/kitwharf/stop-pasting-production-crontab-lines-into-server-side-debuggers-plus-flock-github-actions-k8s--1p68",
-    "topic": "aws"
   }
 ]
