@@ -1,50 +1,50 @@
 [
   {
-    "title": "Vulnerability Remediation Needs Production Context, Not Another Bigger Scanner",
-    "desc": "<h2>\n  \n  \n  TL;DR\n</h2>\n\n<p>Cloudflare\u2019s early-access Vulnerability Discovery and Remediation service makes a useful argument: a vulnerabil",
-    "link": "https://dev.to/neticslabs/vulnerability-remediation-needs-production-context-not-another-bigger-scanner-201c",
-    "topic": "secops"
-  },
-  {
-    "title": "Your WAF Is Probably Blocking ChatGPT-User. Here's a CI Test That Catches It.",
-    "desc": "<p>Here's a failure that's very common and almost never noticed:</p>\n\n<ol>\n<li>The marketing team asks \"can ChatGPT and Perplexity cite our ",
-    "link": "https://dev.to/furqank729/your-waf-is-probably-blocking-chatgpt-user-heres-a-ci-test-that-catches-it-51m7",
-    "topic": "openai"
-  },
-  {
-    "title": "Your AI Agents Will Fail Before Your Browser Does: Preparing for the March 15, 2027, P-256 TLS Shift",
-    "desc": "<p>Chrome is not banning ECDSA. ECDSA is the signature scheme behind most certificates on the internet, and P-256 is its most common curve. ",
-    "link": "https://dev.to/phantom-byte/your-ai-agents-will-fail-before-your-browser-does-preparing-for-the-march-15-2027-p-256-tls-shift-2bde",
+    "title": "Dependabot alerts in, fix PRs out: wiring GitHub's webhook to an AI coding agent",
+    "desc": "<p>Dependabot does the hard part of security work. It spots the vulnerable package, links the advisory and even tells you the first version ",
+    "link": "https://dev.to/agentrq/dependabot-alerts-in-fix-prs-out-wiring-githubs-webhook-to-an-ai-coding-agent-1k5a",
     "topic": "general"
   },
   {
-    "title": "Mailgun mail failing DMARC? Align DKIM and SPF to your domain",
-    "desc": "<p>Your app sends through Mailgun. The messages go out, and then a receiver reports an SPF, DKIM or DMARC failure.</p>\n\n<p>Mailgun sends fro",
-    "link": "https://dev.to/dnsplumber/mailgun-mail-failing-dmarc-align-dkim-and-spf-to-your-domain-2e94",
+    "title": "Mastering Ansible Server Operations",
+    "desc": "<ul>\n<li>name: Apply security patches\nhosts: all\nbecome: yes</li>\n</ul>\n\n<p>tasks:</p>\n\n<ul>\n<li><p>name: Update package cache<br />\napt:<br",
+    "link": "https://dev.to/muhammad_zeeshan_c5b0bf5b/mastering-ansible-server-operations-14p9",
     "topic": "general"
   },
   {
-    "title": "Why Feature Flag Bills Track Replicas, Not Users",
-    "desc": "<p>One feature flag estate, fifteen services, three environments and four replicas per environment, costs $2,074.87 a month on LaunchDarkly ",
-    "link": "https://dev.to/_d9e0e8cf1d78750485f339/why-feature-flag-bills-track-replicas-not-users-18bn",
+    "title": "Your HTTPS Stack Still Waits on Post-Quantum Crypto",
+    "desc": "<p>Recent testing of unreleased AI models surfaced weaknesses in classical cryptography that protects most of the internet. The weaknesses a",
+    "link": "https://dev.to/robust_true_try/your-https-stack-still-waits-on-post-quantum-crypto-1pc7",
     "topic": "general"
   },
   {
-    "title": "AWS VPC Deep Dive: Subnets, NAT Gateways & Security Groups",
-    "desc": "<p>Every resource you run on AWS \u2014 an EC2 instance, a database, a load balancer \u2014 lives inside a Virtual Private Cloud. The VPC is your isol",
-    "link": "https://dev.to/shuvo_h/aws-vpc-deep-dive-subnets-nat-gateways-security-groups-59gm",
-    "topic": "aws"
+    "title": "Vault-Based Secrets Management for Kubernetes",
+    "desc": "<p><strong>A Platform Engineering Project | Kubernetes | HashiCorp Vault | Vault Agent Injector</strong></p>\n\n\n\n\n<h2>\n  \n  \n  Table of Conte",
+    "link": "https://dev.to/jamiu_cloud/vault-based-secrets-management-for-kubernetes-14jd",
+    "topic": "kubernetes"
   },
   {
-    "title": "Your CI Doesn't Need a Model API Key Anymore (Mostly)",
-    "desc": "<h3>\n  \n  \n  Workload identity federation can replace stored model keys in GitHub Actions. How it works, the rule to get right, and a key au",
-    "link": "https://dev.to/redlex/your-ci-doesnt-need-a-model-api-key-anymore-mostly-4lii",
+    "title": "Telegram Mini App + TON Connect Webhook Perimeter: Reference Architecture & Pre-Audit Compliance Checklist",
+    "desc": "<p>Engineering teams building Telegram Mini Apps (TMAs), TON Connect payment flows, or automated DeFi telemetry services often discover comp",
+    "link": "https://dev.to/member_7c8c7e8d/telegram-mini-app-ton-connect-webhook-perimeter-reference-architecture-pre-audit-compliance-16cf",
     "topic": "general"
   },
   {
-    "title": "How to Self-Host Production ERPNext v16 on Hostinger KVM",
-    "desc": "<blockquote>\n<p>\ud83d\udca1 <em>Originally published on <a href=\"https://bijaktechnology.com/en/blog/cara-self-host-erpnext-v16-produksi-hostinger-vps",
-    "link": "https://dev.to/bijaktechnology/how-to-self-host-production-erpnext-v16-on-hostinger-kvm-38o6",
+    "title": "9 useful things you can run on a small VPS (with Docker Compose and Caddy)",
+    "desc": "<p>A small VPS with 1 GB of RAM is easy to underestimate. Most people rent one for a single site and leave it idle. But the same server can ",
+    "link": "https://dev.to/sauberr/9-useful-things-you-can-run-on-a-small-vps-with-docker-compose-and-caddy-4c2i",
+    "topic": "docker"
+  },
+  {
+    "title": "trap invalid opcode in libe_sqlite3.so: fixing Jellyfin",
+    "desc": "<p><em>Your Jellyfin box can keep serving your library: one ten-second check tells you whether its CPU is the reason Jellyfin dies a few min",
+    "link": "https://dev.to/vainamoinen/trap-invalid-opcode-in-libesqlite3so-fixing-jellyfin-2750",
+    "topic": "general"
+  },
+  {
+    "title": "Why You Shouldn't Upload Internal X.509 SSL Certs to Online Decoders (And How RFC 6125 Wildcard SAN Matching Works in Browser RAM)",
+    "desc": "<p>When an internal Kubernetes ingress, staging API, or private PKI certificate fails a TLS handshake, the fastest reflex is often to copy t",
+    "link": "https://dev.to/kitwharf/why-you-shouldnt-upload-internal-x509-ssl-certs-to-online-decoders-and-how-rfc-6125-wildcard-san-ne1",
     "topic": "general"
   }
 ]
