@@ -1,50 +1,50 @@
 [
   {
-    "title": "Dependabot alerts in, fix PRs out: wiring GitHub's webhook to an AI coding agent",
-    "desc": "<p>Dependabot does the hard part of security work. It spots the vulnerable package, links the advisory and even tells you the first version ",
-    "link": "https://dev.to/agentrq/dependabot-alerts-in-fix-prs-out-wiring-githubs-webhook-to-an-ai-coding-agent-1k5a",
+    "title": "Stop sharing .env files over Slack: a practical setup for small teams (and AI coding agents)",
+    "desc": "<p><em>Disclosure: I work on Envshed, one of the tools below. I tried to describe the others from their own pricing pages, and every price h",
+    "link": "https://dev.to/envshed/stop-sharing-env-files-over-slack-a-practical-setup-for-small-teams-and-ai-coding-agents-2pjf",
     "topic": "general"
   },
   {
-    "title": "Mastering Ansible Server Operations",
-    "desc": "<ul>\n<li>name: Apply security patches\nhosts: all\nbecome: yes</li>\n</ul>\n\n<p>tasks:</p>\n\n<ul>\n<li><p>name: Update package cache<br />\napt:<br",
-    "link": "https://dev.to/muhammad_zeeshan_c5b0bf5b/mastering-ansible-server-operations-14p9",
+    "title": "Designing multi-AZ block storage on AWS: write latency, IOPS, and failover for EBS multi-AZ volumes and FSx for ONTAP LUNs",
+    "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cfor",
+    "link": "https://dev.to/aws-builders/designing-multi-az-block-storage-on-aws-write-latency-iops-and-failover-for-ebs-multi-az-volumes-1do5",
+    "topic": "aws"
+  },
+  {
+    "title": "Hardening Nginx & Caddy Reverse Proxies in 2026: TLS 1.3, Strict CSP, COOP/CORP Isolation & Avoiding add_header Pitfalls",
+    "desc": "<p>Reverse proxies fail security audits in predictable ways. Usually it is not because someone forgot TLS\u2014it is because a single <code>add_h",
+    "link": "https://dev.to/woojinlim530/hardening-nginx-caddy-reverse-proxies-in-2026-tls-13-strict-csp-coopcorp-isolation--1j5i",
     "topic": "general"
   },
   {
-    "title": "Your HTTPS Stack Still Waits on Post-Quantum Crypto",
-    "desc": "<p>Recent testing of unreleased AI models surfaced weaknesses in classical cryptography that protects most of the internet. The weaknesses a",
-    "link": "https://dev.to/robust_true_try/your-https-stack-still-waits-on-post-quantum-crypto-1pc7",
+    "title": "How to Sell a Commercial Python CLI Tool With Offline Ed25519 & Hardware-Bound License Keys",
+    "desc": "<p>Python is the fastest language on earth for building high-value DevOps CLIs, security scanners, and data migration tools\u2014yet most develop",
+    "link": "https://dev.to/pykevlar/how-to-sell-a-commercial-python-cli-tool-with-offline-ed25519-hardware-bound-license-keys-2489",
     "topic": "general"
   },
   {
-    "title": "Vault-Based Secrets Management for Kubernetes",
-    "desc": "<p><strong>A Platform Engineering Project | Kubernetes | HashiCorp Vault | Vault Agent Injector</strong></p>\n\n\n\n\n<h2>\n  \n  \n  Table of Conte",
-    "link": "https://dev.to/jamiu_cloud/vault-based-secrets-management-for-kubernetes-14jd",
+    "title": "Advanced Kubernetes free course on damn.academy: from junior to middle+",
+    "desc": "<p><strong>Kubernetes Deep Dive</strong> takes Kubernetes apart from the inside. It starts with how the Linux kernel turns an ordinary proce",
+    "link": "https://dev.to/tym83/advanced-kubernetes-free-course-on-damnacademy-from-junior-to-middle-35me",
     "topic": "kubernetes"
   },
   {
-    "title": "Telegram Mini App + TON Connect Webhook Perimeter: Reference Architecture & Pre-Audit Compliance Checklist",
-    "desc": "<p>Engineering teams building Telegram Mini Apps (TMAs), TON Connect payment flows, or automated DeFi telemetry services often discover comp",
-    "link": "https://dev.to/member_7c8c7e8d/telegram-mini-app-ton-connect-webhook-perimeter-reference-architecture-pre-audit-compliance-16cf",
+    "title": "DevOps Engineer: a free, open-source program from zero to your first job",
+    "desc": "<p>We have published the DevOps Engineer program on <a href=\"https://damn.academy/\" rel=\"noopener noreferrer\">damn.academy</a>. It takes abo",
+    "link": "https://dev.to/tym83/devops-engineer-a-free-open-source-program-from-zero-to-your-first-job-3116",
     "topic": "general"
   },
   {
-    "title": "9 useful things you can run on a small VPS (with Docker Compose and Caddy)",
-    "desc": "<p>A small VPS with 1 GB of RAM is easy to underestimate. Most people rent one for a single site and leave it idle. But the same server can ",
-    "link": "https://dev.to/sauberr/9-useful-things-you-can-run-on-a-small-vps-with-docker-compose-and-caddy-4c2i",
-    "topic": "docker"
-  },
-  {
-    "title": "trap invalid opcode in libe_sqlite3.so: fixing Jellyfin",
-    "desc": "<p><em>Your Jellyfin box can keep serving your library: one ten-second check tells you whether its CPU is the reason Jellyfin dies a few min",
-    "link": "https://dev.to/vainamoinen/trap-invalid-opcode-in-libesqlite3so-fixing-jellyfin-2750",
+    "title": "HPA: CPU is a share of request",
+    "desc": "<p>This story was written with the assistance of an AI writing program.</p>\n\n<p>CPU-utilization targets need requests.</p>\n\n<p>Your pods are",
+    "link": "https://dev.to/adityagupta26/hpa-cpu-is-a-share-of-request-g3m",
     "topic": "general"
   },
   {
-    "title": "Why You Shouldn't Upload Internal X.509 SSL Certs to Online Decoders (And How RFC 6125 Wildcard SAN Matching Works in Browser RAM)",
-    "desc": "<p>When an internal Kubernetes ingress, staging API, or private PKI certificate fails a TLS handshake, the fastest reflex is often to copy t",
-    "link": "https://dev.to/kitwharf/why-you-shouldnt-upload-internal-x509-ssl-certs-to-online-decoders-and-how-rfc-6125-wildcard-san-ne1",
+    "title": "NVIDIA L4 24GB CUDA OOM Cliffs and the BF16 vs FP8 vs AWQ-INT4 Quantization Sweet-Spot",
+    "desc": "<p>Back-of-the-envelope VRAM math is the fastest way to ship an <code>OutOfMemoryError</code> to production.</p>\n\n<p>On paper, multiplying p",
+    "link": "https://dev.to/priceory/nvidia-l4-24gb-cuda-oom-cliffs-and-the-bf16-vs-fp8-vs-awq-int4-quantization-sweet-spot-i7o",
     "topic": "general"
   }
 ]
