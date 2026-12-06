@@ -1,50 +1,50 @@
 [
   {
-    "title": "Understanding Cloud Computing: A Beginner's Guide",
-    "desc": "<h4>\n  \n  \n  From streaming your favorite movies to running complex applications, cloud computing is everywhere. But how does it actually wo",
-    "link": "https://dev.to/nathancarrilho/understanding-cloud-computing-a-beginners-guide-5ejd",
+    "title": "Preview deploy diffs, SBOM changes and environment drift in CI",
+    "desc": "<p><em>Originally published on <a href=\"https://gregale.dev/articles/preview-deploy-diff-and-environment-drift\" rel=\"noopener noreferrer\">gr",
+    "link": "https://dev.to/hpoyrazk/preview-deploy-diffs-sbom-changes-and-environment-drift-in-ci-1ddm",
     "topic": "general"
   },
   {
-    "title": "Anthropic + OpenAI Cryptography Breakthrough: What It Means for AI Engineers",
-    "desc": "<h2>\n  \n  \n  1. What was released / announced\n</h2>\n\n<p>Anthropic and OpenAI just put out a joint statement announcing a <strong>new suite o",
-    "link": "https://dev.to/naveenmalothu/anthropic-openai-cryptography-breakthrough-what-it-means-for-ai-engineers-4lng",
-    "topic": "openai"
+    "title": "From Manual Server Maintenance to Automated Cloud Operations: A Practical Guide to AWS Systems Manager and Patch Manager",
+    "desc": "<h2>\n  \n  \n  1. Introduction\n</h2>\n\n<p>Managing cloud infrastructure goes beyond provisioning servers, configuring networks, and deploying a",
+    "link": "https://dev.to/duubemmm/from-manual-server-maintenance-to-automated-cloud-operations-a-practical-guide-to-aws-systems-e7a",
+    "topic": "aws"
   },
   {
-    "title": "Qwen4 shipped 35B parameters this week. I built a one-command check that your weights are byte-for-byte what the publisher published",
-    "desc": "<p>This week two open-weight releases landed at the same time: Qwen4-35B-A3B, and DeepSeek-V4.1-Flash at 748B parameters, a model its author",
-    "link": "https://dev.to/techdevfun/qwen4-shipped-35b-parameters-this-week-i-built-a-one-command-check-that-your-weights-are-4b25",
+    "title": "A green checkmark has a half-life.",
+    "desc": "<p><em>Originally published at <a href=\"https://nlqdb.com/blog/green-checkmark-has-a-half-life/?utm_source=devto\" rel=\"noopener noreferrer\">",
+    "link": "https://dev.to/omer_hochman/a-green-checkmark-has-a-half-life-2ia7",
     "topic": "general"
   },
   {
-    "title": "Proxy stopped working: find the cause in 60 seconds",
-    "desc": "<p><em>Originally published on <a href=\"https://proxymint.com/proxy-stopped-working/\" rel=\"noopener noreferrer\">proxymint</a>.</em></p>\n\n<p>",
-    "link": "https://dev.to/proxymint/proxy-stopped-working-find-the-cause-in-60-seconds-p6",
+    "title": "Why You Shouldn't Generate SSH Keys on a Remote Server (Plus Ed25519 vs RSA 4096 & Git Commit Signing)",
+    "desc": "<p>When you are on a locked-down Chromebook, a fresh Windows machine without Git Bash configured, or a corporate laptop without terminal acc",
+    "link": "https://dev.to/kitwharf/why-you-shouldnt-generate-ssh-keys-on-a-remote-server-plus-ed25519-vs-rsa-4096-git-commit-4pgl",
     "topic": "general"
   },
   {
-    "title": "Your coding agent's security hooks may not be running. Here's how to prove they are",
-    "desc": "<p>A few days ago I wrote about coding agents that refuse a prompt injection and never tell you. This is the same problem one layer down: th",
-    "link": "https://dev.to/mousap_ali_5fbb6ff0019df2/your-coding-agents-security-hooks-may-not-be-running-heres-how-to-prove-they-are-4671",
-    "topic": "secops"
-  },
-  {
-    "title": "Why Fintech Product Launches Fail Without a Repeatable Process",
-    "desc": "<p>Most fintech teams approach product launches like a sprint. The build is done, the QA is passed, the go-to-market plan is loaded, and the",
-    "link": "https://dev.to/shashwat_pant_fd0e88f819f/why-fintech-product-launches-fail-without-a-repeatable-process-25ld",
+    "title": "How to Change the Default User of an Imported WSL Distro",
+    "desc": "<p>An imported WSL distribution often starts every session as <code>root</code>. That is useful during a recovery, but it is a poor everyday",
+    "link": "https://dev.to/elizabeth_1/how-to-change-the-default-user-of-an-imported-wsl-distro-2if6",
     "topic": "general"
   },
   {
-    "title": "`npx quantized-uk`: local VRAM fit checks for open-weight LLMs",
-    "desc": "<h1>\n  \n  \n  <code>npx quantized-uk</code>: local VRAM fit checks for open-weight LLMs\n</h1>\n\n<p>I published a tiny CLI for the same questio",
-    "link": "https://dev.to/sheephess9527/npx-quantized-uk-local-vram-fit-checks-for-open-weight-llms-2n84",
+    "title": "Google Cloud Run vs Amazon ECS Express Mode vs Fly.io",
+    "desc": "<p>Google Cloud Run is the best choice for stateless containers with spiky traffic that should scale to zero. Amazon ECS Express Mode is the",
+    "link": "https://dev.to/david_roberts_56add5ffe37/google-cloud-run-vs-amazon-ecs-express-mode-vs-flyio-4jid",
+    "topic": "gcp"
+  },
+  {
+    "title": "Best Hosting Platforms For AI Agents And MCP Servers In 2027",
+    "desc": "<p>The best hosting platforms for AI agents and MCP servers in 2027 are Fly.io for agents that need their own persistent, isolated computer,",
+    "link": "https://dev.to/david_roberts_56add5ffe37/best-hosting-platforms-for-ai-agents-and-mcp-servers-in-2027-1o5",
     "topic": "general"
   },
   {
-    "title": "Keep an IMPOSSIBLE.md in Your Repo, and Watch Your Revert Rate",
-    "desc": "<p>On 2026-12-02, Addy Osmani published an essay on X called \"Your Ambition is your Agent's Bottleneck.\" His site says he spent more than 14",
-    "link": "https://dev.to/idaeoainews/keep-an-impossiblemd-in-your-repo-and-watch-your-revert-rate-18p9",
-    "topic": "general"
+    "title": "49 ways my unattended Claude Code agents failed in eight days, and the 12 rules they left",
+    "desc": "<p>From November 29 to December 6, I ran a small crew of Claude Code sessions with nobody watching: one orchestrator handing out work, sever",
+    "link": "https://dev.to/lightsoutkit/49-ways-my-unattended-claude-code-agents-failed-in-eight-days-and-the-12-rules-they-left-5a28",
+    "topic": "anthropic"
   }
 ]
