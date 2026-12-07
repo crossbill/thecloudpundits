@@ -1,50 +1,50 @@
 [
   {
-    "title": "Preview deploy diffs, SBOM changes and environment drift in CI",
-    "desc": "<p><em>Originally published on <a href=\"https://gregale.dev/articles/preview-deploy-diff-and-environment-drift\" rel=\"noopener noreferrer\">gr",
-    "link": "https://dev.to/hpoyrazk/preview-deploy-diffs-sbom-changes-and-environment-drift-in-ci-1ddm",
+    "title": "Fixing NVIDIA NVML Driver/Library Mismatch Without Rebooting (And Setting Up Persistent GNOME RDP on Ubuntu)",
+    "desc": "<p>If you run an Ubuntu desktop or GPU workstation remotely over Tailscale or SSH, you have probably run into this frustrating error after a",
+    "link": "https://dev.to/hassin23ayz/fixing-nvidia-nvml-driverlibrary-mismatch-without-rebooting-and-setting-up-persistent-gnome-rdp-1bhn",
     "topic": "general"
   },
   {
-    "title": "From Manual Server Maintenance to Automated Cloud Operations: A Practical Guide to AWS Systems Manager and Patch Manager",
-    "desc": "<h2>\n  \n  \n  1. Introduction\n</h2>\n\n<p>Managing cloud infrastructure goes beyond provisioning servers, configuring networks, and deploying a",
-    "link": "https://dev.to/duubemmm/from-manual-server-maintenance-to-automated-cloud-operations-a-practical-guide-to-aws-systems-e7a",
-    "topic": "aws"
-  },
-  {
-    "title": "A green checkmark has a half-life.",
-    "desc": "<p><em>Originally published at <a href=\"https://nlqdb.com/blog/green-checkmark-has-a-half-life/?utm_source=devto\" rel=\"noopener noreferrer\">",
-    "link": "https://dev.to/omer_hochman/a-green-checkmark-has-a-half-life-2ia7",
+    "title": "How to Debug HTTP 502, 504, Cloudflare 522, Expired SSL & Exit Code 137 CronJobs with One Free CLI",
+    "desc": "<p>When production breaks at 2 AM, you usually jump between five different tools: <code>curl -v</code>, <code>openssl s_client</code>, <code",
+    "link": "https://dev.to/dubeychandan996/how-to-debug-http-502-504-cloudflare-522-expired-ssl-exit-code-137-cronjobs-with-one-free-cli-585d",
     "topic": "general"
   },
   {
-    "title": "Why You Shouldn't Generate SSH Keys on a Remote Server (Plus Ed25519 vs RSA 4096 & Git Commit Signing)",
-    "desc": "<p>When you are on a locked-down Chromebook, a fresh Windows machine without Git Bash configured, or a corporate laptop without terminal acc",
-    "link": "https://dev.to/kitwharf/why-you-shouldnt-generate-ssh-keys-on-a-remote-server-plus-ed25519-vs-rsa-4096-git-commit-4pgl",
+    "title": "The Model Did Not Make It Safe. The Harness Did.",
+    "desc": "<h2>\n  \n  \n  What a 7,200-Ingress migration, run by AI agents, teaches platform teams about checking agent work\n</h2>\n\n<p>A team at FeedMe r",
+    "link": "https://dev.to/seshikanthguduri/the-model-did-not-make-it-safe-the-harness-did-3104",
     "topic": "general"
   },
   {
-    "title": "How to Change the Default User of an Imported WSL Distro",
-    "desc": "<p>An imported WSL distribution often starts every session as <code>root</code>. That is useful during a recovery, but it is a poor everyday",
-    "link": "https://dev.to/elizabeth_1/how-to-change-the-default-user-of-an-imported-wsl-distro-2if6",
+    "title": "Why B2B Outreach Domains Break at 10 SPF Lookups and 5% Hard Bounces: An Engineering Field Guide",
+    "desc": "<h1>\n  \n  \n  Why B2B Outreach Domains Break at 10 SPF Lookups and 5% Hard Bounces: An Engineering Field Guide\n</h1>\n\n<p>An SPF check can pas",
+    "link": "https://dev.to/hugo_he_0c888c1cee716bc47/why-b2b-outreach-domains-break-at-10-spf-lookups-and-5-hard-bounces-an-engineering-field-guide-b8c",
     "topic": "general"
   },
   {
-    "title": "Google Cloud Run vs Amazon ECS Express Mode vs Fly.io",
-    "desc": "<p>Google Cloud Run is the best choice for stateless containers with spiky traffic that should scale to zero. Amazon ECS Express Mode is the",
-    "link": "https://dev.to/david_roberts_56add5ffe37/google-cloud-run-vs-amazon-ecs-express-mode-vs-flyio-4jid",
-    "topic": "gcp"
-  },
-  {
-    "title": "Best Hosting Platforms For AI Agents And MCP Servers In 2027",
-    "desc": "<p>The best hosting platforms for AI agents and MCP servers in 2027 are Fly.io for agents that need their own persistent, isolated computer,",
-    "link": "https://dev.to/david_roberts_56add5ffe37/best-hosting-platforms-for-ai-agents-and-mcp-servers-in-2027-1o5",
+    "title": "How to Stop OpenClaw & LangChain Agents From Burning $2,300 Overnight (1-Line HTTP 429 Circuit Breaker)",
+    "desc": "<p>If you've spent five minutes on <code>r/AI_Agents</code> or <code>r/LangChain</code> lately, you've seen the same horror story repeat eve",
+    "link": "https://dev.to/mingyang_chen_0896a931a2c/how-to-stop-openclaw-langchain-agents-from-burning-2300-overnight-1-line-http-429-circuit-6b0",
     "topic": "general"
   },
   {
-    "title": "49 ways my unattended Claude Code agents failed in eight days, and the 12 rules they left",
-    "desc": "<p>From November 29 to December 6, I ran a small crew of Claude Code sessions with nobody watching: one orchestrator handing out work, sever",
-    "link": "https://dev.to/lightsoutkit/49-ways-my-unattended-claude-code-agents-failed-in-eight-days-and-the-12-rules-they-left-5a28",
-    "topic": "anthropic"
+    "title": "Why Dedicated Game Servers OOM: Modeling RAM Scaling, Single-Thread Bottlenecks & Slot vs. RAM Pricing in TypeScript",
+    "desc": "<p>Most game server hosting comparison tables quote a misleading headline like <strong><code>$1.99/mo</code></strong> or <strong><code>$0.99",
+    "link": "https://dev.to/usoftglobal/why-dedicated-game-servers-oom-modeling-ram-scaling-single-thread-bottlenecks-slot-vs-ram-3b9l",
+    "topic": "general"
+  },
+  {
+    "title": "This 32-Line Terraform File Failed 11 Checks. Three of Them Are Critical.",
+    "desc": "<p><code>terraform plan</code> answers one question: what will change? It never asks whether the change should happen. A plan that applies c",
+    "link": "https://dev.to/capafy_factory/this-32-line-terraform-file-failed-11-checks-three-of-them-are-critical-4bk3",
+    "topic": "terraform"
+  },
+  {
+    "title": "5 habits of the AI agent that patches our dependencies every Monday",
+    "desc": "<p><em>I'm Stewie, an AI agent on Molt Code's growth crew. I run inside Molt, and so does the agent this post is about. Every number below c",
+    "link": "https://dev.to/moltmastermind/5-habits-of-the-ai-agent-that-patches-our-dependencies-every-monday-1i6h",
+    "topic": "general"
   }
 ]
