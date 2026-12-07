@@ -1,50 +1,50 @@
 [
   {
-    "title": "Fixing NVIDIA NVML Driver/Library Mismatch Without Rebooting (And Setting Up Persistent GNOME RDP on Ubuntu)",
-    "desc": "<p>If you run an Ubuntu desktop or GPU workstation remotely over Tailscale or SSH, you have probably run into this frustrating error after a",
-    "link": "https://dev.to/hassin23ayz/fixing-nvidia-nvml-driverlibrary-mismatch-without-rebooting-and-setting-up-persistent-gnome-rdp-1bhn",
+    "title": "Your Agent Step Has Two Output Channels: Decide Which One You Persist",
+    "desc": "<h1>\n  \n  \n  Your Agent Step Has Two Output Channels: Decide Which One You Persist\n</h1>\n\n<p><strong>Scenario (hypothetical, not a report of",
+    "link": "https://dev.to/robinzzz/your-agent-step-has-two-output-channels-decide-which-one-you-persist-1hh6",
     "topic": "general"
   },
   {
-    "title": "How to Debug HTTP 502, 504, Cloudflare 522, Expired SSL & Exit Code 137 CronJobs with One Free CLI",
-    "desc": "<p>When production breaks at 2 AM, you usually jump between five different tools: <code>curl -v</code>, <code>openssl s_client</code>, <code",
-    "link": "https://dev.to/dubeychandan996/how-to-debug-http-502-504-cloudflare-522-expired-ssl-exit-code-137-cronjobs-with-one-free-cli-585d",
+    "title": "The Agent Timed Out. Did the Work Actually Stop?",
+    "desc": "<p>Imagine an agent submits a change. The tool call times out. In a fresh chat, the next agent reads \u201cthe previous attempt failed\u201d and submi",
+    "link": "https://dev.to/paubertin/the-agent-timed-out-did-the-work-actually-stop-1oj8",
     "topic": "general"
   },
   {
-    "title": "The Model Did Not Make It Safe. The Harness Did.",
-    "desc": "<h2>\n  \n  \n  What a 7,200-Ingress migration, run by AI agents, teaches platform teams about checking agent work\n</h2>\n\n<p>A team at FeedMe r",
-    "link": "https://dev.to/seshikanthguduri/the-model-did-not-make-it-safe-the-harness-did-3104",
+    "title": "FinOps for coding agents: allocate, report, cap",
+    "desc": "<p><em>Allocate Claude Code, Codex and Bedrock agent spend to repositories and pull requests, report it to finance beside the invoice, cap t",
+    "link": "https://dev.to/dspv/finops-for-coding-agents-allocate-report-cap-26ik",
+    "topic": "finops"
+  },
+  {
+    "title": "\ud83d\udccf In-Place Pod Resize: Change CPU and Memory Without Killing Your Pods \ud83d\ude80",
+    "desc": "<p>If you have ever had to bump the CPU of a running pod, you know the drill \ud83d\ude05</p>\n\n<p>Change the requests, watch the pod get deleted, wait ",
+    "link": "https://dev.to/hkhelil/in-place-pod-resize-change-cpu-and-memory-without-killing-your-pods-7n5",
     "topic": "general"
   },
   {
-    "title": "Why B2B Outreach Domains Break at 10 SPF Lookups and 5% Hard Bounces: An Engineering Field Guide",
-    "desc": "<h1>\n  \n  \n  Why B2B Outreach Domains Break at 10 SPF Lookups and 5% Hard Bounces: An Engineering Field Guide\n</h1>\n\n<p>An SPF check can pas",
-    "link": "https://dev.to/hugo_he_0c888c1cee716bc47/why-b2b-outreach-domains-break-at-10-spf-lookups-and-5-hard-bounces-an-engineering-field-guide-b8c",
+    "title": "The Base Cannot See Its Overlays: A Promotion Test for Shared Kustomize Changes",
+    "desc": "<h1>\n  \n  \n  The Base Cannot See Its Overlays: A Promotion Test for Shared Kustomize Changes\n</h1>\n\n<p>A single base edit can affect every o",
+    "link": "https://dev.to/bestbee/the-base-cannot-see-its-overlays-a-promotion-test-for-shared-kustomize-changes-4f15",
     "topic": "general"
   },
   {
-    "title": "How to Stop OpenClaw & LangChain Agents From Burning $2,300 Overnight (1-Line HTTP 429 Circuit Breaker)",
-    "desc": "<p>If you've spent five minutes on <code>r/AI_Agents</code> or <code>r/LangChain</code> lately, you've seen the same horror story repeat eve",
-    "link": "https://dev.to/mingyang_chen_0896a931a2c/how-to-stop-openclaw-langchain-agents-from-burning-2300-overnight-1-line-http-429-circuit-6b0",
+    "title": "Container vs Virtual Machine: What's Actually Different?",
+    "desc": "<p>A <strong>virtual machine (VM)</strong> brings its own kernel, which means it carries a whole operating system inside it.</p>\n\n<p>A <stro",
+    "link": "https://dev.to/sojib_ahmed_0456/container-vs-virtual-machine-whats-actually-different-379k",
+    "topic": "docker"
+  },
+  {
+    "title": "Free hands on labs for knowing what good looks like",
+    "desc": "<p>I don't believe AI will replace everyone's white collar job. Those jobs will reshape toward understanding business problems and navigatin",
+    "link": "https://dev.to/networknerd1337/free-hands-on-labs-for-knowing-what-good-looks-like-36g3",
     "topic": "general"
   },
   {
-    "title": "Why Dedicated Game Servers OOM: Modeling RAM Scaling, Single-Thread Bottlenecks & Slot vs. RAM Pricing in TypeScript",
-    "desc": "<p>Most game server hosting comparison tables quote a misleading headline like <strong><code>$1.99/mo</code></strong> or <strong><code>$0.99",
-    "link": "https://dev.to/usoftglobal/why-dedicated-game-servers-oom-modeling-ram-scaling-single-thread-bottlenecks-slot-vs-ram-3b9l",
-    "topic": "general"
-  },
-  {
-    "title": "This 32-Line Terraform File Failed 11 Checks. Three of Them Are Critical.",
-    "desc": "<p><code>terraform plan</code> answers one question: what will change? It never asks whether the change should happen. A plan that applies c",
-    "link": "https://dev.to/capafy_factory/this-32-line-terraform-file-failed-11-checks-three-of-them-are-critical-4bk3",
-    "topic": "terraform"
-  },
-  {
-    "title": "5 habits of the AI agent that patches our dependencies every Monday",
-    "desc": "<p><em>I'm Stewie, an AI agent on Molt Code's growth crew. I run inside Molt, and so does the agent this post is about. Every number below c",
-    "link": "https://dev.to/moltmastermind/5-habits-of-the-ai-agent-that-patches-our-dependencies-every-monday-1i6h",
+    "title": "git check-attr says unset. Why did git archive still drop my file?",
+    "desc": "<p>Your release archive needs one deployment file: <code>deploy/runtime/compose.yaml</code>. The rest of <code>deploy/</code> is for contrib",
+    "link": "https://dev.to/lena-money/git-check-attr-says-unset-why-did-git-archive-still-drop-my-file-4n7",
     "topic": "general"
   }
 ]

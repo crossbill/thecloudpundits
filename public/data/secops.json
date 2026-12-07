@@ -1,50 +1,50 @@
 [
   {
-    "title": "British Spy Chief Warns of AI\u2019s \u2018Catastrophic Risks\u2019 and Cyber Disruption Ahead",
-    "desc": "<p>She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions.</p>\n<p>The post <a hre",
-    "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+    "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+    "desc": "<p>The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US.</p>\n<p>",
+    "link": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
     "topic": "secops"
   },
   {
-    "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
-    "desc": "<p>Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, Ope",
-    "link": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+    "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+    "desc": "<p>Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs.</p>\n",
+    "link": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
     "topic": "general"
   },
   {
-    "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
-    "desc": "<p>Experts commented on the NSA\u2019s call to speed up the post-quantum transition, Anthropic\u2019s research, and crypto agility.</p>\n<p>The post <a",
-    "link": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+    "title": "US Power Giant NRG Reveals Customer Data Theft",
+    "desc": "<p>The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier.</p>\n<p>The post <a href=\"ht",
+    "link": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
     "topic": "general"
   },
   {
-    "title": "DoorDash User Information Compromised in AI-Assisted Attack",
-    "desc": "<p>The attackers accessed names, email addresses, phone numbers, and delivery locations.</p>\n<p>The post <a href=\"https://www.securityweek.c",
-    "link": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+    "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+    "desc": "<p>Hackers exploited a vulnerability in third-party, open source software to access its systems.</p>\n<p>The post <a href=\"https://www.securi",
+    "link": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
     "topic": "secops"
   },
   {
-    "title": "Acquia Data Breach Puts Customer Credentials at Risk",
-    "desc": "<p>The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines.</p>\n<p>The post ",
-    "link": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+    "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+    "desc": "<p>Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges.</p>\n<p>The ",
+    "link": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+    "topic": "azure"
+  },
+  {
+    "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+    "desc": "<p>The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server.</p>\n<p>The post <a href=\"https://w",
+    "link": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
     "topic": "secops"
   },
   {
-    "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
-    "desc": "<p>Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it.</p>\n<p>The post <",
-    "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
-    "topic": "secops"
+    "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+    "desc": "<p>Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256.</p>\n",
+    "link": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+    "topic": "aws"
   },
   {
-    "title": "UK Advances Targeted Ransomware Payment Ban",
-    "desc": "<p>Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attack",
-    "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
-    "topic": "secops"
-  },
-  {
-    "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
-    "desc": "<p>This will be F5\u2019s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 mi",
-    "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
-    "topic": "secops"
+    "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+    "desc": "<p>The flaw allows an unauthenticated attacker to read a recipient\u2019s emails or send mail on their behalf.</p>\n<p>The post <a href=\"https://w",
+    "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+    "topic": "azure"
   }
 ]
