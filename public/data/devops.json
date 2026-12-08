@@ -1,50 +1,50 @@
 [
   {
-    "title": "Sanitizing Logs and Configs Before Pasting Them Into AI Coding Tools",
-    "desc": "<p>When a production container crash-loops at midnight, the fastest instinct is to copy 120 lines of <code>docker logs</code>, <code>.env</c",
-    "link": "https://dev.to/netengineerlabcom/sanitizing-logs-and-configs-before-pasting-them-into-ai-coding-tools-4pli",
+    "title": "Block SPF >10 Lookup PermErrors in Pull Requests with a Zero-API-Key GitHub Action",
+    "desc": "<p>Most corporate email outages caused by <strong><code>SPF PermError: Too Many DNS Lookups</code></strong> happen the exact same way: marke",
+    "link": "https://dev.to/leren_huan_1faa261d7aca76/block-spf-10-lookup-permerrors-in-pull-requests-with-a-zero-api-key-github-action-5ch6",
     "topic": "general"
   },
   {
-    "title": "\ud83d\ude80 The Real Winner of the AI Coding Race Isn't an LLM\u2014It's Programmable CI",
-    "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cfor",
-    "link": "https://dev.to/siddhesh_surve/the-real-winner-of-the-ai-coding-race-isnt-an-llm-its-programmable-ci-5378",
+    "title": "How to Split an Azure DevOps Instance Without Disrupting Operations",
+    "desc": "<p>Splitting a single Azure DevOps organization into multiple instances isn't easy, especially when teams are still working and dependencies",
+    "link": "https://dev.to/jay_ahuja_0281/how-to-split-an-azure-devops-instance-without-disrupting-operations-1dbh",
+    "topic": "azure"
+  },
+  {
+    "title": "Hardening Cursor & Claude Desktop mcp.json: 7 Silent Misconfigurations Caught Locally in <1s",
+    "desc": "<p>Model Context Protocol (MCP) turned <code>mcp.json</code> into executable workstation infrastructure.</p>\n\n<p>In Cursor, a project-scoped",
+    "link": "https://dev.to/oriancy/hardening-cursor-claude-desktop-mcpjson-7-silent-misconfigurations-caught-locally-in-1s-49ek",
+    "topic": "anthropic"
+  },
+  {
+    "title": "Agent Infrastructure Is Relearning Workflow Engines. The Hard Way.",
+    "desc": "<h1>\n  \n  \n  Agent Infrastructure Is Relearning Workflow Engines. The Hard Way.\n</h1>\n\n<p>Three infrastructure announcements landed this yea",
+    "link": "https://dev.to/debashish_ghosal/agent-infrastructure-is-relearning-workflow-engines-the-hard-way-1hge",
     "topic": "general"
   },
   {
-    "title": "Is Your HTTPS Ready for the Quantum Era?",
-    "desc": "<p><em>Understanding Post-Quantum Cryptography, TLS Security, and Continuous Monitoring.</em></p>\n\n<p>A website has a trusted SSL certificat",
-    "link": "https://dev.to/frankzhang/is-your-https-ready-for-the-quantum-era-55a2",
+    "title": "Python in the Cloud: 5 Practical Things You Can Automate Today",
+    "desc": "<p>If you write Python, you already have what you need to work with the cloud. AWS, Azure, and Google Cloud all offer Python SDKs. That mean",
+    "link": "https://dev.to/hirepythonexpert/python-in-the-cloud-5-practical-things-you-can-automate-today-4lhh",
     "topic": "general"
   },
   {
-    "title": "Why 1:1 Token Pricing Lies for RAG & Agents: A 3:1 Blended Benchmark Across 25 LLM APIs",
-    "desc": "<p>Most LLM pricing leaderboards rank models using a naive <code>1:1</code> average of input and output token prices. In production <strong>",
-    "link": "https://dev.to/qpid1011/why-11-token-pricing-lies-for-rag-agents-a-31-blended-benchmark-across-25-llm-apis-2j2f",
+    "title": "Preparing Confluence Cloud for Atlassian Rovo: Automating Page Staleness Audits with Zero-Egress Forge",
+    "desc": "<p>Enterprise teams rolling out <strong>Atlassian Rovo</strong> across Confluence Cloud quickly hit the same failure mode: retrieval quality",
+    "link": "https://dev.to/oriancy/preparing-confluence-cloud-for-atlassian-rovo-automating-page-staleness-audits-with-zero-egress-mi2",
     "topic": "general"
   },
   {
-    "title": "Changing an SSH Port Safely: A Two-Port Migration",
-    "desc": "<p>Changing an SSH server\u2019s port is easy; keeping access while you do it is the part that needs a plan. The safest approach is to add the ne",
-    "link": "https://dev.to/__3381495fd2b/changing-an-ssh-port-safely-a-two-port-migration-44mo",
+    "title": "How to get alerted before your domains and SSL certificates expire (no server needed)",
+    "desc": "<p>Every few months someone posts the same story: the site went down because a certificate expired, or worse, the domain itself lapsed and a",
+    "link": "https://dev.to/duong_vu_849ad2e23c665cff/how-to-get-alerted-before-your-domains-and-ssl-certificates-expire-no-server-needed-df1",
     "topic": "general"
   },
   {
-    "title": "How to Safely Fix \u201cREMOTE HOST IDENTIFICATION HAS CHANGED\u201d",
-    "desc": "<p>When SSH reports <code>WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!</code>, it has found a mismatch between the host key saved on you",
-    "link": "https://dev.to/__3381495fd2b/how-to-safely-fix-remote-host-identification-has-changed-3l0m",
-    "topic": "general"
-  },
-  {
-    "title": "Using ssh-keyscan Without Blindly Trusting the Result",
-    "desc": "<p>When a deployment needs an SSH host key before the first connection, <code>ssh-keyscan</code> can collect one without logging in. But col",
-    "link": "https://dev.to/__3381495fd2b/using-ssh-keyscan-without-blindly-trusting-the-result-19ji",
-    "topic": "general"
-  },
-  {
-    "title": "How I Moved My Development Setup to an iPad (No Laptop Needed)",
-    "desc": "<p>Have you ever wanted to move your development to an iPad, or even your phone, so you don't have to carry a laptop everywhere? AI coding a",
-    "link": "https://dev.to/insacc/how-i-moved-my-development-setup-to-an-ipad-no-laptop-needed-3k68",
+    "title": "CVE-2026-143532: secuestran puertos TCP en Linux",
+    "desc": "<p>Un atajo de rendimiento que el kernel de Linux adopt\u00f3 en 2017 permite el secuestro de puertos TCP: cualquier usuario sin privilegios pued",
+    "link": "https://dev.to/lu1tr0n/cve-2026-143532-secuestran-puertos-tcp-en-linux-2m9l",
     "topic": "general"
   }
 ]
