@@ -1,50 +1,50 @@
 [
   {
-    "title": "Your Agent Step Has Two Output Channels: Decide Which One You Persist",
-    "desc": "<h1>\n  \n  \n  Your Agent Step Has Two Output Channels: Decide Which One You Persist\n</h1>\n\n<p><strong>Scenario (hypothetical, not a report of",
-    "link": "https://dev.to/robinzzz/your-agent-step-has-two-output-channels-decide-which-one-you-persist-1hh6",
+    "title": "Sanitizing Logs and Configs Before Pasting Them Into AI Coding Tools",
+    "desc": "<p>When a production container crash-loops at midnight, the fastest instinct is to copy 120 lines of <code>docker logs</code>, <code>.env</c",
+    "link": "https://dev.to/netengineerlabcom/sanitizing-logs-and-configs-before-pasting-them-into-ai-coding-tools-4pli",
     "topic": "general"
   },
   {
-    "title": "The Agent Timed Out. Did the Work Actually Stop?",
-    "desc": "<p>Imagine an agent submits a change. The tool call times out. In a fresh chat, the next agent reads \u201cthe previous attempt failed\u201d and submi",
-    "link": "https://dev.to/paubertin/the-agent-timed-out-did-the-work-actually-stop-1oj8",
+    "title": "\ud83d\ude80 The Real Winner of the AI Coding Race Isn't an LLM\u2014It's Programmable CI",
+    "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cfor",
+    "link": "https://dev.to/siddhesh_surve/the-real-winner-of-the-ai-coding-race-isnt-an-llm-its-programmable-ci-5378",
     "topic": "general"
   },
   {
-    "title": "FinOps for coding agents: allocate, report, cap",
-    "desc": "<p><em>Allocate Claude Code, Codex and Bedrock agent spend to repositories and pull requests, report it to finance beside the invoice, cap t",
-    "link": "https://dev.to/dspv/finops-for-coding-agents-allocate-report-cap-26ik",
-    "topic": "finops"
-  },
-  {
-    "title": "\ud83d\udccf In-Place Pod Resize: Change CPU and Memory Without Killing Your Pods \ud83d\ude80",
-    "desc": "<p>If you have ever had to bump the CPU of a running pod, you know the drill \ud83d\ude05</p>\n\n<p>Change the requests, watch the pod get deleted, wait ",
-    "link": "https://dev.to/hkhelil/in-place-pod-resize-change-cpu-and-memory-without-killing-your-pods-7n5",
+    "title": "Is Your HTTPS Ready for the Quantum Era?",
+    "desc": "<p><em>Understanding Post-Quantum Cryptography, TLS Security, and Continuous Monitoring.</em></p>\n\n<p>A website has a trusted SSL certificat",
+    "link": "https://dev.to/frankzhang/is-your-https-ready-for-the-quantum-era-55a2",
     "topic": "general"
   },
   {
-    "title": "The Base Cannot See Its Overlays: A Promotion Test for Shared Kustomize Changes",
-    "desc": "<h1>\n  \n  \n  The Base Cannot See Its Overlays: A Promotion Test for Shared Kustomize Changes\n</h1>\n\n<p>A single base edit can affect every o",
-    "link": "https://dev.to/bestbee/the-base-cannot-see-its-overlays-a-promotion-test-for-shared-kustomize-changes-4f15",
+    "title": "Why 1:1 Token Pricing Lies for RAG & Agents: A 3:1 Blended Benchmark Across 25 LLM APIs",
+    "desc": "<p>Most LLM pricing leaderboards rank models using a naive <code>1:1</code> average of input and output token prices. In production <strong>",
+    "link": "https://dev.to/qpid1011/why-11-token-pricing-lies-for-rag-agents-a-31-blended-benchmark-across-25-llm-apis-2j2f",
     "topic": "general"
   },
   {
-    "title": "Container vs Virtual Machine: What's Actually Different?",
-    "desc": "<p>A <strong>virtual machine (VM)</strong> brings its own kernel, which means it carries a whole operating system inside it.</p>\n\n<p>A <stro",
-    "link": "https://dev.to/sojib_ahmed_0456/container-vs-virtual-machine-whats-actually-different-379k",
-    "topic": "docker"
-  },
-  {
-    "title": "Free hands on labs for knowing what good looks like",
-    "desc": "<p>I don't believe AI will replace everyone's white collar job. Those jobs will reshape toward understanding business problems and navigatin",
-    "link": "https://dev.to/networknerd1337/free-hands-on-labs-for-knowing-what-good-looks-like-36g3",
+    "title": "Changing an SSH Port Safely: A Two-Port Migration",
+    "desc": "<p>Changing an SSH server\u2019s port is easy; keeping access while you do it is the part that needs a plan. The safest approach is to add the ne",
+    "link": "https://dev.to/__3381495fd2b/changing-an-ssh-port-safely-a-two-port-migration-44mo",
     "topic": "general"
   },
   {
-    "title": "git check-attr says unset. Why did git archive still drop my file?",
-    "desc": "<p>Your release archive needs one deployment file: <code>deploy/runtime/compose.yaml</code>. The rest of <code>deploy/</code> is for contrib",
-    "link": "https://dev.to/lena-money/git-check-attr-says-unset-why-did-git-archive-still-drop-my-file-4n7",
+    "title": "How to Safely Fix \u201cREMOTE HOST IDENTIFICATION HAS CHANGED\u201d",
+    "desc": "<p>When SSH reports <code>WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!</code>, it has found a mismatch between the host key saved on you",
+    "link": "https://dev.to/__3381495fd2b/how-to-safely-fix-remote-host-identification-has-changed-3l0m",
+    "topic": "general"
+  },
+  {
+    "title": "Using ssh-keyscan Without Blindly Trusting the Result",
+    "desc": "<p>When a deployment needs an SSH host key before the first connection, <code>ssh-keyscan</code> can collect one without logging in. But col",
+    "link": "https://dev.to/__3381495fd2b/using-ssh-keyscan-without-blindly-trusting-the-result-19ji",
+    "topic": "general"
+  },
+  {
+    "title": "How I Moved My Development Setup to an iPad (No Laptop Needed)",
+    "desc": "<p>Have you ever wanted to move your development to an iPad, or even your phone, so you don't have to carry a laptop everywhere? AI coding a",
+    "link": "https://dev.to/insacc/how-i-moved-my-development-setup-to-an-ipad-no-laptop-needed-3k68",
     "topic": "general"
   }
 ]
