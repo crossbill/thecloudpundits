@@ -1,50 +1,50 @@
 [
   {
-    "title": "Silent Failure #28: The Zombie in /proc and the 0-Byte Log",
-    "desc": "<p>I started the gate at 01:16 and went to look at something else. When I came back 29 minutes later, the log file was still zero bytes, and",
-    "link": "https://dev.to/dafili/silent-failure-28-the-zombie-in-proc-and-the-0-byte-log-29m1",
+    "title": "Operationalizing Healthcare Automation: Lessons from Cross-Team Handoffs",
+    "desc": "<p>As of 2026-12-09 09:26 UTC, The projected valuation of the Healthcare Automation Tools Market reaching US$116.83 Billion, as reported on ",
+    "link": "https://dev.to/miaanderson_6238/operationalizing-healthcare-automation-lessons-from-cross-team-handoffs-4k14",
     "topic": "general"
   },
   {
-    "title": "AI Search, GEO & LLM Attribution Signals: Operationalizing Late-2026 Intent in Slack",
-    "desc": "<h2>\n  \n  \n  AI Is Reshaping B2B Research, But Not in the Way Most Playbooks Claim\n</h2>\n\n<p>AI answer engines have become a core part of B2",
-    "link": "https://dev.to/instachime/ai-search-geo-llm-attribution-signals-operationalizing-late-2026-intent-in-slack-343g",
+    "title": "Linux Server Backup and Recovery: A Practical Guide to Protecting Your Data",
+    "desc": "<p>Hello, I'm Arthur.</p>\n\n<p>Imagine spending months managing a Linux server, configuring applications, maintaining databases, and storing ",
+    "link": "https://dev.to/arthur_luca/linux-server-backup-and-recovery-a-practical-guide-to-protecting-your-data-pg2",
     "topic": "general"
   },
   {
-    "title": "What a Successful Build Actually Proves in an Azure DevOps Delivery Chain",
-    "desc": "<p>A pull request has been merged. The CI build is green, all required tests have passed, and an artifact has been published.</p>\n\n<p>The te",
-    "link": "https://dev.to/learningpathx/what-a-successful-build-actually-proves-in-an-azure-devops-delivery-chain-1gn8",
+    "title": "A 31-second CI failure that took 40 minutes to find: the hidden dev dependency behind npm ci --omit=dev",
+    "desc": "<p>Our pipeline has eight stages. Stage 7 is a policy and compliance gate that checks compliance documents, verifies scan artifacts, and run",
+    "link": "https://dev.to/rishabhkankariya53/a-31-second-ci-failure-that-took-40-minutes-to-find-the-hidden-dev-dependency-behind-npm-ci-57l1",
+    "topic": "general"
+  },
+  {
+    "title": "Ansible vs Terraform: Differences and When to Use Both",
+    "desc": "<p>Terraform creates infrastructure and Ansible configures what runs inside it. They overlap a little, teams with servers to manage often en",
+    "link": "https://dev.to/meteorops/ansible-vs-terraform-differences-and-when-to-use-both-3h9i",
+    "topic": "terraform"
+  },
+  {
+    "title": "How to Troubleshoot Network Issues on Linux Servers: 10 Practical Commands Every Administrator Should Know",
+    "desc": "<p>Hello, I'm Arthur.</p>\n\n<p>A Linux server can have enough CPU, memory, and storage resources but still experience serious performance pro",
+    "link": "https://dev.to/arthur_luca/how-to-troubleshoot-network-issues-on-linux-servers-10-practical-commands-every-administrator-14e2",
+    "topic": "general"
+  },
+  {
+    "title": "How to Monitor GPU Usage on Linux: 10 Practical NVIDIA Commands for Server Administrators",
+    "desc": "<p>Hello, I'm Arthur.</p>\n\n<p>When running machine learning models, AI applications, or GPU-intensive workloads, monitoring hardware perform",
+    "link": "https://dev.to/arthur_luca/how-to-monitor-gpu-usage-on-linux-10-practical-nvidia-commands-for-server-administrators-2ilp",
+    "topic": "general"
+  },
+  {
+    "title": "How Linux Processes Work: A Practical Guide to Managing and Troubleshooting Processes",
+    "desc": "<p>Hello, I'm Arthur.</p>\n\n<p>Every application running on a Linux server depends on processes.</p>\n\n<p>When you start a web server, run a d",
+    "link": "https://dev.to/arthur_luca/how-linux-processes-work-a-practical-guide-to-managing-and-troubleshooting-processes-2i3g",
+    "topic": "general"
+  },
+  {
+    "title": "Microsoft Warns of ClickFix Attacks Abusing OpenCode AI Agent to Target Crypto Users",
+    "desc": "<p>Microsoft Threat Intelligence has uncovered a social engineering campaign that uses fake CAPTCHA prompts to compromise cryptocurrency use",
+    "link": "https://dev.to/overclock_now/microsoft-warns-of-clickfix-attacks-abusing-opencode-ai-agent-to-target-crypto-users-1mh1",
     "topic": "azure"
-  },
-  {
-    "title": "Zendesk API Tokens Die April 30, 2027: Testing OAuth and 30-Minute Access Tokens on Localhost",
-    "desc": "<p>If a script, a webhook relay or an internal tool still calls Zendesk with <code>email/token</code> and an API token, it has a hard stop. ",
-    "link": "https://dev.to/instatunnel/zendesk-api-tokens-die-april-30-2027-testing-oauth-and-30-minute-access-tokens-on-localhost-2cmp",
-    "topic": "general"
-  },
-  {
-    "title": "Kubernetes Service Has No Endpoints: Where to Look First",
-    "desc": "<p>Your Pods are running and your Service exists, but requests still fail. One useful question is: <strong>does the Service have any usable ",
-    "link": "https://dev.to/yash_sonawane25/kubernetes-service-has-no-endpoints-where-to-look-first-29f3",
-    "topic": "kubernetes"
-  },
-  {
-    "title": "YPipe vs. DIY Python Local AI Stack: 50 Lines vs. The 9-Month Trap",
-    "desc": "<p>When finance, legal, clinical, or operations teams ask for local or on-premise AI so sensitive records never touch external cloud APIs, a",
-    "link": "https://dev.to/ashucommits/ypipe-vs-diy-python-local-ai-stack-50-lines-vs-the-9-month-trap-ci3",
-    "topic": "general"
-  },
-  {
-    "title": "Why some domains (.de, .nl, .au) don't show an expiry date in RDAP",
-    "desc": "<p>If you have ever written a \"warn me before my domains expire\" script, you probably did something like this: look up the domain over RDAP ",
-    "link": "https://dev.to/gojisolution/why-some-domains-de-nl-au-dont-show-an-expiry-date-in-rdap-2l75",
-    "topic": "general"
-  },
-  {
-    "title": "Cognitive Technical Debt & Declarative AI Manifests: Ending Prompt Spaghetti",
-    "desc": "<p><strong>Cognitive Technical Debt is the modern agentic equivalent of <a href=\"https://papers.nips.cc/paper_files/paper/2015/hash/86df7dcf",
-    "link": "https://dev.to/bobcars/cognitive-technical-debt-declarative-ai-manifests-ending-prompt-spaghetti-4b1n",
-    "topic": "general"
   }
 ]

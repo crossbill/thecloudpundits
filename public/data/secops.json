@@ -1,50 +1,50 @@
 [
   {
-    "title": "Microsoft\u2019s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
-    "desc": "<p>Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed.</p>\n<p>The post <a href=\"https://www",
-    "link": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
-    "topic": "aws"
+    "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+    "desc": "<p>A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear.</p>\n<p",
+    "link": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
+    "topic": "general"
   },
   {
-    "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
-    "desc": "<p>The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure.</p>\n<p>T",
-    "link": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+    "title": "Australia Post Data Breach Impacts 5.3 Million People",
+    "desc": "<p>The hackers accessed personal, contact, and employment information, but no banking or credit card details.</p>\n<p>The post <a href=\"https",
+    "link": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
     "topic": "secops"
   },
   {
-    "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
-    "desc": "<p>As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component ",
-    "link": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+    "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
+    "desc": "<p>Siemens and Schneider Electric published over a dozen advisories on December\u2019s Patch Tuesday, with some Siemens flaws still unpatched.</p",
+    "link": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
+    "topic": "general"
+  },
+  {
+    "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
+    "desc": "<p>The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline.</p>\n<p>Th",
+    "link": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
     "topic": "secops"
   },
   {
-    "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
-    "desc": "<p>The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities.</p>\n<p>The post <a href=\"",
-    "link": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
-    "topic": "aws"
+    "title": "Microsoft \u2018NemesIIS\u2019 Vulnerability Exploited Within Hours of Disclosure",
+    "desc": "<p>Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely.</p>\n<p>The post <a href=\"",
+    "link": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+    "topic": "azure"
   },
   {
-    "title": "HashiCorp Restricts Software Releases Following Cyberattack",
-    "desc": "<p>Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases.</p>\n<p>",
-    "link": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+    "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+    "desc": "<p>The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild.</p>\n<p>The post <a",
+    "link": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+    "topic": "general"
+  },
+  {
+    "title": "Cyberattacks Hit Several Munich Re Group Companies",
+    "desc": "<p>The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised.</p>\n",
+    "link": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
     "topic": "secops"
   },
   {
-    "title": "South Africa\u2019s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
-    "desc": "<p>Transnet Port Terminals said a key operating system was taken offline after the attack.</p>\n<p>The post <a href=\"https://www.securityweek",
-    "link": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
-    "topic": "docker"
-  },
-  {
-    "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
-    "desc": "<p>CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals.</p>\n<p>The post <a href=\"https://www.s",
-    "link": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
-    "topic": "secops"
-  },
-  {
-    "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
-    "desc": "<p>LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after dete",
-    "link": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
-    "topic": "secops"
+    "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+    "desc": "<p>Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories.</p>\n<p>The post <a href=\"https://",
+    "link": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+    "topic": "general"
   }
 ]
