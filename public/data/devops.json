@@ -1,50 +1,50 @@
 [
   {
-    "title": "Block SPF >10 Lookup PermErrors in Pull Requests with a Zero-API-Key GitHub Action",
-    "desc": "<p>Most corporate email outages caused by <strong><code>SPF PermError: Too Many DNS Lookups</code></strong> happen the exact same way: marke",
-    "link": "https://dev.to/leren_huan_1faa261d7aca76/block-spf-10-lookup-permerrors-in-pull-requests-with-a-zero-api-key-github-action-5ch6",
+    "title": "Silent Failure #28: The Zombie in /proc and the 0-Byte Log",
+    "desc": "<p>I started the gate at 01:16 and went to look at something else. When I came back 29 minutes later, the log file was still zero bytes, and",
+    "link": "https://dev.to/dafili/silent-failure-28-the-zombie-in-proc-and-the-0-byte-log-29m1",
     "topic": "general"
   },
   {
-    "title": "How to Split an Azure DevOps Instance Without Disrupting Operations",
-    "desc": "<p>Splitting a single Azure DevOps organization into multiple instances isn't easy, especially when teams are still working and dependencies",
-    "link": "https://dev.to/jay_ahuja_0281/how-to-split-an-azure-devops-instance-without-disrupting-operations-1dbh",
+    "title": "AI Search, GEO & LLM Attribution Signals: Operationalizing Late-2026 Intent in Slack",
+    "desc": "<h2>\n  \n  \n  AI Is Reshaping B2B Research, But Not in the Way Most Playbooks Claim\n</h2>\n\n<p>AI answer engines have become a core part of B2",
+    "link": "https://dev.to/instachime/ai-search-geo-llm-attribution-signals-operationalizing-late-2026-intent-in-slack-343g",
+    "topic": "general"
+  },
+  {
+    "title": "What a Successful Build Actually Proves in an Azure DevOps Delivery Chain",
+    "desc": "<p>A pull request has been merged. The CI build is green, all required tests have passed, and an artifact has been published.</p>\n\n<p>The te",
+    "link": "https://dev.to/learningpathx/what-a-successful-build-actually-proves-in-an-azure-devops-delivery-chain-1gn8",
     "topic": "azure"
   },
   {
-    "title": "Hardening Cursor & Claude Desktop mcp.json: 7 Silent Misconfigurations Caught Locally in <1s",
-    "desc": "<p>Model Context Protocol (MCP) turned <code>mcp.json</code> into executable workstation infrastructure.</p>\n\n<p>In Cursor, a project-scoped",
-    "link": "https://dev.to/oriancy/hardening-cursor-claude-desktop-mcpjson-7-silent-misconfigurations-caught-locally-in-1s-49ek",
-    "topic": "anthropic"
-  },
-  {
-    "title": "Agent Infrastructure Is Relearning Workflow Engines. The Hard Way.",
-    "desc": "<h1>\n  \n  \n  Agent Infrastructure Is Relearning Workflow Engines. The Hard Way.\n</h1>\n\n<p>Three infrastructure announcements landed this yea",
-    "link": "https://dev.to/debashish_ghosal/agent-infrastructure-is-relearning-workflow-engines-the-hard-way-1hge",
+    "title": "Zendesk API Tokens Die April 30, 2027: Testing OAuth and 30-Minute Access Tokens on Localhost",
+    "desc": "<p>If a script, a webhook relay or an internal tool still calls Zendesk with <code>email/token</code> and an API token, it has a hard stop. ",
+    "link": "https://dev.to/instatunnel/zendesk-api-tokens-die-april-30-2027-testing-oauth-and-30-minute-access-tokens-on-localhost-2cmp",
     "topic": "general"
   },
   {
-    "title": "Python in the Cloud: 5 Practical Things You Can Automate Today",
-    "desc": "<p>If you write Python, you already have what you need to work with the cloud. AWS, Azure, and Google Cloud all offer Python SDKs. That mean",
-    "link": "https://dev.to/hirepythonexpert/python-in-the-cloud-5-practical-things-you-can-automate-today-4lhh",
+    "title": "Kubernetes Service Has No Endpoints: Where to Look First",
+    "desc": "<p>Your Pods are running and your Service exists, but requests still fail. One useful question is: <strong>does the Service have any usable ",
+    "link": "https://dev.to/yash_sonawane25/kubernetes-service-has-no-endpoints-where-to-look-first-29f3",
+    "topic": "kubernetes"
+  },
+  {
+    "title": "YPipe vs. DIY Python Local AI Stack: 50 Lines vs. The 9-Month Trap",
+    "desc": "<p>When finance, legal, clinical, or operations teams ask for local or on-premise AI so sensitive records never touch external cloud APIs, a",
+    "link": "https://dev.to/ashucommits/ypipe-vs-diy-python-local-ai-stack-50-lines-vs-the-9-month-trap-ci3",
     "topic": "general"
   },
   {
-    "title": "Preparing Confluence Cloud for Atlassian Rovo: Automating Page Staleness Audits with Zero-Egress Forge",
-    "desc": "<p>Enterprise teams rolling out <strong>Atlassian Rovo</strong> across Confluence Cloud quickly hit the same failure mode: retrieval quality",
-    "link": "https://dev.to/oriancy/preparing-confluence-cloud-for-atlassian-rovo-automating-page-staleness-audits-with-zero-egress-mi2",
+    "title": "Why some domains (.de, .nl, .au) don't show an expiry date in RDAP",
+    "desc": "<p>If you have ever written a \"warn me before my domains expire\" script, you probably did something like this: look up the domain over RDAP ",
+    "link": "https://dev.to/gojisolution/why-some-domains-de-nl-au-dont-show-an-expiry-date-in-rdap-2l75",
     "topic": "general"
   },
   {
-    "title": "How to get alerted before your domains and SSL certificates expire (no server needed)",
-    "desc": "<p>Every few months someone posts the same story: the site went down because a certificate expired, or worse, the domain itself lapsed and a",
-    "link": "https://dev.to/duong_vu_849ad2e23c665cff/how-to-get-alerted-before-your-domains-and-ssl-certificates-expire-no-server-needed-df1",
-    "topic": "general"
-  },
-  {
-    "title": "CVE-2026-143532: secuestran puertos TCP en Linux",
-    "desc": "<p>Un atajo de rendimiento que el kernel de Linux adopt\u00f3 en 2017 permite el secuestro de puertos TCP: cualquier usuario sin privilegios pued",
-    "link": "https://dev.to/lu1tr0n/cve-2026-143532-secuestran-puertos-tcp-en-linux-2m9l",
+    "title": "Cognitive Technical Debt & Declarative AI Manifests: Ending Prompt Spaghetti",
+    "desc": "<p><strong>Cognitive Technical Debt is the modern agentic equivalent of <a href=\"https://papers.nips.cc/paper_files/paper/2015/hash/86df7dcf",
+    "link": "https://dev.to/bobcars/cognitive-technical-debt-declarative-ai-manifests-ending-prompt-spaghetti-4b1n",
     "topic": "general"
   }
 ]
