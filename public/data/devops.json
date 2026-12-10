@@ -1,50 +1,50 @@
 [
   {
-    "title": "Why Your AI Tutor Needs a Citation Before It Needs a Personality",
-    "desc": "<p>Look at the git history of almost any AI tutoring feature and you will find the same pattern. Weeks of iteration on the system prompt. Sh",
-    "link": "https://dev.to/aartijangid23/why-your-ai-tutor-needs-a-citation-before-it-needs-a-personality-fie",
+    "title": "Daily Dose of DevOps \u2014 Kubernetes scheduling: for enterprise Kubernetes operations",
+    "desc": "<h1>\n  \n  \n  Kubernetes scheduling: for enterprise Kubernetes operations\n</h1>\n\n<p>A platform capability becomes dangerous when ownership is",
+    "link": "https://dev.to/marco13moo/daily-dose-of-devops-kubernetes-scheduling-for-enterprise-kubernetes-operations-3876",
+    "topic": "kubernetes"
+  },
+  {
+    "title": "Hidden VPS Traffic Throttling (FUP) in 2026: 4 Bandwidth Models Every DevOps Engineer Should Know",
+    "desc": "<p>An \"Unmetered 1 Gbps\" badge on a VPS plan rarely means you can sustain 1 Gbps around the clock. After auditing the Terms of Service and F",
+    "link": "https://dev.to/hosterguide/hidden-vps-traffic-throttling-fup-in-2026-4-bandwidth-models-every-devops-engineer-should-know-4epm",
     "topic": "general"
   },
   {
-    "title": "Deploy Alerts That Tell You Why: Crashloops, Backups, Certificates and Auto-Rollback",
-    "desc": "<p>\u2b50 <strong><a href=\"https://github.com/glincker/levelrail\" rel=\"noopener noreferrer\">Star Levelrail on GitHub</a></strong>: the stable, po",
-    "link": "https://dev.to/thegdsks/deploy-alerts-that-tell-you-why-crashloops-backups-certificates-and-auto-rollback-2d49",
+    "title": "How to Benchmark a New Linux VPS in 60 Seconds: CPU Steal, 4K NVMe IOPS, and Network Jitter",
+    "desc": "<p>Most VPS pricing pages look identical: \"2 vCPU, 4 GB RAM, 40 GB NVMe, 1 Gbps.\" In production, two identical-looking plans can differ by 5",
+    "link": "https://dev.to/hosterguide/how-to-benchmark-a-new-linux-vps-in-60-seconds-cpu-steal-4k-nvme-iops-and-network-jitter-2b72",
     "topic": "general"
   },
   {
-    "title": "Heroku to your own server: Procfile to Docker Compose, step by step",
-    "desc": "<p>\u2b50 <strong><a href=\"https://github.com/glincker/levelrail\" rel=\"noopener noreferrer\">Star Levelrail on GitHub</a></strong>: the stable, po",
-    "link": "https://dev.to/thegdsks/heroku-to-your-own-server-procfile-to-docker-compose-step-by-step-4dhb",
-    "topic": "docker"
-  },
-  {
-    "title": "Three of these six certifications are gone the day they expire. The other three give you 30 days, 90 days, or a year.",
-    "desc": "<p>There is a question nobody asks before they book an exam, and almost everybody asks afterwards, usually in a hurry: what happens if I let",
-    "link": "https://dev.to/exametics/three-of-these-six-certifications-are-gone-the-day-they-expire-the-other-three-give-you-30-days-4pa8",
+    "title": "Codex CLI in CI: Choose the Output Stream Contract Before You Parse It",
+    "desc": "<p>The Codex CLI documentation states that, in the default output mode, <code>codex exec</code> writes progress to stderr and sends the fina",
+    "link": "https://dev.to/datago_8008/codex-cli-in-ci-choose-the-output-stream-contract-before-you-parse-it-c4n",
     "topic": "general"
   },
   {
-    "title": "Agents get deploy buttons: guardrails to demand first",
-    "desc": "<p>\u2b50 <strong><a href=\"https://github.com/glincker/levelrail\" rel=\"noopener noreferrer\">Star Levelrail on GitHub</a></strong>: the stable, po",
-    "link": "https://dev.to/thegdsks/agents-get-deploy-buttons-guardrails-to-demand-first-4egf",
-    "topic": "guardrails"
-  },
-  {
-    "title": "One AI workload shouldn't consume your entire organization's budget",
-    "desc": "<p><em>Originally published on the <a href=\"https://fabricgateway.ai/blog/introducing-fabric-budgets/?utm_source=devto&utm_medium=blog&utm_c",
-    "link": "https://dev.to/postman/one-ai-workload-shouldnt-consume-your-entire-organizations-budget-52l2",
+    "title": "Deploying Apache Cassandra as a Self-Hosted Amazon Keyspaces Alternative",
+    "desc": "<p><a href=\"https://aws.amazon.com/keyspaces/\" rel=\"noopener noreferrer\">Amazon Keyspaces</a> is a serverless AWS database service that impl",
+    "link": "https://dev.to/vultr/deploying-apache-cassandra-as-a-self-hosted-amazon-keyspaces-alternative-55lk",
     "topic": "general"
   },
   {
-    "title": "Self-hosted PaaS moves this week: what to check before you migrate",
-    "desc": "<p>\u2b50 <strong><a href=\"https://github.com/glincker/levelrail\" rel=\"noopener noreferrer\">Star Levelrail on GitHub</a></strong>: the stable, po",
-    "link": "https://dev.to/thegdsks/self-hosted-paas-moves-this-week-what-to-check-before-you-migrate-3g99",
-    "topic": "general"
+    "title": "Deploying Fission as an AWS Lambda Alternative",
+    "desc": "<p><a href=\"https://aws.amazon.com/lambda/\" rel=\"noopener noreferrer\">AWS Lambda</a> is a serverless compute service that runs function code",
+    "link": "https://dev.to/vultr/deploying-fission-as-an-aws-lambda-alternative-1h7k",
+    "topic": "aws"
   },
   {
-    "title": "Heroku sustaining mode, nine months on: what leaving costs",
-    "desc": "<p>\u2b50 <strong><a href=\"https://github.com/glincker/levelrail\" rel=\"noopener noreferrer\">Star Levelrail on GitHub</a></strong>: the stable, po",
-    "link": "https://dev.to/thegdsks/heroku-sustaining-mode-nine-months-on-what-leaving-costs-303l",
+    "title": "Deploying Volcano as an AWS Batch Alternative",
+    "desc": "<p><a href=\"https://aws.amazon.com/batch/\" rel=\"noopener noreferrer\">AWS Batch</a> is a managed batch computing service that runs containeri",
+    "link": "https://dev.to/vultr/deploying-volcano-as-an-aws-batch-alternative-lmd",
+    "topic": "aws"
+  },
+  {
+    "title": "Deploying Valkey as a Self-Hosted Amazon ElastiCache Alternative",
+    "desc": "<p><a href=\"https://aws.amazon.com/elasticache/\" rel=\"noopener noreferrer\">Amazon ElastiCache</a> is AWS's managed in-memory caching service",
+    "link": "https://dev.to/vultr/deploying-valkey-as-a-self-hosted-amazon-elasticache-alternative-4j2i",
     "topic": "general"
   }
 ]
