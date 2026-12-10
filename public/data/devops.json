@@ -1,50 +1,50 @@
 [
   {
-    "title": "Operationalizing Healthcare Automation: Lessons from Cross-Team Handoffs",
-    "desc": "<p>As of 2026-12-09 09:26 UTC, The projected valuation of the Healthcare Automation Tools Market reaching US$116.83 Billion, as reported on ",
-    "link": "https://dev.to/miaanderson_6238/operationalizing-healthcare-automation-lessons-from-cross-team-handoffs-4k14",
+    "title": "Why Your AI Tutor Needs a Citation Before It Needs a Personality",
+    "desc": "<p>Look at the git history of almost any AI tutoring feature and you will find the same pattern. Weeks of iteration on the system prompt. Sh",
+    "link": "https://dev.to/aartijangid23/why-your-ai-tutor-needs-a-citation-before-it-needs-a-personality-fie",
     "topic": "general"
   },
   {
-    "title": "Linux Server Backup and Recovery: A Practical Guide to Protecting Your Data",
-    "desc": "<p>Hello, I'm Arthur.</p>\n\n<p>Imagine spending months managing a Linux server, configuring applications, maintaining databases, and storing ",
-    "link": "https://dev.to/arthur_luca/linux-server-backup-and-recovery-a-practical-guide-to-protecting-your-data-pg2",
+    "title": "Deploy Alerts That Tell You Why: Crashloops, Backups, Certificates and Auto-Rollback",
+    "desc": "<p>\u2b50 <strong><a href=\"https://github.com/glincker/levelrail\" rel=\"noopener noreferrer\">Star Levelrail on GitHub</a></strong>: the stable, po",
+    "link": "https://dev.to/thegdsks/deploy-alerts-that-tell-you-why-crashloops-backups-certificates-and-auto-rollback-2d49",
     "topic": "general"
   },
   {
-    "title": "A 31-second CI failure that took 40 minutes to find: the hidden dev dependency behind npm ci --omit=dev",
-    "desc": "<p>Our pipeline has eight stages. Stage 7 is a policy and compliance gate that checks compliance documents, verifies scan artifacts, and run",
-    "link": "https://dev.to/rishabhkankariya53/a-31-second-ci-failure-that-took-40-minutes-to-find-the-hidden-dev-dependency-behind-npm-ci-57l1",
+    "title": "Heroku to your own server: Procfile to Docker Compose, step by step",
+    "desc": "<p>\u2b50 <strong><a href=\"https://github.com/glincker/levelrail\" rel=\"noopener noreferrer\">Star Levelrail on GitHub</a></strong>: the stable, po",
+    "link": "https://dev.to/thegdsks/heroku-to-your-own-server-procfile-to-docker-compose-step-by-step-4dhb",
+    "topic": "docker"
+  },
+  {
+    "title": "Three of these six certifications are gone the day they expire. The other three give you 30 days, 90 days, or a year.",
+    "desc": "<p>There is a question nobody asks before they book an exam, and almost everybody asks afterwards, usually in a hurry: what happens if I let",
+    "link": "https://dev.to/exametics/three-of-these-six-certifications-are-gone-the-day-they-expire-the-other-three-give-you-30-days-4pa8",
     "topic": "general"
   },
   {
-    "title": "Ansible vs Terraform: Differences and When to Use Both",
-    "desc": "<p>Terraform creates infrastructure and Ansible configures what runs inside it. They overlap a little, teams with servers to manage often en",
-    "link": "https://dev.to/meteorops/ansible-vs-terraform-differences-and-when-to-use-both-3h9i",
-    "topic": "terraform"
+    "title": "Agents get deploy buttons: guardrails to demand first",
+    "desc": "<p>\u2b50 <strong><a href=\"https://github.com/glincker/levelrail\" rel=\"noopener noreferrer\">Star Levelrail on GitHub</a></strong>: the stable, po",
+    "link": "https://dev.to/thegdsks/agents-get-deploy-buttons-guardrails-to-demand-first-4egf",
+    "topic": "guardrails"
   },
   {
-    "title": "How to Troubleshoot Network Issues on Linux Servers: 10 Practical Commands Every Administrator Should Know",
-    "desc": "<p>Hello, I'm Arthur.</p>\n\n<p>A Linux server can have enough CPU, memory, and storage resources but still experience serious performance pro",
-    "link": "https://dev.to/arthur_luca/how-to-troubleshoot-network-issues-on-linux-servers-10-practical-commands-every-administrator-14e2",
+    "title": "One AI workload shouldn't consume your entire organization's budget",
+    "desc": "<p><em>Originally published on the <a href=\"https://fabricgateway.ai/blog/introducing-fabric-budgets/?utm_source=devto&utm_medium=blog&utm_c",
+    "link": "https://dev.to/postman/one-ai-workload-shouldnt-consume-your-entire-organizations-budget-52l2",
     "topic": "general"
   },
   {
-    "title": "How to Monitor GPU Usage on Linux: 10 Practical NVIDIA Commands for Server Administrators",
-    "desc": "<p>Hello, I'm Arthur.</p>\n\n<p>When running machine learning models, AI applications, or GPU-intensive workloads, monitoring hardware perform",
-    "link": "https://dev.to/arthur_luca/how-to-monitor-gpu-usage-on-linux-10-practical-nvidia-commands-for-server-administrators-2ilp",
+    "title": "Self-hosted PaaS moves this week: what to check before you migrate",
+    "desc": "<p>\u2b50 <strong><a href=\"https://github.com/glincker/levelrail\" rel=\"noopener noreferrer\">Star Levelrail on GitHub</a></strong>: the stable, po",
+    "link": "https://dev.to/thegdsks/self-hosted-paas-moves-this-week-what-to-check-before-you-migrate-3g99",
     "topic": "general"
   },
   {
-    "title": "How Linux Processes Work: A Practical Guide to Managing and Troubleshooting Processes",
-    "desc": "<p>Hello, I'm Arthur.</p>\n\n<p>Every application running on a Linux server depends on processes.</p>\n\n<p>When you start a web server, run a d",
-    "link": "https://dev.to/arthur_luca/how-linux-processes-work-a-practical-guide-to-managing-and-troubleshooting-processes-2i3g",
+    "title": "Heroku sustaining mode, nine months on: what leaving costs",
+    "desc": "<p>\u2b50 <strong><a href=\"https://github.com/glincker/levelrail\" rel=\"noopener noreferrer\">Star Levelrail on GitHub</a></strong>: the stable, po",
+    "link": "https://dev.to/thegdsks/heroku-sustaining-mode-nine-months-on-what-leaving-costs-303l",
     "topic": "general"
-  },
-  {
-    "title": "Microsoft Warns of ClickFix Attacks Abusing OpenCode AI Agent to Target Crypto Users",
-    "desc": "<p>Microsoft Threat Intelligence has uncovered a social engineering campaign that uses fake CAPTCHA prompts to compromise cryptocurrency use",
-    "link": "https://dev.to/overclock_now/microsoft-warns-of-clickfix-attacks-abusing-opencode-ai-agent-to-target-crypto-users-1mh1",
-    "topic": "azure"
   }
 ]
