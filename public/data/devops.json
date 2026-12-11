@@ -1,50 +1,50 @@
 [
   {
-    "title": "Daily Dose of DevOps \u2014 Kubernetes scheduling: for enterprise Kubernetes operations",
-    "desc": "<h1>\n  \n  \n  Kubernetes scheduling: for enterprise Kubernetes operations\n</h1>\n\n<p>A platform capability becomes dangerous when ownership is",
-    "link": "https://dev.to/marco13moo/daily-dose-of-devops-kubernetes-scheduling-for-enterprise-kubernetes-operations-3876",
+    "title": "Your logs are an inbox now: how a User-Agent header can prompt-inject your coding agent",
+    "desc": "<p>Somewhere in your stack there is a log line with a stranger's text in it. A User-Agent header. A 404 path. A form field someone typed int",
+    "link": "https://dev.to/paxtechnologyservices/your-logs-are-an-inbox-now-how-a-user-agent-header-can-prompt-inject-your-coding-agent-4lja",
+    "topic": "general"
+  },
+  {
+    "title": "From DevOps to the Boardroom: 3 Cybersecurity Questions That Matter",
+    "desc": "<p>If you're working in cybersecurity, DevOps, cloud, or infrastructure, you've probably seen how quickly security risks can turn into busin",
+    "link": "https://dev.to/railsfactory_sedin/from-devops-to-the-boardroom-3-cybersecurity-questions-that-matter-50n",
+    "topic": "secops"
+  },
+  {
+    "title": "Loki vs Datadog: The 162-Byte Line That Bills at $15 a GB",
+    "desc": "<p>A 162-byte nginx line and a 342-byte JSON line carry the same request, and yet a gigabyte of the compact one costs twice as much on Datad",
+    "link": "https://dev.to/_d9e0e8cf1d78750485f339/loki-vs-datadog-the-162-byte-line-that-bills-at-15-a-gb-2jgh",
+    "topic": "general"
+  },
+  {
+    "title": "Claude Code Sandbox Now Hides Your Saved Logins",
+    "desc": "<p><strong>The short version</strong></p>\n\n<ul>\n<li>Since Claude Code 2.1.341 (9 December 2026), commands run inside its sandbox can no long",
+    "link": "https://dev.to/nixonperinchery/claude-code-sandbox-now-hides-your-saved-logins-a9",
+    "topic": "anthropic"
+  },
+  {
+    "title": "Linux Server Backup and Disaster Recovery: A Practical Guide for System Administrators",
+    "desc": "<p>Hello, I'm a developer who believes that protecting data is just as important as maintaining server performance. Whether you're managing ",
+    "link": "https://dev.to/arthur_luca/linux-server-backup-and-disaster-recovery-a-practical-guide-for-system-administrators-lj9",
+    "topic": "general"
+  },
+  {
+    "title": "Can an engineer outside the vendor team run your app?",
+    "desc": "<p>A vendor hands over the repo on Friday. On Monday, an engineer opens it and discovers that the release pipeline still depends on a vendor",
+    "link": "https://dev.to/andrii_kulyk_7dbac92baf9f/can-an-engineer-outside-the-vendor-team-run-your-app-1e2l",
+    "topic": "general"
+  },
+  {
+    "title": "Kubernetes HPA Not Scaling: Tested Causes and Fixes",
+    "desc": "<blockquote>\n<p>Originally published on <a href=\"https://devtoolhub.com/kubernetes-hpa-not-scaling/\" rel=\"noopener noreferrer\">DevToolHub</a",
+    "link": "https://dev.to/amareswer/kubernetes-hpa-not-scaling-tested-causes-and-fixes-1ehm",
     "topic": "kubernetes"
   },
   {
-    "title": "Hidden VPS Traffic Throttling (FUP) in 2026: 4 Bandwidth Models Every DevOps Engineer Should Know",
-    "desc": "<p>An \"Unmetered 1 Gbps\" badge on a VPS plan rarely means you can sustain 1 Gbps around the clock. After auditing the Terms of Service and F",
-    "link": "https://dev.to/hosterguide/hidden-vps-traffic-throttling-fup-in-2026-4-bandwidth-models-every-devops-engineer-should-know-4epm",
-    "topic": "general"
-  },
-  {
-    "title": "How to Benchmark a New Linux VPS in 60 Seconds: CPU Steal, 4K NVMe IOPS, and Network Jitter",
-    "desc": "<p>Most VPS pricing pages look identical: \"2 vCPU, 4 GB RAM, 40 GB NVMe, 1 Gbps.\" In production, two identical-looking plans can differ by 5",
-    "link": "https://dev.to/hosterguide/how-to-benchmark-a-new-linux-vps-in-60-seconds-cpu-steal-4k-nvme-iops-and-network-jitter-2b72",
-    "topic": "general"
-  },
-  {
-    "title": "Codex CLI in CI: Choose the Output Stream Contract Before You Parse It",
-    "desc": "<p>The Codex CLI documentation states that, in the default output mode, <code>codex exec</code> writes progress to stderr and sends the fina",
-    "link": "https://dev.to/datago_8008/codex-cli-in-ci-choose-the-output-stream-contract-before-you-parse-it-c4n",
-    "topic": "general"
-  },
-  {
-    "title": "Deploying Apache Cassandra as a Self-Hosted Amazon Keyspaces Alternative",
-    "desc": "<p><a href=\"https://aws.amazon.com/keyspaces/\" rel=\"noopener noreferrer\">Amazon Keyspaces</a> is a serverless AWS database service that impl",
-    "link": "https://dev.to/vultr/deploying-apache-cassandra-as-a-self-hosted-amazon-keyspaces-alternative-55lk",
-    "topic": "general"
-  },
-  {
-    "title": "Deploying Fission as an AWS Lambda Alternative",
-    "desc": "<p><a href=\"https://aws.amazon.com/lambda/\" rel=\"noopener noreferrer\">AWS Lambda</a> is a serverless compute service that runs function code",
-    "link": "https://dev.to/vultr/deploying-fission-as-an-aws-lambda-alternative-1h7k",
-    "topic": "aws"
-  },
-  {
-    "title": "Deploying Volcano as an AWS Batch Alternative",
-    "desc": "<p><a href=\"https://aws.amazon.com/batch/\" rel=\"noopener noreferrer\">AWS Batch</a> is a managed batch computing service that runs containeri",
-    "link": "https://dev.to/vultr/deploying-volcano-as-an-aws-batch-alternative-lmd",
-    "topic": "aws"
-  },
-  {
-    "title": "Deploying Valkey as a Self-Hosted Amazon ElastiCache Alternative",
-    "desc": "<p><a href=\"https://aws.amazon.com/elasticache/\" rel=\"noopener noreferrer\">Amazon ElastiCache</a> is AWS's managed in-memory caching service",
-    "link": "https://dev.to/vultr/deploying-valkey-as-a-self-hosted-amazon-elasticache-alternative-4j2i",
+    "title": "NVMe vs SSD Storage: Which Is Better for Modern Servers?",
+    "desc": "<p>Hello, I'm a developer who enjoys exploring the technologies that make modern servers faster and more reliable. One important component t",
+    "link": "https://dev.to/arthur_luca/nvme-vs-ssd-storage-which-is-better-for-modern-servers-kj4",
     "topic": "general"
   }
 ]
