@@ -1,50 +1,50 @@
 [
   {
-    "title": "Your logs are an inbox now: how a User-Agent header can prompt-inject your coding agent",
-    "desc": "<p>Somewhere in your stack there is a log line with a stranger's text in it. A User-Agent header. A 404 path. A form field someone typed int",
-    "link": "https://dev.to/paxtechnologyservices/your-logs-are-an-inbox-now-how-a-user-agent-header-can-prompt-inject-your-coding-agent-4lja",
+    "title": "Mastering Runbook Automation",
+    "desc": "<ul>\n<li>name: Update and restart server\nhosts: servers\nbecome: yes</li>\n</ul>\n\n<p>tasks:</p>\n\n<ul>\n<li><p>name: Update packages<br />\napt:<",
+    "link": "https://dev.to/muhammad_zeeshan_c5b0bf5b/mastering-runbook-automation-4ab0",
     "topic": "general"
   },
   {
-    "title": "From DevOps to the Boardroom: 3 Cybersecurity Questions That Matter",
-    "desc": "<p>If you're working in cybersecurity, DevOps, cloud, or infrastructure, you've probably seen how quickly security risks can turn into busin",
-    "link": "https://dev.to/railsfactory_sedin/from-devops-to-the-boardroom-3-cybersecurity-questions-that-matter-50n",
-    "topic": "secops"
+    "title": "Why Run npm ci After an Azure Pipelines Cache Hit?",
+    "desc": "<p>When a pipeline caches npm's download directory, a cache hit restores reusable<br />\npackage data. <code>npm ci</code> still constructs t",
+    "link": "https://dev.to/learningpathx/why-run-npm-ci-after-an-azure-pipelines-cache-hit-2bgj",
+    "topic": "azure"
   },
   {
-    "title": "Loki vs Datadog: The 162-Byte Line That Bills at $15 a GB",
-    "desc": "<p>A 162-byte nginx line and a 342-byte JSON line carry the same request, and yet a gigabyte of the compact one costs twice as much on Datad",
-    "link": "https://dev.to/_d9e0e8cf1d78750485f339/loki-vs-datadog-the-162-byte-line-that-bills-at-15-a-gb-2jgh",
+    "title": "GitHub Outage (25 Nov): What It Means for Your AI Agents",
+    "desc": "<p><strong>In short:</strong> GitHub had a bad day on 25 November. Its AI coding tools went down twice, and in the afternoon pull requests a",
+    "link": "https://dev.to/kmantheone/github-outage-25-nov-what-it-means-for-your-ai-agents-2a4p",
     "topic": "general"
   },
   {
-    "title": "Claude Code Sandbox Now Hides Your Saved Logins",
-    "desc": "<p><strong>The short version</strong></p>\n\n<ul>\n<li>Since Claude Code 2.1.341 (9 December 2026), commands run inside its sandbox can no long",
-    "link": "https://dev.to/nixonperinchery/claude-code-sandbox-now-hides-your-saved-logins-a9",
-    "topic": "anthropic"
+    "title": "Leaving AWS or Azure after the DMA? Price the migration before the VPS",
+    "desc": "<p>On 8 December 2026, the European Commission designated AWS and Microsoft Azure under the Digital Markets Act. The companies have six mont",
+    "link": "https://dev.to/ricco020/leaving-aws-or-azure-after-the-dma-price-the-migration-before-the-vps-168p",
+    "topic": "aws"
   },
   {
-    "title": "Linux Server Backup and Disaster Recovery: A Practical Guide for System Administrators",
-    "desc": "<p>Hello, I'm a developer who believes that protecting data is just as important as maintaining server performance. Whether you're managing ",
-    "link": "https://dev.to/arthur_luca/linux-server-backup-and-disaster-recovery-a-practical-guide-for-system-administrators-lj9",
+    "title": "Why We Built a Zero-Telemetry, Offline Security Scanner for Docker & MCP (Open-Source CLI + VS Code Extension)",
+    "desc": "<p>Most developer security scanners ask you to do the exact thing security engineers tell you never to do: <strong>upload the files most lik",
+    "link": "https://dev.to/oriancy/why-we-built-a-zero-telemetry-offline-security-scanner-for-docker-mcp-open-source-cli-vs-code-4cji",
+    "topic": "docker"
+  },
+  {
+    "title": "Del commit a producci\u00f3n sin tocar la consola: desplegu\u00e9 un chatbot SQL con Terraform, Neon, Render y GitHub Actions",
+    "desc": "<blockquote>\n<p><strong>TL;DR</strong> \u2014 Automatic\u00e9 todo el ciclo de vida de <strong>Chat TSQL</strong>, un chatbot que traduce preguntas en",
+    "link": "https://dev.to/adriansalasepis/del-commit-a-produccion-sin-tocar-la-consola-desplegue-un-chatbot-sql-con-terraform-neon-render-goh",
+    "topic": "terraform"
+  },
+  {
+    "title": "Why Microservices Fail: Problems Nobody Talks About",
+    "desc": "<p><strong>Most failed microservice projects don't fail because of the technology.</strong> They fail because the team took on the costs of ",
+    "link": "https://dev.to/mukhil_77/why-microservices-fail-problems-nobody-talks-about-2eki",
     "topic": "general"
   },
   {
-    "title": "Can an engineer outside the vendor team run your app?",
-    "desc": "<p>A vendor hands over the repo on Friday. On Monday, an engineer opens it and discovers that the release pipeline still depends on a vendor",
-    "link": "https://dev.to/andrii_kulyk_7dbac92baf9f/can-an-engineer-outside-the-vendor-team-run-your-app-1e2l",
-    "topic": "general"
-  },
-  {
-    "title": "Kubernetes HPA Not Scaling: Tested Causes and Fixes",
-    "desc": "<blockquote>\n<p>Originally published on <a href=\"https://devtoolhub.com/kubernetes-hpa-not-scaling/\" rel=\"noopener noreferrer\">DevToolHub</a",
-    "link": "https://dev.to/amareswer/kubernetes-hpa-not-scaling-tested-causes-and-fixes-1ehm",
-    "topic": "kubernetes"
-  },
-  {
-    "title": "NVMe vs SSD Storage: Which Is Better for Modern Servers?",
-    "desc": "<p>Hello, I'm a developer who enjoys exploring the technologies that make modern servers faster and more reliable. One important component t",
-    "link": "https://dev.to/arthur_luca/nvme-vs-ssd-storage-which-is-better-for-modern-servers-kj4",
+    "title": "The Environment Variable Was Set. Which Process Read It?",
+    "desc": "<p>The variable prints correctly in your terminal. The service keeps using the old value. At this point somebody usually rereads the variabl",
+    "link": "https://dev.to/umeramindurrani/the-environment-variable-was-set-which-process-read-it-4hbf",
     "topic": "general"
   }
 ]
