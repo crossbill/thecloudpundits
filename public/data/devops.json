@@ -1,50 +1,50 @@
 [
   {
-    "title": "Mastering Runbook Automation",
-    "desc": "<ul>\n<li>name: Update and restart server\nhosts: servers\nbecome: yes</li>\n</ul>\n\n<p>tasks:</p>\n\n<ul>\n<li><p>name: Update packages<br />\napt:<",
-    "link": "https://dev.to/muhammad_zeeshan_c5b0bf5b/mastering-runbook-automation-4ab0",
+    "title": "Daily Dose of DevOps \u2014 Metrics management: for regulated organizations",
+    "desc": "<h1>\n  \n  \n  Metrics management: for regulated organizations\n</h1>\n\n<p>The expensive failure is rarely the missing tool; it is the absent op",
+    "link": "https://dev.to/marco13moo/daily-dose-of-devops-metrics-management-for-regulated-organizations-2879",
     "topic": "general"
   },
   {
-    "title": "Why Run npm ci After an Azure Pipelines Cache Hit?",
-    "desc": "<p>When a pipeline caches npm's download directory, a cache hit restores reusable<br />\npackage data. <code>npm ci</code> still constructs t",
-    "link": "https://dev.to/learningpathx/why-run-npm-ci-after-an-azure-pipelines-cache-hit-2bgj",
+    "title": "Build a Small Company IT Lab with Ubuntu, SSH Keys, and Ansible",
+    "desc": "<h1>\n  \n  \n  A hands-on lab: three Ubuntu VMs, static IPs, group-based permissions, SSH key authentication, passwordless sudo, UFW, and your",
+    "link": "https://dev.to/caleb_ajibade/build-a-small-company-it-lab-with-ubuntu-ssh-keys-and-ansible-mi",
+    "topic": "general"
+  },
+  {
+    "title": "diff returned 1, and that was not an error: the three exit codes, the pipe that hides them, and cmp on bytes",
+    "desc": "<p>A deploy check ran <code>diff</code> between the config on disk and the config in the repository and<br />\ntreated any non-zero exit as \"",
+    "link": "https://dev.to/autocatsol/diff-returned-1-and-that-was-not-an-error-the-three-exit-codes-the-pipe-that-hides-them-and-cmp-5c7m",
+    "topic": "general"
+  },
+  {
+    "title": "GitHub now blocks pull_request_target by default in public repositories. How to find the affected workflows, and whether to re-allow them",
+    "desc": "<p>If you maintain a public repository on GitHub, a workflow that used to run on every pull request may have stopped on 2 December 2026. Fro",
+    "link": "https://dev.to/aiholdingcompany/github-now-blocks-pullrequesttarget-by-default-in-public-repositories-how-to-find-the-affected-c7e",
+    "topic": "general"
+  },
+  {
+    "title": "Falla cr\u00edtica de Microsoft IIS: c\u00f3mo saber si tus servidores est\u00e1n expuestos",
+    "desc": "<p>El viernes 11 de diciembre el MinTIC emiti\u00f3 una alerta de ciberseguridad que no es de rutina. Hay una vulnerabilidad cr\u00edtica en Microsoft",
+    "link": "https://dev.to/hlo21/falla-critica-de-microsoft-iis-como-saber-si-tus-servidores-estan-expuestos-2gj8",
     "topic": "azure"
   },
   {
-    "title": "GitHub Outage (25 Nov): What It Means for Your AI Agents",
-    "desc": "<p><strong>In short:</strong> GitHub had a bad day on 25 November. Its AI coding tools went down twice, and in the afternoon pull requests a",
-    "link": "https://dev.to/kmantheone/github-outage-25-nov-what-it-means-for-your-ai-agents-2a4p",
-    "topic": "general"
-  },
-  {
-    "title": "Leaving AWS or Azure after the DMA? Price the migration before the VPS",
-    "desc": "<p>On 8 December 2026, the European Commission designated AWS and Microsoft Azure under the Digital Markets Act. The companies have six mont",
-    "link": "https://dev.to/ricco020/leaving-aws-or-azure-after-the-dma-price-the-migration-before-the-vps-168p",
-    "topic": "aws"
-  },
-  {
-    "title": "Why We Built a Zero-Telemetry, Offline Security Scanner for Docker & MCP (Open-Source CLI + VS Code Extension)",
-    "desc": "<p>Most developer security scanners ask you to do the exact thing security engineers tell you never to do: <strong>upload the files most lik",
-    "link": "https://dev.to/oriancy/why-we-built-a-zero-telemetry-offline-security-scanner-for-docker-mcp-open-source-cli-vs-code-4cji",
+    "title": "Docker Networking Deep Dive: Bridge, Host, Overlay and Debugging Container DNS",
+    "desc": "<h1>\n  \n  \n  Docker Networking Deep Dive: Bridge, Host, Overlay and Debugging Container DNS\n</h1>\n\n<p>The container was running. The logs sa",
+    "link": "https://dev.to/sovrab/docker-networking-deep-dive-bridge-host-overlay-and-debugging-container-dns-2ejh",
     "topic": "docker"
   },
   {
-    "title": "Del commit a producci\u00f3n sin tocar la consola: desplegu\u00e9 un chatbot SQL con Terraform, Neon, Render y GitHub Actions",
-    "desc": "<blockquote>\n<p><strong>TL;DR</strong> \u2014 Automatic\u00e9 todo el ciclo de vida de <strong>Chat TSQL</strong>, un chatbot que traduce preguntas en",
-    "link": "https://dev.to/adriansalasepis/del-commit-a-produccion-sin-tocar-la-consola-desplegue-un-chatbot-sql-con-terraform-neon-render-goh",
-    "topic": "terraform"
+    "title": "Kubernetes events disappear after one hour on EKS. Here is how to keep them",
+    "desc": "<p><em>Why <code>kubectl get events</code> is empty when you finally look, three ways to keep events longer on Amazon EKS, and how to find t",
+    "link": "https://dev.to/ritompuzari/kubernetes-events-disappear-after-one-hour-on-eks-here-is-how-to-keep-them-20pg",
+    "topic": "kubernetes"
   },
   {
-    "title": "Why Microservices Fail: Problems Nobody Talks About",
-    "desc": "<p><strong>Most failed microservice projects don't fail because of the technology.</strong> They fail because the team took on the costs of ",
-    "link": "https://dev.to/mukhil_77/why-microservices-fail-problems-nobody-talks-about-2eki",
-    "topic": "general"
-  },
-  {
-    "title": "The Environment Variable Was Set. Which Process Read It?",
-    "desc": "<p>The variable prints correctly in your terminal. The service keeps using the old value. At this point somebody usually rereads the variabl",
-    "link": "https://dev.to/umeramindurrani/the-environment-variable-was-set-which-process-read-it-4hbf",
+    "title": "Building a Zero-Retention, RAM-Only MCP Server for Deterministic E-Invoice Validation (EN 16931 / XRechnung / UBL-TR)",
+    "desc": "<p>LLMs are great at summarizing unstructured documents, but they are notoriously unreliable when asked to validate strict regulatory XML sc",
+    "link": "https://dev.to/ajansblackgrisource/building-a-zero-retention-ram-only-mcp-server-for-deterministic-e-invoice-validation-en-16931--1lik",
     "topic": "general"
   }
 ]
