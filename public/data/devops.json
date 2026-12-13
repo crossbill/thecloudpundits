@@ -1,50 +1,50 @@
 [
   {
-    "title": "Daily Dose of DevOps \u2014 Metrics management: for regulated organizations",
-    "desc": "<h1>\n  \n  \n  Metrics management: for regulated organizations\n</h1>\n\n<p>The expensive failure is rarely the missing tool; it is the absent op",
-    "link": "https://dev.to/marco13moo/daily-dose-of-devops-metrics-management-for-regulated-organizations-2879",
+    "title": "Four Attacks on a GitHub Actions Release Approval Check (and Why Signed Commits Didn't Help)",
+    "desc": "<p>A \"two people must approve\" rule is a classic way to protect a release: one person requests it, a <em>different</em> person approves it, ",
+    "link": "https://dev.to/wamzii/four-attacks-on-a-github-actions-release-approval-check-and-why-signed-commits-didnt-help-49l7",
+    "topic": "secops"
+  },
+  {
+    "title": "The NSA Said \"Move to Post-Quantum Now.\" Here's the 15-Minute Audit for Your Network (Real Commands)",
+    "desc": "<p><strong>TL;DR:</strong> On December 2 the NSA told national security system owners to \"immediately accelerate\" their move to post-quantum",
+    "link": "https://dev.to/thinqtank/the-nsa-said-move-to-post-quantum-now-heres-the-15-minute-audit-for-your-network-real-commands-4nmn",
     "topic": "general"
   },
   {
-    "title": "Build a Small Company IT Lab with Ubuntu, SSH Keys, and Ansible",
-    "desc": "<h1>\n  \n  \n  A hands-on lab: three Ubuntu VMs, static IPs, group-based permissions, SSH key authentication, passwordless sudo, UFW, and your",
-    "link": "https://dev.to/caleb_ajibade/build-a-small-company-it-lab-with-ubuntu-ssh-keys-and-ansible-mi",
+    "title": "\u0421\u0430\u0439\u0442 \u043e\u0442\u043a\u0440\u044b\u0432\u0430\u0435\u0442\u0441\u044f \u043f\u043e IP, \u043d\u043e \u043d\u0435 \u043f\u043e \u0434\u043e\u043c\u0435\u043d\u0443: \u0447\u0442\u043e \u043f\u0440\u043e\u0432\u0435\u0440\u0438\u0442\u044c",
+    "desc": "<p>\u0410\u0434\u0440\u0435\u0441 \u0432\u0438\u0434\u0430 203.0.113.10 \u043e\u0442\u043a\u0440\u044b\u0432\u0430\u0435\u0442 \u0441\u0430\u0439\u0442, \u0430 example.com \u0432 \u0431\u0440\u0430\u0443\u0437\u0435\u0440\u0435 \u0432\u044b\u0434\u0430\u0451\u0442 \u043e\u0448\u0438\u0431\u043a\u0443. \u0417\u043d\u0430\u0447\u0438\u0442, \u0441\u0435\u0440\u0432\u0435\u0440 \u0438 \u0441\u0430\u0439\u0442 \u0436\u0438\u0432\u044b, \u0430 \u0441\u0432\u044f\u0437\u044c \u043c\u0435\u0436\u0434\u0443 \u0438\u043c\u0435\u043d\u0435\u043c \u0438 \u0441\u0435\u0440\u0432\u0435\u0440",
+    "link": "https://dev.to/souinihosting/sait-otkryvaietsia-po-ip-no-nie-po-domienu-chto-provierit-32",
     "topic": "general"
   },
   {
-    "title": "diff returned 1, and that was not an error: the three exit codes, the pipe that hides them, and cmp on bytes",
-    "desc": "<p>A deploy check ran <code>diff</code> between the config on disk and the config in the repository and<br />\ntreated any non-zero exit as \"",
-    "link": "https://dev.to/autocatsol/diff-returned-1-and-that-was-not-an-error-the-three-exit-codes-the-pipe-that-hides-them-and-cmp-5c7m",
+    "title": "Enshrouded, Icarus & Valheim Dedicated Servers in 2026: Real RAM, CPU & Port Benchmarks (Stop Guessing Slots)",
+    "desc": "<p>If you run co-op survival servers for a squad of 4\u201312 players, 2026 has made one thing painfully obvious: <strong>per-slot pricing and \"m",
+    "link": "https://dev.to/saner_yan_8f4c566f7dced53/enshrouded-icarus-valheim-dedicated-servers-in-2026-real-ram-cpu-port-benchmarks-stop-43j5",
     "topic": "general"
   },
   {
-    "title": "GitHub now blocks pull_request_target by default in public repositories. How to find the affected workflows, and whether to re-allow them",
-    "desc": "<p>If you maintain a public repository on GitHub, a workflow that used to run on every pull request may have stopped on 2 December 2026. Fro",
-    "link": "https://dev.to/aiholdingcompany/github-now-blocks-pullrequesttarget-by-default-in-public-repositories-how-to-find-the-affected-c7e",
+    "title": "The scheduler is the part that breaks",
+    "desc": "<p>Everyone talks about the model. The thing that decides whether any of my automation actually runs is a cron line and a machine I don't ow",
+    "link": "https://dev.to/ansaribilal/the-scheduler-is-the-part-that-breaks-328h",
     "topic": "general"
   },
   {
-    "title": "Falla cr\u00edtica de Microsoft IIS: c\u00f3mo saber si tus servidores est\u00e1n expuestos",
-    "desc": "<p>El viernes 11 de diciembre el MinTIC emiti\u00f3 una alerta de ciberseguridad que no es de rutina. Hay una vulnerabilidad cr\u00edtica en Microsoft",
-    "link": "https://dev.to/hlo21/falla-critica-de-microsoft-iis-como-saber-si-tus-servidores-estan-expuestos-2gj8",
-    "topic": "azure"
+    "title": "An empty scheduler report is not an empty inbox",
+    "desc": "<p>A scheduler command prints <code>[]</code>. Does that mean nobody has work waiting?</p>\n\n<p>Not in Mishe. <code>mishe due</code> is the s",
+    "link": "https://dev.to/ilya_mozerov_867dbdd91feb/an-empty-scheduler-report-is-not-an-empty-inbox-2j65",
+    "topic": "general"
   },
   {
-    "title": "Docker Networking Deep Dive: Bridge, Host, Overlay and Debugging Container DNS",
-    "desc": "<h1>\n  \n  \n  Docker Networking Deep Dive: Bridge, Host, Overlay and Debugging Container DNS\n</h1>\n\n<p>The container was running. The logs sa",
-    "link": "https://dev.to/sovrab/docker-networking-deep-dive-bridge-host-overlay-and-debugging-container-dns-2ejh",
-    "topic": "docker"
+    "title": "Cron for a small SaaS: 10 schedules and a tiny Node.js preview script",
+    "desc": "<p>A cron expression has five fields: minute, hour, day of month, month and day of week. Most small SaaS jobs fit ten patterns: nightly back",
+    "link": "https://dev.to/edgrows/cron-for-a-small-saas-10-schedules-and-a-tiny-nodejs-preview-script-3032",
+    "topic": "general"
   },
   {
-    "title": "Kubernetes events disappear after one hour on EKS. Here is how to keep them",
-    "desc": "<p><em>Why <code>kubectl get events</code> is empty when you finally look, three ways to keep events longer on Amazon EKS, and how to find t",
-    "link": "https://dev.to/ritompuzari/kubernetes-events-disappear-after-one-hour-on-eks-here-is-how-to-keep-them-20pg",
-    "topic": "kubernetes"
-  },
-  {
-    "title": "Building a Zero-Retention, RAM-Only MCP Server for Deterministic E-Invoice Validation (EN 16931 / XRechnung / UBL-TR)",
-    "desc": "<p>LLMs are great at summarizing unstructured documents, but they are notoriously unreliable when asked to validate strict regulatory XML sc",
-    "link": "https://dev.to/ajansblackgrisource/building-a-zero-retention-ram-only-mcp-server-for-deterministic-e-invoice-validation-en-16931--1lik",
+    "title": "When cert-manager stops renewing: reading the Certificate, Order, and Challenge chain",
+    "desc": "<p>cert-manager breaks politely. that's the whole problem with it.</p>\n\n<p>no crashloopbackoff, no 500s, nothing pages. the Certificate obje",
+    "link": "https://dev.to/xdsai/when-cert-manager-stops-renewing-reading-the-certificate-order-and-challenge-chain-1nig",
     "topic": "general"
   }
 ]
