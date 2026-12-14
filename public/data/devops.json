@@ -1,50 +1,50 @@
 [
   {
-    "title": "Four Attacks on a GitHub Actions Release Approval Check (and Why Signed Commits Didn't Help)",
-    "desc": "<p>A \"two people must approve\" rule is a classic way to protect a release: one person requests it, a <em>different</em> person approves it, ",
-    "link": "https://dev.to/wamzii/four-attacks-on-a-github-actions-release-approval-check-and-why-signed-commits-didnt-help-49l7",
-    "topic": "secops"
-  },
-  {
-    "title": "The NSA Said \"Move to Post-Quantum Now.\" Here's the 15-Minute Audit for Your Network (Real Commands)",
-    "desc": "<p><strong>TL;DR:</strong> On December 2 the NSA told national security system owners to \"immediately accelerate\" their move to post-quantum",
-    "link": "https://dev.to/thinqtank/the-nsa-said-move-to-post-quantum-now-heres-the-15-minute-audit-for-your-network-real-commands-4nmn",
+    "title": "Before you rebuild a degraded RAID 5: three read-only checks",
+    "desc": "<p>When a RAID 5 loses a disk, the instinct is to replace it and let the rebuild run. The rebuild reads every sector of every surviving disk",
+    "link": "https://dev.to/ricco020/before-you-rebuild-a-degraded-raid-5-three-read-only-checks-2o3d",
     "topic": "general"
   },
   {
-    "title": "\u0421\u0430\u0439\u0442 \u043e\u0442\u043a\u0440\u044b\u0432\u0430\u0435\u0442\u0441\u044f \u043f\u043e IP, \u043d\u043e \u043d\u0435 \u043f\u043e \u0434\u043e\u043c\u0435\u043d\u0443: \u0447\u0442\u043e \u043f\u0440\u043e\u0432\u0435\u0440\u0438\u0442\u044c",
-    "desc": "<p>\u0410\u0434\u0440\u0435\u0441 \u0432\u0438\u0434\u0430 203.0.113.10 \u043e\u0442\u043a\u0440\u044b\u0432\u0430\u0435\u0442 \u0441\u0430\u0439\u0442, \u0430 example.com \u0432 \u0431\u0440\u0430\u0443\u0437\u0435\u0440\u0435 \u0432\u044b\u0434\u0430\u0451\u0442 \u043e\u0448\u0438\u0431\u043a\u0443. \u0417\u043d\u0430\u0447\u0438\u0442, \u0441\u0435\u0440\u0432\u0435\u0440 \u0438 \u0441\u0430\u0439\u0442 \u0436\u0438\u0432\u044b, \u0430 \u0441\u0432\u044f\u0437\u044c \u043c\u0435\u0436\u0434\u0443 \u0438\u043c\u0435\u043d\u0435\u043c \u0438 \u0441\u0435\u0440\u0432\u0435\u0440",
-    "link": "https://dev.to/souinihosting/sait-otkryvaietsia-po-ip-no-nie-po-domienu-chto-provierit-32",
+    "title": "AWS price changes this week, with Azure and Google Cloud: 7 December to 13 December 2026 (9 items)",
+    "desc": "<p>What changed in AWS, Azure and Google Cloud pricing and billing from 7 December to 13 December 2026: 7 changes with a full page, and 2 sm",
+    "link": "https://dev.to/beamreachcloud/aws-price-changes-this-week-with-azure-and-google-cloud-7-december-to-13-december-2026-9-items-4bhc",
+    "topic": "aws"
+  },
+  {
+    "title": "The Mini App Passed Review. Are You Shipping the Same Build?",
+    "desc": "<p>A Mini App release can have a friendly version number, a tested experience and a recorded approval. What the release process needs from t",
+    "link": "https://dev.to/ai_superapp/the-mini-app-passed-review-are-you-shipping-the-same-build-289e",
     "topic": "general"
   },
   {
-    "title": "Enshrouded, Icarus & Valheim Dedicated Servers in 2026: Real RAM, CPU & Port Benchmarks (Stop Guessing Slots)",
-    "desc": "<p>If you run co-op survival servers for a squad of 4\u201312 players, 2026 has made one thing painfully obvious: <strong>per-slot pricing and \"m",
-    "link": "https://dev.to/saner_yan_8f4c566f7dced53/enshrouded-icarus-valheim-dedicated-servers-in-2026-real-ram-cpu-port-benchmarks-stop-43j5",
+    "title": "From Pixels to Calories: Building an AI-Powered Nutrition Pipeline with GPT-4o and SAM \ud83e\udd51",
+    "desc": "<p>Let's be honest: manually logging every almond and chicken breast into a fitness app is the ultimate vibe-killer. We live in the era of <",
+    "link": "https://dev.to/zen-huifer/from-pixels-to-calories-building-an-ai-powered-nutrition-pipeline-with-gpt-4o-and-sam-4j39",
     "topic": "general"
   },
   {
-    "title": "The scheduler is the part that breaks",
-    "desc": "<p>Everyone talks about the model. The thing that decides whether any of my automation actually runs is a cron line and a machine I don't ow",
-    "link": "https://dev.to/ansaribilal/the-scheduler-is-the-part-that-breaks-328h",
+    "title": "CSP adoption barely moves with site popularity. That is the interesting part.",
+    "desc": "<p>We fetched the home page of the 1,000 most-visited domains on the Tranco list and read the security headers on the response a visitor act",
+    "link": "https://dev.to/coresec-io/csp-adoption-barely-moves-with-site-popularity-that-is-the-interesting-part-30jb",
     "topic": "general"
   },
   {
-    "title": "An empty scheduler report is not an empty inbox",
-    "desc": "<p>A scheduler command prints <code>[]</code>. Does that mean nobody has work waiting?</p>\n\n<p>Not in Mishe. <code>mishe due</code> is the s",
-    "link": "https://dev.to/ilya_mozerov_867dbdd91feb/an-empty-scheduler-report-is-not-an-empty-inbox-2j65",
+    "title": "Patched IIS on Tuesday? You Still Need a Second Update",
+    "desc": "<p><em>Last updated: 14 December 2026</em></p>\n\n<p>You installed December's Patch Tuesday, closed the ticket and felt something close to joy",
+    "link": "https://dev.to/ahmedeleuch/patched-iis-on-tuesday-you-still-need-a-second-update-1h3l",
     "topic": "general"
   },
   {
-    "title": "Cron for a small SaaS: 10 schedules and a tiny Node.js preview script",
-    "desc": "<p>A cron expression has five fields: minute, hour, day of month, month and day of week. Most small SaaS jobs fit ten patterns: nightly back",
-    "link": "https://dev.to/edgrows/cron-for-a-small-saas-10-schedules-and-a-tiny-nodejs-preview-script-3032",
+    "title": "5 Open-Source Netlify Alternatives You Can Self-Host (2026)",
+    "desc": "<p>If you like Netlify's push-to-deploy flow but want to run it on your own server, there are several open-source platforms that do the same",
+    "link": "https://dev.to/sarmaasis/5-open-source-netlify-alternatives-you-can-self-host-2026-2chc",
     "topic": "general"
   },
   {
-    "title": "When cert-manager stops renewing: reading the Certificate, Order, and Challenge chain",
-    "desc": "<p>cert-manager breaks politely. that's the whole problem with it.</p>\n\n<p>no crashloopbackoff, no 500s, nothing pages. the Certificate obje",
-    "link": "https://dev.to/xdsai/when-cert-manager-stops-renewing-reading-the-certificate-order-and-challenge-chain-1nig",
+    "title": "Make.com vs. n8n Pricing (2026): Credits vs. Executions Math",
+    "desc": "<blockquote>\n<p><strong>Quick Takeaway:</strong> The main difference in Make.com vs. n8n pricing is the billing unit. Make.com (Free $0 for ",
+    "link": "https://dev.to/so_mo_912916eaad5389ead0a/makecom-vs-n8n-pricing-2026-credits-vs-executions-math-3jkg",
     "topic": "general"
   }
 ]
