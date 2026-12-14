@@ -1,50 +1,50 @@
 [
   {
-    "title": "Before you rebuild a degraded RAID 5: three read-only checks",
-    "desc": "<p>When a RAID 5 loses a disk, the instinct is to replace it and let the rebuild run. The rebuild reads every sector of every surviving disk",
-    "link": "https://dev.to/ricco020/before-you-rebuild-a-degraded-raid-5-three-read-only-checks-2o3d",
+    "title": "How I deploy a clinic app without anyone seeing a 502",
+    "desc": "<p>mbbsdr.com is an appointment and digital prescription system that doctors use every day. If a doctor is halfway through writing a prescri",
+    "link": "https://dev.to/mrmamshad/how-i-deploy-a-clinic-app-without-anyone-seeing-a-502-5hl9",
     "topic": "general"
   },
   {
-    "title": "AWS price changes this week, with Azure and Google Cloud: 7 December to 13 December 2026 (9 items)",
-    "desc": "<p>What changed in AWS, Azure and Google Cloud pricing and billing from 7 December to 13 December 2026: 7 changes with a full page, and 2 sm",
-    "link": "https://dev.to/beamreachcloud/aws-price-changes-this-week-with-azure-and-google-cloud-7-december-to-13-december-2026-9-items-4bhc",
-    "topic": "aws"
+    "title": "We stopped downloading our postcode zone file during the Docker build and ADD unpacked it instead",
+    "desc": "<p>The label service prices every parcel by zone, and the zones come from a postcode file our commercial team publishes as a tar.gz archive ",
+    "link": "https://dev.to/sergey_shinder_ab2d943365/we-stopped-downloading-our-postcode-zone-file-during-the-docker-build-and-add-unpacked-it-instead-3h9k",
+    "topic": "docker"
   },
   {
-    "title": "The Mini App Passed Review. Are You Shipping the Same Build?",
-    "desc": "<p>A Mini App release can have a friendly version number, a tested experience and a recorded approval. What the release process needs from t",
-    "link": "https://dev.to/ai_superapp/the-mini-app-passed-review-are-you-shipping-the-same-build-289e",
+    "title": "Your app is running. Why is Nginx returning 502?",
+    "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cfor",
+    "link": "https://dev.to/daniel_carvajal_7afbd0082/your-app-is-running-why-is-nginx-returning-502-d6f",
     "topic": "general"
   },
   {
-    "title": "From Pixels to Calories: Building an AI-Powered Nutrition Pipeline with GPT-4o and SAM \ud83e\udd51",
-    "desc": "<p>Let's be honest: manually logging every almond and chicken breast into a fitness app is the ultimate vibe-killer. We live in the era of <",
-    "link": "https://dev.to/zen-huifer/from-pixels-to-calories-building-an-ai-powered-nutrition-pipeline-with-gpt-4o-and-sam-4j39",
+    "title": "Why Your Japan Travel eSIM Breaks ChatGPT & TikTok: S8HR Roaming, Exit IPs, and How to Check Before You Fly",
+    "desc": "<p><em>Full disclosure: I'm the founder of <a href=\"https://www.uyosim.com/en\" rel=\"noopener noreferrer\">UYO eSIM</a>. While building and au",
+    "link": "https://dev.to/kyrenc348code/why-your-japan-travel-esim-breaks-chatgpt-tiktok-s8hr-roaming-exit-ips-and-how-to-check-before-2cnl",
+    "topic": "openai"
+  },
+  {
+    "title": "VPS konumunu tahminle de\u011fil, gecikmeyi \u00f6l\u00e7erek se\u00e7mek",
+    "desc": "<p><em>Bilgi: <a href=\"https://buran.host/tr\" rel=\"noopener noreferrer\">Buran.host</a> ad\u0131nda k\u00fc\u00e7\u00fck bir VPS sa\u011flay\u0131c\u0131s\u0131 i\u015fletiyorum. A\u015fa\u011f\u0131da",
+    "link": "https://dev.to/buranhost/vps-konumunu-tahminle-degil-gecikmeyi-olcerek-secmek-3l4n",
     "topic": "general"
   },
   {
-    "title": "CSP adoption barely moves with site popularity. That is the interesting part.",
-    "desc": "<p>We fetched the home page of the 1,000 most-visited domains on the Tranco list and read the security headers on the response a visitor act",
-    "link": "https://dev.to/coresec-io/csp-adoption-barely-moves-with-site-popularity-that-is-the-interesting-part-30jb",
+    "title": "C\u00f3mo elegir la ubicaci\u00f3n de tu VPS midiendo la latencia, no adivinando",
+    "desc": "<p><em>Aviso: llevo <a href=\"https://buran.host/es\" rel=\"noopener noreferrer\">Buran.host</a>, un peque\u00f1o proveedor de VPS. Todo lo que sigue",
+    "link": "https://dev.to/buranhost/como-elegir-la-ubicacion-de-tu-vps-midiendo-la-latencia-no-adivinando-5g01",
     "topic": "general"
   },
   {
-    "title": "Patched IIS on Tuesday? You Still Need a Second Update",
-    "desc": "<p><em>Last updated: 14 December 2026</em></p>\n\n<p>You installed December's Patch Tuesday, closed the ticket and felt something close to joy",
-    "link": "https://dev.to/ahmedeleuch/patched-iis-on-tuesday-you-still-need-a-second-update-1h3l",
+    "title": "Choisir l'emplacement de son VPS en mesurant la latence, pas au feeling",
+    "desc": "<p><em>Transparence : je g\u00e8re <a href=\"https://buran.host/fr\" rel=\"noopener noreferrer\">Buran.host</a>, un petit h\u00e9bergeur VPS. Tout ce qui ",
+    "link": "https://dev.to/buranhost/choisir-lemplacement-de-son-vps-en-mesurant-la-latence-pas-au-feeling-22dm",
     "topic": "general"
   },
   {
-    "title": "5 Open-Source Netlify Alternatives You Can Self-Host (2026)",
-    "desc": "<p>If you like Netlify's push-to-deploy flow but want to run it on your own server, there are several open-source platforms that do the same",
-    "link": "https://dev.to/sarmaasis/5-open-source-netlify-alternatives-you-can-self-host-2026-2chc",
-    "topic": "general"
-  },
-  {
-    "title": "Make.com vs. n8n Pricing (2026): Credits vs. Executions Math",
-    "desc": "<blockquote>\n<p><strong>Quick Takeaway:</strong> The main difference in Make.com vs. n8n pricing is the billing unit. Make.com (Free $0 for ",
-    "link": "https://dev.to/so_mo_912916eaad5389ead0a/makecom-vs-n8n-pricing-2026-credits-vs-executions-math-3jkg",
+    "title": "How do I block the IPs that scan my server for .env and wp-login.php, before they hit me?",
+    "desc": "<p>Put any server on the internet and look at the nginx access log an hour later. You will see lines like these, from addresses you have nev",
+    "link": "https://dev.to/kaptraxyz/how-do-i-block-the-ips-that-scan-my-server-for-env-and-wp-loginphp-before-they-hit-me-2gch",
     "topic": "general"
   }
 ]
