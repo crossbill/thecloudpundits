@@ -1,50 +1,50 @@
 [
   {
-    "title": "How I deploy a clinic app without anyone seeing a 502",
-    "desc": "<p>mbbsdr.com is an appointment and digital prescription system that doctors use every day. If a doctor is halfway through writing a prescri",
-    "link": "https://dev.to/mrmamshad/how-i-deploy-a-clinic-app-without-anyone-seeing-a-502-5hl9",
-    "topic": "general"
-  },
-  {
-    "title": "We stopped downloading our postcode zone file during the Docker build and ADD unpacked it instead",
-    "desc": "<p>The label service prices every parcel by zone, and the zones come from a postcode file our commercial team publishes as a tar.gz archive ",
-    "link": "https://dev.to/sergey_shinder_ab2d943365/we-stopped-downloading-our-postcode-zone-file-during-the-docker-build-and-add-unpacked-it-instead-3h9k",
-    "topic": "docker"
-  },
-  {
-    "title": "Your app is running. Why is Nginx returning 502?",
+    "title": "Runbook Revision: Who Chose It, and What Proves It Ran",
     "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cfor",
-    "link": "https://dev.to/daniel_carvajal_7afbd0082/your-app-is-running-why-is-nginx-returning-502-d6f",
+    "link": "https://dev.to/ntctech/runbook-revision-who-chose-it-and-what-proves-it-ran-2k7d",
     "topic": "general"
   },
   {
-    "title": "Why Your Japan Travel eSIM Breaks ChatGPT & TikTok: S8HR Roaming, Exit IPs, and How to Check Before You Fly",
-    "desc": "<p><em>Full disclosure: I'm the founder of <a href=\"https://www.uyosim.com/en\" rel=\"noopener noreferrer\">UYO eSIM</a>. While building and au",
-    "link": "https://dev.to/kyrenc348code/why-your-japan-travel-esim-breaks-chatgpt-tiktok-s8hr-roaming-exit-ips-and-how-to-check-before-2cnl",
-    "topic": "openai"
-  },
-  {
-    "title": "VPS konumunu tahminle de\u011fil, gecikmeyi \u00f6l\u00e7erek se\u00e7mek",
-    "desc": "<p><em>Bilgi: <a href=\"https://buran.host/tr\" rel=\"noopener noreferrer\">Buran.host</a> ad\u0131nda k\u00fc\u00e7\u00fck bir VPS sa\u011flay\u0131c\u0131s\u0131 i\u015fletiyorum. A\u015fa\u011f\u0131da",
-    "link": "https://dev.to/buranhost/vps-konumunu-tahminle-degil-gecikmeyi-olcerek-secmek-3l4n",
+    "title": "A zero-trust Istio mesh in 3 months, after 1.5 years of being blocked",
+    "desc": "<p>An iGaming and crypto company was preparing a regulated launch in New Jersey. The state's gaming rules (N.J.A.C. 13:69O and the GLI-19 st",
+    "link": "https://dev.to/kubmeta/a-zero-trust-istio-mesh-in-3-months-after-15-years-of-being-blocked-1ppk",
     "topic": "general"
   },
   {
-    "title": "C\u00f3mo elegir la ubicaci\u00f3n de tu VPS midiendo la latencia, no adivinando",
-    "desc": "<p><em>Aviso: llevo <a href=\"https://buran.host/es\" rel=\"noopener noreferrer\">Buran.host</a>, un peque\u00f1o proveedor de VPS. Todo lo que sigue",
-    "link": "https://dev.to/buranhost/como-elegir-la-ubicacion-de-tu-vps-midiendo-la-latencia-no-adivinando-5g01",
+    "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
+    "desc": "<p>A coupon note could steer my AI SRE's root cause. In 12 of 40 live runs, it did, and the agent posted the result to a GitHub issue.</p>\n\n",
+    "link": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
+    "topic": "aws"
+  },
+  {
+    "title": "Safer Helm 4 Upgrades: Pinning, Server-Side Apply, Auto-Rollback and Stuck Releases",
+    "desc": "<p><em>This post was adapted from my original blog article with AI assistance. I reviewed the content before publishing.</em></p>\n\n<p>Most H",
+    "link": "https://dev.to/antikilahdjs/safer-helm-4-upgrades-pinning-server-side-apply-auto-rollback-and-stuck-releases-3ihk",
     "topic": "general"
   },
   {
-    "title": "Choisir l'emplacement de son VPS en mesurant la latence, pas au feeling",
-    "desc": "<p><em>Transparence : je g\u00e8re <a href=\"https://buran.host/fr\" rel=\"noopener noreferrer\">Buran.host</a>, un petit h\u00e9bergeur VPS. Tout ce qui ",
-    "link": "https://dev.to/buranhost/choisir-lemplacement-de-son-vps-en-mesurant-la-latence-pas-au-feeling-22dm",
+    "title": "Upgrading nginx: changes the CHANGES file doesn't tell you about",
+    "desc": "<p>Before upgrading nginx, the usual step is to read CHANGES and check what the upgrade affects. But some changes that cause problems after ",
+    "link": "https://dev.to/shinagawa-web/upgrading-nginx-changes-the-changes-file-doesnt-tell-you-about-18ii",
     "topic": "general"
   },
   {
-    "title": "How do I block the IPs that scan my server for .env and wp-login.php, before they hit me?",
-    "desc": "<p>Put any server on the internet and look at the nginx access log an hour later. You will see lines like these, from addresses you have nev",
-    "link": "https://dev.to/kaptraxyz/how-do-i-block-the-ips-that-scan-my-server-for-env-and-wp-loginphp-before-they-hit-me-2gch",
+    "title": "Your agent rewrote a 25 MB log 287 GB worth. I built a write budget to catch it.",
+    "desc": "<p>Your coding agent has a token budget, a context budget, maybe a dollar budget. Does it have a disk-write budget?</p>\n\n<p>In November 2026",
+    "link": "https://dev.to/techdevfun/your-agent-rewrote-a-25-mb-log-287-gb-worth-i-built-a-write-budget-to-catch-it-pnj",
+    "topic": "general"
+  },
+  {
+    "title": "All my side projects run on AWS for $6 a month. Here's the bill",
+    "desc": "<p>In November, all my projects ran on AWS for <strong>$6.13</strong>: site, API, database, email and file storage for six domains. Half of ",
+    "link": "https://dev.to/rfoel/all-my-side-projects-run-on-aws-for-6-a-month-heres-the-bill-465n",
+    "topic": "aws"
+  },
+  {
+    "title": "Free DDoS Protection in India (2027): What 'Free' Really Covers, and 3 Tests to Check It",
+    "desc": "<p>\"Free DDoS protection\" on an Indian hosting page usually means one of three different things. Only one of them protects a server's SSH, R",
+    "link": "https://dev.to/rkprachit/free-ddos-protection-in-india-2027-what-free-really-covers-and-3-tests-to-check-it-2emp",
     "topic": "general"
   }
 ]
