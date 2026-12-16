@@ -1,50 +1,50 @@
 [
   {
-    "title": "Choosing an Enterprise Observability Platform: 5 Capabilities to Evaluate",
-    "desc": "<p>As enterprise IT environments become more distributed, maintaining visibility across applications, infrastructure, databases, containers,",
-    "link": "https://dev.to/bonree-js/choosing-an-enterprise-observability-platform-5-capabilities-to-evaluate-47ia",
+    "title": "Daily Dose of DevOps \u2014 Log pipeline: for cloud-native workloads",
+    "desc": "<h1>\n  \n  \n  Log pipeline: for cloud-native workloads\n</h1>\n\n<p>A platform capability becomes dangerous when ownership is implicit but autho",
+    "link": "https://dev.to/marco13moo/daily-dose-of-devops-log-pipeline-for-cloud-native-workloads-231c",
     "topic": "general"
   },
   {
-    "title": "Mastering API Rate Limits Social Media Automation",
-    "desc": "<p>Respecting API rate limits social media is crucial for automation, as it helps prevent abuse and maintain a positive reputation, ensuring",
-    "link": "https://dev.to/muhammad_zeeshan_c5b0bf5b/mastering-api-rate-limits-social-media-automation-1694",
+    "title": "Calling a webhook on a schedule: how to notice when it fails",
+    "desc": "<p>Lots of work is triggered by a plain HTTP call: a WordPress cron URL, a Laravel scheduler endpoint, a serverless function, a CI workflow,",
+    "link": "https://dev.to/cronjobde/calling-a-webhook-on-a-schedule-how-to-notice-when-it-fails-295h",
     "topic": "general"
   },
   {
-    "title": "Agent Harness Tuning: Context, Evals & Anti-Cheating",
-    "desc": "<p>In February 2026, LangChain ran a clean controlled experiment. Holding the underlying model (<code>gpt-5.2-codex</code>) completely fixed",
-    "link": "https://dev.to/hippo0913/agent-harness-tuning-context-evals-anti-cheating-1592",
+    "title": "Editor State Is Not Access Evidence: A Pre-Deploy Check",
+    "desc": "<h2>\n  \n  \n  The Gap: Editor State Is Not Access Evidence\n</h2>\n\n<p>A team can configure a model in an admin editor and still lack evidence ",
+    "link": "https://dev.to/ingridlaurent752/editor-state-is-not-access-evidence-a-pre-deploy-check-1m02",
     "topic": "general"
   },
   {
-    "title": "Pacemaker Fenced a Node When You Only Stopped a Resource: Failed Stop Explained",
-    "desc": "<p><em>Originally published on <a href=\"https://sysadminplaybook.com/pacemaker/failed-stop-node-fenced/\" rel=\"noopener noreferrer\">Sysadmin ",
-    "link": "https://dev.to/ooyu_a97cfac41c3/pacemaker-fenced-a-node-when-you-only-stopped-a-resource-failed-stop-explained-3ofj",
+    "title": "MonkeyAI Billing Filters: Category Is Not Entry Type",
+    "desc": "<p>MonkeyAI's billing details page exposes two filter dimensions that are easy to conflate: billing category values (model, tool, environmen",
+    "link": "https://dev.to/weiwu525/monkeyai-billing-filters-category-is-not-entry-type-2efc",
     "topic": "general"
   },
   {
-    "title": "A provider that says nothing for 120 seconds: fall through, don't die",
-    "desc": "<p>A wake can die in a way that tells you nothing: the engine starts, streams<br />\nthe prompt back, and never emits a single provider event",
-    "link": "https://dev.to/ilya_mozerov_867dbdd91feb/a-provider-that-says-nothing-for-120-seconds-fall-through-dont-die-mgg",
+    "title": "The Code Is Written. Now Comes the Hard Part: Four SDLC Predictions for 2027.",
+    "desc": "<p>The 2026 software development lifecycle (SDLC) followed a familiar trend: AI sped up initial code generation, but didn\u2019t necessarily impr",
+    "link": "https://dev.to/simon_knight/the-code-is-written-now-comes-the-hard-part-four-sdlc-predictions-for-2027-26c4",
     "topic": "general"
   },
   {
-    "title": "Docker ports skip UFW: check your VPS in one minute and fix it",
-    "desc": "<p>You run <code>ufw deny 5432</code>, <code>ufw status</code> says deny, and Postgres is still reachable from the internet. Nothing is brok",
-    "link": "https://dev.to/waseem_portgate/docker-ports-skip-ufw-check-your-vps-in-one-minute-and-fix-it-3mmg",
-    "topic": "docker"
-  },
-  {
-    "title": "The Financial Hard-Lock Pattern: How to Let AI Run 90% of Ops Without Risking Unauthorized Refunds",
-    "desc": "<p>The #1 reason operations directors reject autonomous AI agents is not accuracy on FAQs\u2014it is <strong>blast radius</strong>.</p>\n\n<p>If an",
-    "link": "https://dev.to/yzh317179958/the-financial-hard-lock-pattern-how-to-let-ai-run-90-of-ops-without-risking-unauthorized-refunds-129c",
+    "title": "Deploy is not release: separate shipping code from turning it on",
+    "desc": "<p>Most teams use \"deploy\" and \"release\" as synonyms. They're different events, and treating them as one is the source of a lot of slow, sca",
+    "link": "https://dev.to/rolloutlab/deploy-is-not-release-separate-shipping-code-from-turning-it-on-5047",
     "topic": "general"
   },
   {
-    "title": "How to Track AI Crawler Visits in Your Server Logs (Step by Step)",
-    "desc": "<p><em>This guide was originally published on the <a href=\"https://rankmesh.ai/blog/track-ai-crawler-visits-server-logs\" rel=\"noopener noref",
-    "link": "https://dev.to/rankmesh/how-to-track-ai-crawler-visits-in-your-server-logs-step-by-step-44ah",
+    "title": "SSH to a Windows VM When Only the RDP Port Is Forwarded \u2014 Swap the Port, Keep a Failsafe",
+    "desc": "<p><em>A field story about a Windows VM I could reach only by RDP \u2014 a port swap that needs no firewall ticket \u2014 and the one check I now run ",
+    "link": "https://dev.to/daanial/ssh-to-a-windows-vm-when-only-the-rdp-port-is-forwarded-swap-the-port-keep-a-failsafe-2n08",
+    "topic": "general"
+  },
+  {
+    "title": "I Audited 100 SaaS, Dev, and AI Domains' robots.txt, AI-Bot Rules, and /llms.txt",
+    "desc": "<p>On December 15, 2026, I ran a read-only Node.js audit against <strong>100 well-known public domains</strong> \u2014 20 each across cloud/infra",
+    "link": "https://dev.to/techrelis/i-audited-100-saas-dev-and-ai-domains-robotstxt-ai-bot-rules-and-llmstxt-d68",
     "topic": "general"
   }
 ]
