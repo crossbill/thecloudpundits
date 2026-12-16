@@ -1,8 +1,32 @@
 [
   {
-    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
     "desc": "",
-    "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "topic": "general"
+  },
+  {
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "desc": "",
+    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "topic": "general"
+  },
+  {
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "desc": "",
+    "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "topic": "general"
+  },
+  {
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "desc": "",
+    "link": "https://huggingface.co/blog/diffusersjs",
+    "topic": "general"
+  },
+  {
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "desc": "",
+    "link": "https://huggingface.co/blog/phonon-small",
     "topic": "general"
   },
   {
@@ -18,33 +42,9 @@
     "topic": "huggingface"
   },
   {
-    "title": "The Open Data Behind Nemotron Models",
-    "desc": "",
-    "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-    "topic": "general"
-  },
-  {
     "title": "Training the next Olmo with Google Cloud TPUs",
     "desc": "",
     "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
     "topic": "gcp"
-  },
-  {
-    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-    "desc": "",
-    "link": "https://huggingface.co/blog/qvac/transcribepsy2",
-    "topic": "general"
-  },
-  {
-    "title": "Phonon TTS now speaks 15 languages",
-    "desc": "",
-    "link": "https://huggingface.co/blog/phonon-15-languages",
-    "topic": "general"
-  },
-  {
-    "title": "Accelerating Color\u2019s beta development with open models",
-    "desc": "",
-    "link": "https://huggingface.co/blog/color-speech",
-    "topic": "general"
   }
 ]
