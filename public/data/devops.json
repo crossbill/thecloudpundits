@@ -1,50 +1,50 @@
 [
   {
-    "title": "Daily Dose of DevOps \u2014 Log pipeline: for cloud-native workloads",
-    "desc": "<h1>\n  \n  \n  Log pipeline: for cloud-native workloads\n</h1>\n\n<p>A platform capability becomes dangerous when ownership is implicit but autho",
-    "link": "https://dev.to/marco13moo/daily-dose-of-devops-log-pipeline-for-cloud-native-workloads-231c",
+    "title": "Why paper checklists fail field crews, and a free offline checklist app to try",
+    "desc": "<p>Cleaning, facility, property and maintenance crews work on checklists all day. Most of those checklists still live on paper or in a PDF s",
+    "link": "https://dev.to/sergenassar/why-paper-checklists-fail-field-crews-and-a-free-offline-checklist-app-to-try-361a",
     "topic": "general"
   },
   {
-    "title": "Calling a webhook on a schedule: how to notice when it fails",
-    "desc": "<p>Lots of work is triggered by a plain HTTP call: a WordPress cron URL, a Laravel scheduler endpoint, a serverless function, a CI workflow,",
-    "link": "https://dev.to/cronjobde/calling-a-webhook-on-a-schedule-how-to-notice-when-it-fails-295h",
+    "title": "One in three HTTPS sites still accepts TLS 1.0: certificates and protocols across 3.4 million sites",
+    "desc": "<p>TLS 1.3 is now close to universal. That is the good news. The rest of the picture is less tidy: old protocol versions are still switched ",
+    "link": "https://dev.to/rustxj/one-in-three-https-sites-still-accepts-tls-10-certificates-and-protocols-across-34-million-sites-2de",
     "topic": "general"
   },
   {
-    "title": "Editor State Is Not Access Evidence: A Pre-Deploy Check",
-    "desc": "<h2>\n  \n  \n  The Gap: Editor State Is Not Access Evidence\n</h2>\n\n<p>A team can configure a model in an admin editor and still lack evidence ",
-    "link": "https://dev.to/ingridlaurent752/editor-state-is-not-access-evidence-a-pre-deploy-check-1m02",
+    "title": "Brecha en Redsys: qu\u00e9 revisar si tu tarjeta qued\u00f3 expuesta",
+    "desc": "<p>El correo le lleg\u00f3 a un periodista de Xataka y no mencionaba a Redsys por ning\u00fan lado. Hablaba de un incidente de seguridad en una \u201cplata",
+    "link": "https://dev.to/hlo21/brecha-en-redsys-que-revisar-si-tu-tarjeta-quedo-expuesta-314d",
     "topic": "general"
   },
   {
-    "title": "MonkeyAI Billing Filters: Category Is Not Entry Type",
-    "desc": "<p>MonkeyAI's billing details page exposes two filter dimensions that are easy to conflate: billing category values (model, tool, environmen",
-    "link": "https://dev.to/weiwu525/monkeyai-billing-filters-category-is-not-entry-type-2efc",
+    "title": "A free 90-minute Kubernetes workshop in your browser: namespaces, the reconcile loop, operators, autoscaling and GitOps",
+    "desc": "<p>On December 10 I ran a workshop at Stevens Institute of Technology, and it is now open to everyone on damn.academy for free. It takes 90 ",
+    "link": "https://dev.to/tym83/a-free-90-minute-kubernetes-workshop-in-your-browser-namespaces-the-reconcile-loop-operators-1g95",
+    "topic": "kubernetes"
+  },
+  {
+    "title": "Open-source Microsoft Teams alternatives: Rusty Teams, Rocket.Chat and Mattermost compared",
+    "desc": "<p>We earn commissions when you shop through the links below.</p>\n\n<p>This week a native Microsoft Teams client written in Rust showed up on",
+    "link": "https://dev.to/ididmyown/open-source-microsoft-teams-alternatives-rusty-teams-rocketchat-and-mattermost-compared-52d4",
+    "topic": "azure"
+  },
+  {
+    "title": "WireGuard vs OpenVPN on a VPS: Setup, Performance and Troubleshooting",
+    "desc": "<h1>\n  \n  \n  WireGuard vs OpenVPN on a VPS: Setup, Performance and Troubleshooting\n</h1>\n\n<p>When I need a private path into a VPS \u2014 admin a",
+    "link": "https://dev.to/sovrab/wireguard-vs-openvpn-on-a-vps-setup-performance-and-troubleshooting-249h",
     "topic": "general"
   },
   {
-    "title": "The Code Is Written. Now Comes the Hard Part: Four SDLC Predictions for 2027.",
-    "desc": "<p>The 2026 software development lifecycle (SDLC) followed a familiar trend: AI sped up initial code generation, but didn\u2019t necessarily impr",
-    "link": "https://dev.to/simon_knight/the-code-is-written-now-comes-the-hard-part-four-sdlc-predictions-for-2027-26c4",
-    "topic": "general"
+    "title": "Kubernetes Time Machine: twelve years of Kubernetes in one browser tab",
+    "desc": "<p>An engineer who came to Kubernetes in 2024 finds Deployments, Ingress, RBAC, and CRDs already in place, but often doesn't know what probl",
+    "link": "https://dev.to/tym83/kubernetes-time-machine-twelve-years-of-kubernetes-in-one-browser-tab-4lb6",
+    "topic": "kubernetes"
   },
   {
-    "title": "Deploy is not release: separate shipping code from turning it on",
-    "desc": "<p>Most teams use \"deploy\" and \"release\" as synonyms. They're different events, and treating them as one is the source of a lot of slow, sca",
-    "link": "https://dev.to/rolloutlab/deploy-is-not-release-separate-shipping-code-from-turning-it-on-5047",
-    "topic": "general"
-  },
-  {
-    "title": "SSH to a Windows VM When Only the RDP Port Is Forwarded \u2014 Swap the Port, Keep a Failsafe",
-    "desc": "<p><em>A field story about a Windows VM I could reach only by RDP \u2014 a port swap that needs no firewall ticket \u2014 and the one check I now run ",
-    "link": "https://dev.to/daanial/ssh-to-a-windows-vm-when-only-the-rdp-port-is-forwarded-swap-the-port-keep-a-failsafe-2n08",
-    "topic": "general"
-  },
-  {
-    "title": "I Audited 100 SaaS, Dev, and AI Domains' robots.txt, AI-Bot Rules, and /llms.txt",
-    "desc": "<p>On December 15, 2026, I ran a read-only Node.js audit against <strong>100 well-known public domains</strong> \u2014 20 each across cloud/infra",
-    "link": "https://dev.to/techrelis/i-audited-100-saas-dev-and-ai-domains-robotstxt-ai-bot-rules-and-llmstxt-d68",
+    "title": "Why I Built a Zero-Dependency PR Secret Scanner (GitHub Action) and a 1-Click .env Masker",
+    "desc": "<p>Every developer has had at least one mini heart attack during a screen share when <code>.env</code> popped open on Zoom, or spotted an AP",
+    "link": "https://dev.to/ahguldasbyte/why-i-built-a-zero-dependency-pr-secret-scanner-github-action-and-a-1-click-env-masker-1eek",
     "topic": "general"
   }
 ]
