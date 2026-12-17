@@ -1,50 +1,50 @@
 [
   {
-    "title": "2026 Database Snapshot Runbook: 3 Gates Before a Risky SaaS Schema Migration",
-    "desc": "<p>Create a database snapshot before applying a risky schema migration, and hold the release until a disposable restore has passed applicati",
-    "link": "https://dev.to/nyxenl29/2026-database-snapshot-runbook-3-gates-before-a-risky-saas-schema-migration-4pl7",
+    "title": "Your AI agent will run rm -rf one day. Here's where it should be standing when it does.",
+    "desc": "<p>Every useful AI agent ends up running code.</p>\n\n<p>It writes a Python script to clean a CSV. It runs <code>npm test</code> to check its ",
+    "link": "https://dev.to/ajay_kumar_devops/your-ai-agent-will-run-rm-rf-one-day-heres-where-it-should-be-standing-when-it-does-lb0",
     "topic": "general"
   },
   {
-    "title": "Governed AI Agents: Why Approval and Audit Trails Matter Before Automation",
-    "desc": "<p>AI agents are useful because they can do more than answer questions. They can read information, call tools, update records, prepare docum",
-    "link": "https://dev.to/alexjantony/governed-ai-agents-why-approval-and-audit-trails-matter-before-automation-119c",
+    "title": "\"Can you forward me the OTP?\" How we stopped sharing one inbox for dev logins",
+    "desc": "<p>Our app logs people in with a one-time code by email. No passwords, just \"enter your email, we send you 6 digits\". Great for users.</p>\n\n",
+    "link": "https://dev.to/wallravit/can-you-forward-me-the-otp-how-we-stopped-sharing-one-inbox-for-dev-logins-jfj",
     "topic": "general"
   },
   {
-    "title": "Go Preview Database Branches: Isolating E-commerce Tests from Production Writes",
-    "desc": "<p>The deciding constraint is which credentials a preview deployment can obtain. TL;DR: create a separate database branch, authorize its par",
-    "link": "https://dev.to/bramwellvance7953/go-preview-database-branches-isolating-e-commerce-tests-from-production-writes-1825",
+    "title": "Kubernetes CI: A Lease-Safe Email Fixture Registry",
+    "desc": "<p>Parallel browser tests often fail in a way that looks random: one job reads another job's verification message, a cleanup step deletes a ",
+    "link": "https://dev.to/jasonmills94/kubernetes-ci-a-lease-safe-email-fixture-registry-2370",
+    "topic": "kubernetes"
+  },
+  {
+    "title": "7 ways to install and update APKs across many Android devices",
+    "desc": "<p>To install an APK on multiple Android devices, match the method to who owns the devices and how long they live. Test fleets suit an adb l",
+    "link": "https://dev.to/ashish_mehra_18355b5db141/7-ways-to-install-and-update-apks-across-many-android-devices-2jf3",
     "topic": "general"
   },
   {
-    "title": "I Built a Real-Time Chat with AWS Lambda and WebSocket API Gateway \u2014 Deployed with One CloudFormation Template",
-    "desc": "<p>Most chat demos need a server running 24\u00d77 just to hold connections open. I wanted to see if I could build one with <strong>no server at ",
-    "link": "https://dev.to/darshan_patil_06b8adea552/i-built-a-real-time-chat-with-aws-lambda-and-websocket-api-gateway-deployed-with-one-12ak",
-    "topic": "aws"
+    "title": "Engineering an Automated Container Security Pipeline",
+    "desc": "<p>Engineering Trust | Part 3 of 5</p>\n\n<p>A container image doesn't remain secure simply because it passed a vulnerability scan when it was",
+    "link": "https://dev.to/iamenr0s/engineering-an-automated-container-security-pipeline-2jik",
+    "topic": "docker"
   },
   {
-    "title": "Migrating a Multi-Agent Kiro CLI Setup to V3 Without Breaking It",
-    "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cfor",
-    "link": "https://dev.to/prasannavarshan/migrating-a-multi-agent-kiro-cli-setup-to-v3-without-breaking-it-2hbd",
+    "title": "Self-hosting our image pipeline and signing our video URLs",
+    "desc": "<p>Some problems are on fire. Others just sit there, year after year, and you learn to stop looking at them.</p>\n\n<p>We had two of the secon",
+    "link": "https://dev.to/josipcodes/self-hosting-our-image-pipeline-and-signing-our-video-urls-55fm",
     "topic": "general"
   },
   {
-    "title": "Running a daily content pipeline on GitHub Actions and never paying for an API call twice",
-    "desc": "<p>Every night, our pipeline prepares the next day's horoscopes for all 12 zodiac signs, in Hindi and English, and has to be ready before mi",
-    "link": "https://dev.to/vikash_pokharel_c88cc639b/running-a-daily-content-pipeline-on-github-actions-and-never-paying-for-an-api-call-twice-173m",
+    "title": "Serving HLS video from object storage without pushing every segment through Python",
+    "desc": "<p><em>Disclosure: I run <a href=\"https://buran.host\" rel=\"noopener noreferrer\">Buran.host</a>, a small VPS provider. Everything below works",
+    "link": "https://dev.to/buranhost/serving-hls-video-from-object-storage-without-pushing-every-segment-through-python-3dlh",
     "topic": "general"
   },
   {
-    "title": "How a Localhost Tunnel Actually Works (NAT, CGNAT, Relay)",
-    "desc": "<p>A localhost tunnel works by reversing who connects first. Your machine opens an outbound connection to a public relay and holds it open; ",
-    "link": "https://dev.to/hoangtuvungcao/how-a-localhost-tunnel-actually-works-nat-cgnat-relay-5aom",
-    "topic": "general"
-  },
-  {
-    "title": "How to Audit GPU Utilization for Machine Learning Models: A Lightweight Shell & Screen Guide",
-    "desc": "<p>When benchmarking self-hosted LLMs, machine translation services, or computer vision microservices, tracking hardware resource consumptio",
-    "link": "https://dev.to/suresh_devops_ffa0728a190/how-to-audit-gpu-utilization-for-machine-learning-models-a-lightweight-shell-screen-guide-53p4",
+    "title": "Ceph Storage for Private Cloud",
+    "desc": "<p>Ceph is not \"just shared storage for OpenStack.\" In production, Ceph is the distributed storage layer behind private clouds, Kubernetes p",
+    "link": "https://dev.to/shuvo_h/ceph-storage-for-private-cloud-46c2",
     "topic": "general"
   }
 ]

@@ -1,5 +1,23 @@
 [
   {
+    "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+    "desc": "<p>Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences.</p>\n<p>The p",
+    "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+    "topic": "secops"
+  },
+  {
+    "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+    "desc": "<p>CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances.</p>\n<p>The post <a href=",
+    "link": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+    "topic": "secops"
+  },
+  {
+    "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+    "desc": "<p>The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure.</p>\n<p>The ",
+    "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+    "topic": "general"
+  },
+  {
     "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
     "desc": "<p>Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally.</p>",
     "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
@@ -28,23 +46,5 @@
     "desc": "<p>Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI.</p>\n<p>Th",
     "link": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
     "topic": "secops"
-  },
-  {
-    "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-    "desc": "<p>CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems.</p>\n<p",
-    "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
-    "topic": "secops"
-  },
-  {
-    "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
-    "desc": "<p>The cyberattacks across the country hit several states\u2019 unemployment insurance portals. </p>\n<p>The post <a href=\"https://www.securitywee",
-    "link": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
-    "topic": "secops"
-  },
-  {
-    "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-    "desc": "<p>The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands.</p>\n<p>The post <a href=\"https://www.s",
-    "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
-    "topic": "general"
   }
 ]
