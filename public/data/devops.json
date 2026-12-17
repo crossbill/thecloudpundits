@@ -1,50 +1,50 @@
 [
   {
-    "title": "Why paper checklists fail field crews, and a free offline checklist app to try",
-    "desc": "<p>Cleaning, facility, property and maintenance crews work on checklists all day. Most of those checklists still live on paper or in a PDF s",
-    "link": "https://dev.to/sergenassar/why-paper-checklists-fail-field-crews-and-a-free-offline-checklist-app-to-try-361a",
+    "title": "2026 Database Snapshot Runbook: 3 Gates Before a Risky SaaS Schema Migration",
+    "desc": "<p>Create a database snapshot before applying a risky schema migration, and hold the release until a disposable restore has passed applicati",
+    "link": "https://dev.to/nyxenl29/2026-database-snapshot-runbook-3-gates-before-a-risky-saas-schema-migration-4pl7",
     "topic": "general"
   },
   {
-    "title": "One in three HTTPS sites still accepts TLS 1.0: certificates and protocols across 3.4 million sites",
-    "desc": "<p>TLS 1.3 is now close to universal. That is the good news. The rest of the picture is less tidy: old protocol versions are still switched ",
-    "link": "https://dev.to/rustxj/one-in-three-https-sites-still-accepts-tls-10-certificates-and-protocols-across-34-million-sites-2de",
+    "title": "Governed AI Agents: Why Approval and Audit Trails Matter Before Automation",
+    "desc": "<p>AI agents are useful because they can do more than answer questions. They can read information, call tools, update records, prepare docum",
+    "link": "https://dev.to/alexjantony/governed-ai-agents-why-approval-and-audit-trails-matter-before-automation-119c",
     "topic": "general"
   },
   {
-    "title": "Brecha en Redsys: qu\u00e9 revisar si tu tarjeta qued\u00f3 expuesta",
-    "desc": "<p>El correo le lleg\u00f3 a un periodista de Xataka y no mencionaba a Redsys por ning\u00fan lado. Hablaba de un incidente de seguridad en una \u201cplata",
-    "link": "https://dev.to/hlo21/brecha-en-redsys-que-revisar-si-tu-tarjeta-quedo-expuesta-314d",
+    "title": "Go Preview Database Branches: Isolating E-commerce Tests from Production Writes",
+    "desc": "<p>The deciding constraint is which credentials a preview deployment can obtain. TL;DR: create a separate database branch, authorize its par",
+    "link": "https://dev.to/bramwellvance7953/go-preview-database-branches-isolating-e-commerce-tests-from-production-writes-1825",
     "topic": "general"
   },
   {
-    "title": "A free 90-minute Kubernetes workshop in your browser: namespaces, the reconcile loop, operators, autoscaling and GitOps",
-    "desc": "<p>On December 10 I ran a workshop at Stevens Institute of Technology, and it is now open to everyone on damn.academy for free. It takes 90 ",
-    "link": "https://dev.to/tym83/a-free-90-minute-kubernetes-workshop-in-your-browser-namespaces-the-reconcile-loop-operators-1g95",
-    "topic": "kubernetes"
+    "title": "I Built a Real-Time Chat with AWS Lambda and WebSocket API Gateway \u2014 Deployed with One CloudFormation Template",
+    "desc": "<p>Most chat demos need a server running 24\u00d77 just to hold connections open. I wanted to see if I could build one with <strong>no server at ",
+    "link": "https://dev.to/darshan_patil_06b8adea552/i-built-a-real-time-chat-with-aws-lambda-and-websocket-api-gateway-deployed-with-one-12ak",
+    "topic": "aws"
   },
   {
-    "title": "Open-source Microsoft Teams alternatives: Rusty Teams, Rocket.Chat and Mattermost compared",
-    "desc": "<p>We earn commissions when you shop through the links below.</p>\n\n<p>This week a native Microsoft Teams client written in Rust showed up on",
-    "link": "https://dev.to/ididmyown/open-source-microsoft-teams-alternatives-rusty-teams-rocketchat-and-mattermost-compared-52d4",
-    "topic": "azure"
-  },
-  {
-    "title": "WireGuard vs OpenVPN on a VPS: Setup, Performance and Troubleshooting",
-    "desc": "<h1>\n  \n  \n  WireGuard vs OpenVPN on a VPS: Setup, Performance and Troubleshooting\n</h1>\n\n<p>When I need a private path into a VPS \u2014 admin a",
-    "link": "https://dev.to/sovrab/wireguard-vs-openvpn-on-a-vps-setup-performance-and-troubleshooting-249h",
+    "title": "Migrating a Multi-Agent Kiro CLI Setup to V3 Without Breaking It",
+    "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cfor",
+    "link": "https://dev.to/prasannavarshan/migrating-a-multi-agent-kiro-cli-setup-to-v3-without-breaking-it-2hbd",
     "topic": "general"
   },
   {
-    "title": "Kubernetes Time Machine: twelve years of Kubernetes in one browser tab",
-    "desc": "<p>An engineer who came to Kubernetes in 2024 finds Deployments, Ingress, RBAC, and CRDs already in place, but often doesn't know what probl",
-    "link": "https://dev.to/tym83/kubernetes-time-machine-twelve-years-of-kubernetes-in-one-browser-tab-4lb6",
-    "topic": "kubernetes"
+    "title": "Running a daily content pipeline on GitHub Actions and never paying for an API call twice",
+    "desc": "<p>Every night, our pipeline prepares the next day's horoscopes for all 12 zodiac signs, in Hindi and English, and has to be ready before mi",
+    "link": "https://dev.to/vikash_pokharel_c88cc639b/running-a-daily-content-pipeline-on-github-actions-and-never-paying-for-an-api-call-twice-173m",
+    "topic": "general"
   },
   {
-    "title": "Why I Built a Zero-Dependency PR Secret Scanner (GitHub Action) and a 1-Click .env Masker",
-    "desc": "<p>Every developer has had at least one mini heart attack during a screen share when <code>.env</code> popped open on Zoom, or spotted an AP",
-    "link": "https://dev.to/ahguldasbyte/why-i-built-a-zero-dependency-pr-secret-scanner-github-action-and-a-1-click-env-masker-1eek",
+    "title": "How a Localhost Tunnel Actually Works (NAT, CGNAT, Relay)",
+    "desc": "<p>A localhost tunnel works by reversing who connects first. Your machine opens an outbound connection to a public relay and holds it open; ",
+    "link": "https://dev.to/hoangtuvungcao/how-a-localhost-tunnel-actually-works-nat-cgnat-relay-5aom",
+    "topic": "general"
+  },
+  {
+    "title": "How to Audit GPU Utilization for Machine Learning Models: A Lightweight Shell & Screen Guide",
+    "desc": "<p>When benchmarking self-hosted LLMs, machine translation services, or computer vision microservices, tracking hardware resource consumptio",
+    "link": "https://dev.to/suresh_devops_ffa0728a190/how-to-audit-gpu-utilization-for-machine-learning-models-a-lightweight-shell-screen-guide-53p4",
     "topic": "general"
   }
 ]
