@@ -1,50 +1,50 @@
 [
   {
-    "title": "Your AI agent will run rm -rf one day. Here's where it should be standing when it does.",
-    "desc": "<p>Every useful AI agent ends up running code.</p>\n\n<p>It writes a Python script to clean a CSV. It runs <code>npm test</code> to check its ",
-    "link": "https://dev.to/ajay_kumar_devops/your-ai-agent-will-run-rm-rf-one-day-heres-where-it-should-be-standing-when-it-does-lb0",
+    "title": "Beyond Stateless AI: Building NeverTwice, a Memory-Aware Incident Response Agent with Hindsight",
+    "desc": "<p><em>By Srikar Shetkar | Team Leo | Hack With Hyderabad 4.0</em></p>\n\n<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to",
+    "link": "https://dev.to/srikar_shetkar/beyond-stateless-ai-building-nevertwice-a-memory-aware-incident-response-agent-with-hindsight-ah0",
+    "topic": "secops"
+  },
+  {
+    "title": "Learning from Confirmed Fixes and Failed Attempts in Intelligent DevOps.",
+    "desc": "<h2>\n  \n  \n  Introduction\n</h2>\n\n<p>Modern software development depends on reliable CI/CD pipelines to build, test, and deploy applications.",
+    "link": "https://dev.to/shaik_shasmeem/learning-from-confirmed-fixes-and-failed-attempts-in-intelligent-devops-687",
     "topic": "general"
   },
   {
-    "title": "\"Can you forward me the OTP?\" How we stopped sharing one inbox for dev logins",
-    "desc": "<p>Our app logs people in with a one-time code by email. No passwords, just \"enter your email, we send you 6 digits\". Great for users.</p>\n\n",
-    "link": "https://dev.to/wallravit/can-you-forward-me-the-otp-how-we-stopped-sharing-one-inbox-for-dev-logins-jfj",
+    "title": "Before you ship on a Friday evening: letting an agent check your change against your own outage history",
+    "desc": "<p>Most incident tooling starts after something breaks. I wanted to try the opposite: an agent that reads a planned change and says \"this lo",
+    "link": "https://dev.to/swarthik_s_85756c039dd40e/before-you-ship-on-a-friday-evening-letting-an-agent-check-your-change-against-your-own-outage-j1a",
     "topic": "general"
   },
   {
-    "title": "Kubernetes CI: A Lease-Safe Email Fixture Registry",
-    "desc": "<p>Parallel browser tests often fail in a way that looks random: one job reads another job's verification message, a cleanup step deletes a ",
-    "link": "https://dev.to/jasonmills94/kubernetes-ci-a-lease-safe-email-fixture-registry-2370",
-    "topic": "kubernetes"
-  },
-  {
-    "title": "7 ways to install and update APKs across many Android devices",
-    "desc": "<p>To install an APK on multiple Android devices, match the method to who owns the devices and how long they live. Test fleets suit an adb l",
-    "link": "https://dev.to/ashish_mehra_18355b5db141/7-ways-to-install-and-update-apks-across-many-android-devices-2jf3",
+    "title": "Why We Keep Failed Fixes in Hindsight",
+    "desc": "<p>The first time you open incident INC-1042 in <a href=\"https://github.com/pradeep-25k81a04h9/relay\" rel=\"noopener noreferrer\">Relay</a>, y",
+    "link": "https://dev.to/pradeepampolu/why-we-keep-failed-fixes-in-hindsight-dg5",
     "topic": "general"
   },
   {
-    "title": "Engineering an Automated Container Security Pipeline",
-    "desc": "<p>Engineering Trust | Part 3 of 5</p>\n\n<p>A container image doesn't remain secure simply because it passed a vulnerability scan when it was",
-    "link": "https://dev.to/iamenr0s/engineering-an-automated-container-security-pipeline-2jik",
-    "topic": "docker"
-  },
-  {
-    "title": "Self-hosting our image pipeline and signing our video URLs",
-    "desc": "<p>Some problems are on fire. Others just sit there, year after year, and you learn to stop looking at them.</p>\n\n<p>We had two of the secon",
-    "link": "https://dev.to/josipcodes/self-hosting-our-image-pipeline-and-signing-our-video-urls-55fm",
+    "title": "How much does a coding agent pay to reread the same build log?",
+    "desc": "<p>Your coding agent runs a build, reads the error, edits a file and runs the build again. On the eighth model call, how many times have you",
+    "link": "https://dev.to/member_daea122a/how-much-does-a-coding-agent-pay-to-reread-the-same-build-log-1eaj",
     "topic": "general"
   },
   {
-    "title": "Serving HLS video from object storage without pushing every segment through Python",
-    "desc": "<p><em>Disclosure: I run <a href=\"https://buran.host\" rel=\"noopener noreferrer\">Buran.host</a>, a small VPS provider. Everything below works",
-    "link": "https://dev.to/buranhost/serving-hls-video-from-object-storage-without-pushing-every-segment-through-python-3dlh",
-    "topic": "general"
+    "title": "From Incident Detection to Recovery: Building a Human-in-the-Loop AI Agent with Groq",
+    "desc": "<h2>\n  \n  \n  Can AI Investigate Infrastructure Incidents Safely?\n</h2>\n\n<p>AI agents can analyze complex information and generate recommenda",
+    "link": "https://dev.to/varshitha_pokala_02d3047d/from-incident-detection-to-recovery-building-a-human-in-the-loop-ai-agent-with-groq-1537",
+    "topic": "secops"
   },
   {
-    "title": "Ceph Storage for Private Cloud",
-    "desc": "<p>Ceph is not \"just shared storage for OpenStack.\" In production, Ceph is the distributed storage layer behind private clouds, Kubernetes p",
-    "link": "https://dev.to/shuvo_h/ceph-storage-for-private-cloud-46c2",
+    "title": "AI Agents for Automated CI/CD Incident Detection and Analysis",
+    "desc": "<p>Introduction</p>\n\n<p>Modern software development depends heavily on Continuous Integration and Continuous Deployment (CI/CD) pipelines. T",
+    "link": "https://dev.to/paranandi_sharavan_18508b/ai-agents-for-automated-cicd-incident-detection-and-analysis-jnd",
+    "topic": "secops"
+  },
+  {
+    "title": "CSF AUTHRELAY Alert, Zero Failed Logins \u2014 That Mailbox Password Is Already Stolen",
+    "desc": "<p><em>A field story about one mailbox relaying spam without a single failed login \u2014 the thing a brute-force rule can never catch \u2014 and the ",
+    "link": "https://dev.to/daanial/csf-authrelay-alert-zero-failed-logins-that-mailbox-password-is-already-stolen-94f",
     "topic": "general"
   }
 ]

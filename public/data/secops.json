@@ -1,5 +1,23 @@
 [
   {
+    "title": "Redis Development Systems Hacked, Customer Data Exposed",
+    "desc": "<p>A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories.</p>\n<p>The po",
+    "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+    "topic": "general"
+  },
+  {
+    "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+    "desc": "<p>Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases.</p>\n<p>Th",
+    "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+    "topic": "secops"
+  },
+  {
+    "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+    "desc": "<p>Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process.</",
+    "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+    "topic": "azure"
+  },
+  {
     "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
     "desc": "<p>Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences.</p>\n<p>The p",
     "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
@@ -28,23 +46,5 @@
     "desc": "<p>Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years.</p>\n<p>The ",
     "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
     "topic": "general"
-  },
-  {
-    "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-    "desc": "<p>The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security.</p>\n<p>The post <",
-    "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
-    "topic": "general"
-  },
-  {
-    "title": "Trend Micro Hacked via NemesIIS Vulnerability",
-    "desc": "<p>Attackers exploited NemesIIS on one of Trend Micro\u2019s IIS servers to steal partner portal usernames, passwords and contact details.</p>\n<p",
-    "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
-    "topic": "secops"
-  },
-  {
-    "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-    "desc": "<p>Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI.</p>\n<p>Th",
-    "link": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
-    "topic": "secops"
   }
 ]
