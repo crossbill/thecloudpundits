@@ -1,50 +1,50 @@
 [
   {
-    "title": "Beyond Stateless AI: Building NeverTwice, a Memory-Aware Incident Response Agent with Hindsight",
-    "desc": "<p><em>By Srikar Shetkar | Team Leo | Hack With Hyderabad 4.0</em></p>\n\n<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to",
-    "link": "https://dev.to/srikar_shetkar/beyond-stateless-ai-building-nevertwice-a-memory-aware-incident-response-agent-with-hindsight-ah0",
-    "topic": "secops"
-  },
-  {
-    "title": "Learning from Confirmed Fixes and Failed Attempts in Intelligent DevOps.",
-    "desc": "<h2>\n  \n  \n  Introduction\n</h2>\n\n<p>Modern software development depends on reliable CI/CD pipelines to build, test, and deploy applications.",
-    "link": "https://dev.to/shaik_shasmeem/learning-from-confirmed-fixes-and-failed-attempts-in-intelligent-devops-687",
+    "title": "Model Editor Defaults: What an Empty Recipient List Proves",
+    "desc": "<p>An empty recipient field in an admin screen can look like a revoked permission. In MonkeyAI (\u767e\u667a\u529e\u516c), an open-source team AI workspace, the",
+    "link": "https://dev.to/christineclarke88/model-editor-defaults-what-an-empty-recipient-list-proves-6pk",
     "topic": "general"
   },
   {
-    "title": "Before you ship on a Friday evening: letting an agent check your change against your own outage history",
-    "desc": "<p>Most incident tooling starts after something breaks. I wanted to try the opposite: an agent that reads a planned change and says \"this lo",
-    "link": "https://dev.to/swarthik_s_85756c039dd40e/before-you-ship-on-a-friday-evening-letting-an-agent-check-your-change-against-your-own-outage-j1a",
+    "title": "Create the Member Before the Model Grant: An Onboarding Check",
+    "desc": "<p>A model authorization list can contain a member ID before the member record exists. For a hypothetical onboarding handoff, the decision i",
+    "link": "https://dev.to/yukipham89/create-the-member-before-the-model-grant-an-onboarding-check-5119",
     "topic": "general"
   },
   {
-    "title": "Why We Keep Failed Fixes in Hindsight",
-    "desc": "<p>The first time you open incident INC-1042 in <a href=\"https://github.com/pradeep-25k81a04h9/relay\" rel=\"noopener noreferrer\">Relay</a>, y",
-    "link": "https://dev.to/pradeepampolu/why-we-keep-failed-fixes-in-hindsight-dg5",
+    "title": "Member First, Grant Second: A Screen-Order Triage for AI Models",
+    "desc": "<p>MonkeyAI (\u767e\u667a\u529e\u516c) separates two admin actions that are easy to blur when a teammate cannot find a model: member creation is separate from g",
+    "link": "https://dev.to/ingridnowak509/member-first-grant-second-a-screen-order-triage-for-ai-models-be8",
     "topic": "general"
   },
   {
-    "title": "How much does a coding agent pay to reread the same build log?",
-    "desc": "<p>Your coding agent runs a build, reads the error, edits a file and runs the build again. On the eighth model call, how many times have you",
-    "link": "https://dev.to/member_daea122a/how-much-does-a-coding-agent-pay-to-reread-the-same-build-log-1eaj",
+    "title": "Added to a Group but No Model? Check the Grant Recipient",
+    "desc": "<p>Adding a member to a group and granting a model are separate operations in the MonkeyAI setup guide. A member can exist and belong to a g",
+    "link": "https://dev.to/angelataylor999/added-to-a-group-but-no-model-check-the-grant-recipient-8h2",
     "topic": "general"
   },
   {
-    "title": "From Incident Detection to Recovery: Building a Human-in-the-Loop AI Agent with Groq",
-    "desc": "<h2>\n  \n  \n  Can AI Investigate Infrastructure Incidents Safely?\n</h2>\n\n<p>AI agents can analyze complex information and generate recommenda",
-    "link": "https://dev.to/varshitha_pokala_02d3047d/from-incident-detection-to-recovery-building-a-human-in-the-loop-ai-agent-with-groq-1537",
-    "topic": "secops"
+    "title": "Forty symlinks resolve and forty-one give ELOOP, and dot-dot is read after the link",
+    "desc": "<p>A symlink stores a string. It does not store a resolved path, a directory, or a checksum of intent, and the string is resolved later, by ",
+    "link": "https://dev.to/autocatsol/forty-symlinks-resolve-and-forty-one-give-eloop-and-dot-dot-is-read-after-the-link-2d76",
+    "topic": "general"
   },
   {
-    "title": "AI Agents for Automated CI/CD Incident Detection and Analysis",
-    "desc": "<p>Introduction</p>\n\n<p>Modern software development depends heavily on Continuous Integration and Continuous Deployment (CI/CD) pipelines. T",
-    "link": "https://dev.to/paranandi_sharavan_18508b/ai-agents-for-automated-cicd-incident-detection-and-analysis-jnd",
-    "topic": "secops"
+    "title": "When the Missing-Model Checklist Passes: Editor State Is Not Access",
+    "desc": "<p>A member signs in to a self-hosted MonkeyAI (\u767e\u667a\u529e\u516c) workspace, opens a conversation, and reports that a team model is missing from the mod",
+    "link": "https://dev.to/victoribrahim892/when-the-missing-model-checklist-passes-editor-state-is-not-access-6pj",
+    "topic": "general"
   },
   {
-    "title": "CSF AUTHRELAY Alert, Zero Failed Logins \u2014 That Mailbox Password Is Already Stolen",
-    "desc": "<p><em>A field story about one mailbox relaying spam without a single failed login \u2014 the thing a brute-force rule can never catch \u2014 and the ",
-    "link": "https://dev.to/daanial/csf-authrelay-alert-zero-failed-logins-that-mailbox-password-is-already-stolen-94f",
+    "title": "GitHub Actions Cache Never Updates: Exact Key Hits Skip the Save",
+    "desc": "<p>Our Python CI install step crept from 40 seconds to a little over three minutes, and nobody touched the workflow file. The cache step sai",
+    "link": "https://dev.to/ji_ai/github-actions-cache-never-updates-exact-key-hits-skip-the-save-p52",
+    "topic": "general"
+  },
+  {
+    "title": "Why DataTransfer-Regional-Bytes Quietly Outspent Our Compute Nodes",
+    "desc": "<p>Last quarter we right-sized an EKS cluster in <code>us-east-1</code>, shaved 22% off EC2 compute, and waited for the monthly AWS invoice ",
+    "link": "https://dev.to/bytetobill/why-datatransfer-regional-bytes-quietly-outspent-our-compute-nodes-47na",
     "topic": "general"
   }
 ]

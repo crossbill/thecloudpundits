@@ -1,5 +1,11 @@
 [
   {
+    "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+    "desc": "<p>The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws.</p>\n<p>The po",
+    "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+    "topic": "secops"
+  },
+  {
     "title": "Redis Development Systems Hacked, Customer Data Exposed",
     "desc": "<p>A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories.</p>\n<p>The po",
     "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
@@ -40,11 +46,5 @@
     "desc": "<p>Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally.</p>",
     "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
     "topic": "secops"
-  },
-  {
-    "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-    "desc": "<p>Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years.</p>\n<p>The ",
-    "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-    "topic": "general"
   }
 ]
