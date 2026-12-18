@@ -1,50 +1,50 @@
 [
   {
-    "title": "Model Editor Defaults: What an Empty Recipient List Proves",
-    "desc": "<p>An empty recipient field in an admin screen can look like a revoked permission. In MonkeyAI (\u767e\u667a\u529e\u516c), an open-source team AI workspace, the",
-    "link": "https://dev.to/christineclarke88/model-editor-defaults-what-an-empty-recipient-list-proves-6pk",
+    "title": "Find what changed on an Azure resource before rolling back the last deployment",
+    "desc": "<p>An Azure workload stopped responding shortly after a release. The subscription Activity Log shows several writes, and each is close enoug",
+    "link": "https://dev.to/rana_usman_e7fc15b77fdd9d/find-what-changed-on-an-azure-resource-before-rolling-back-the-last-deployment-57nb",
+    "topic": "azure"
+  },
+  {
+    "title": "The Senior Engineer Left on Friday, and Her 48-Minute Billing Walkthrough Became a Runbook I Could Search",
+    "desc": "<h2>\n  \n  \n  The Second-to-Last Day of the Only Person Who Understood Billing\n</h2>\n\n<p>On Tuesday morning, Dana shared her screen and said,",
+    "link": "https://dev.to/haipeng_notes/the-senior-engineer-left-on-friday-and-her-48-minute-billing-walkthrough-became-a-runbook-i-could-566g",
     "topic": "general"
   },
   {
-    "title": "Create the Member Before the Model Grant: An Onboarding Check",
-    "desc": "<p>A model authorization list can contain a member ID before the member record exists. For a hypothetical onboarding handoff, the decision i",
-    "link": "https://dev.to/yukipham89/create-the-member-before-the-model-grant-an-onboarding-check-5119",
+    "title": "Critical path with shared resources: warn, don't silently reschedule",
+    "desc": "<p>Recovery runbooks are DAGs: each step has a duration and prerequisites. The earliest finish is a longest-path computation. The interestin",
+    "link": "https://dev.to/tidycents/critical-path-with-shared-resources-warn-dont-silently-reschedule-in6",
     "topic": "general"
   },
   {
-    "title": "Member First, Grant Second: A Screen-Order Triage for AI Models",
-    "desc": "<p>MonkeyAI (\u767e\u667a\u529e\u516c) separates two admin actions that are easy to blur when a teammate cannot find a model: member creation is separate from g",
-    "link": "https://dev.to/ingridnowak509/member-first-grant-second-a-screen-order-triage-for-ai-models-be8",
+    "title": "The Retry Layer \u2014 Or, \"The Client Retried\" Is Not the Same as \"The Operation Ran Twice\"",
+    "desc": "<p>Every service that talks to another service eventually gets a retry. A timeout fires, a connection resets, a 502 comes back, and somewher",
+    "link": "https://dev.to/goodpa/the-retry-layer-or-the-client-retried-is-not-the-same-as-the-operation-ran-twice-3nc1",
     "topic": "general"
   },
   {
-    "title": "Added to a Group but No Model? Check the Grant Recipient",
-    "desc": "<p>Adding a member to a group and granting a model are separate operations in the MonkeyAI setup guide. A member can exist and belong to a g",
-    "link": "https://dev.to/angelataylor999/added-to-a-group-but-no-model-check-the-grant-recipient-8h2",
+    "title": "Self-Hosted Jira Replacements: A 2027 Deployment and Operations Guide",
+    "desc": "<p>Replacing Jira with self-hosted software means choosing not only where it runs, but also who maintains its dependencies, upgrades it, and",
+    "link": "https://dev.to/baileyrobinson/self-hosted-jira-replacements-a-2027-deployment-and-operations-guide-30mj",
     "topic": "general"
   },
   {
-    "title": "Forty symlinks resolve and forty-one give ELOOP, and dot-dot is read after the link",
-    "desc": "<p>A symlink stores a string. It does not store a resolved path, a directory, or a checksum of intent, and the string is resolved later, by ",
-    "link": "https://dev.to/autocatsol/forty-symlinks-resolve-and-forty-one-give-eloop-and-dot-dot-is-read-after-the-link-2d76",
+    "title": "Most sites that publish security.txt still hide it from the person who needs it",
+    "desc": "<p>A security.txt file has one job: tell a researcher where to send a vulnerability report. Everything about it is deliberately dull, a Cont",
+    "link": "https://dev.to/coresec-io/most-sites-that-publish-securitytxt-still-hide-it-from-the-person-who-needs-it-3fn0",
+    "topic": "secops"
+  },
+  {
+    "title": "CI Went Red 11 Times in a Row, and Each Time the AI Said All Tests Passed",
+    "desc": "<p><em>A Carbon-Based Lifeform's Pilgrimage of Wisdom</em></p>\n\n<p>I asked the AI in passing: \"Does our CI use a decision model to triage fa",
+    "link": "https://dev.to/yang_goufang_23c7ba674984/ci-went-red-11-times-in-a-row-and-each-time-the-ai-said-all-tests-passed-17j6",
     "topic": "general"
   },
   {
-    "title": "When the Missing-Model Checklist Passes: Editor State Is Not Access",
-    "desc": "<p>A member signs in to a self-hosted MonkeyAI (\u767e\u667a\u529e\u516c) workspace, opens a conversation, and reports that a team model is missing from the mod",
-    "link": "https://dev.to/victoribrahim892/when-the-missing-model-checklist-passes-editor-state-is-not-access-6pj",
-    "topic": "general"
-  },
-  {
-    "title": "GitHub Actions Cache Never Updates: Exact Key Hits Skip the Save",
-    "desc": "<p>Our Python CI install step crept from 40 seconds to a little over three minutes, and nobody touched the workflow file. The cache step sai",
-    "link": "https://dev.to/ji_ai/github-actions-cache-never-updates-exact-key-hits-skip-the-save-p52",
-    "topic": "general"
-  },
-  {
-    "title": "Why DataTransfer-Regional-Bytes Quietly Outspent Our Compute Nodes",
-    "desc": "<p>Last quarter we right-sized an EKS cluster in <code>us-east-1</code>, shaved 22% off EC2 compute, and waited for the monthly AWS invoice ",
-    "link": "https://dev.to/bytetobill/why-datatransfer-regional-bytes-quietly-outspent-our-compute-nodes-47na",
+    "title": "\u7d05\u71c8\u9023\u4eae 11 \u6b21\uff0cAI \u6bcf\u6b21\u90fd\u8aaa\u6e2c\u8a66\u5168\u904e",
+    "desc": "<p><em>\u4e00\u500b\u78b3\u57fa\u751f\u547d\u7684\u667a\u6167\u671d\u8056\u8def</em></p>\n\n<p>\u6211\u9806\u53e3\u554f\u4e86 AI \u4e00\u53e5\uff1a\u300cCI \u6709\u7528 decision model \u4f86\u6392\u67e5\u55ce\uff1f\u300d</p>\n\n<p>CI \u662f\u7a0b\u5f0f\u63a8\u4e0a\u53bb\u4e4b\u5f8c\uff0cGitHub \u81ea\u52d5\u518d\u6e2c\u4e00\u904d\u3002decision model \u662f\u5c08\u9580\u505a\u5224\u65b7\u7684\u5c0f\u6a21\u578b\uff0c\u770b\u4e00\u773c\uff0c\u5f9e\u5e7e",
+    "link": "https://dev.to/yang_goufang_23c7ba674984/hong-deng-lian-liang-11-ci-ai-mei-ci-du-shuo-ce-shi-quan-guo-47o1",
     "topic": "general"
   }
 ]
