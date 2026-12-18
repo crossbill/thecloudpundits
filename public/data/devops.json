@@ -1,50 +1,50 @@
 [
   {
-    "title": "Find what changed on an Azure resource before rolling back the last deployment",
-    "desc": "<p>An Azure workload stopped responding shortly after a release. The subscription Activity Log shows several writes, and each is close enoug",
-    "link": "https://dev.to/rana_usman_e7fc15b77fdd9d/find-what-changed-on-an-azure-resource-before-rolling-back-the-last-deployment-57nb",
-    "topic": "azure"
-  },
-  {
-    "title": "The Senior Engineer Left on Friday, and Her 48-Minute Billing Walkthrough Became a Runbook I Could Search",
-    "desc": "<h2>\n  \n  \n  The Second-to-Last Day of the Only Person Who Understood Billing\n</h2>\n\n<p>On Tuesday morning, Dana shared her screen and said,",
-    "link": "https://dev.to/haipeng_notes/the-senior-engineer-left-on-friday-and-her-48-minute-billing-walkthrough-became-a-runbook-i-could-566g",
+    "title": "Python: which versions still get updates",
+    "desc": "<p>Which versions still get updates, which only security fixes \u2014 and which none. Updated daily.</p>\n\n<p>Recommended: Python 3.15 (latest 3.1",
+    "link": "https://dev.to/mikweb2025design/python-which-versions-still-get-updates-2nej",
     "topic": "general"
   },
   {
-    "title": "Critical path with shared resources: warn, don't silently reschedule",
-    "desc": "<p>Recovery runbooks are DAGs: each step has a duration and prerequisites. The earliest finish is a longest-path computation. The interestin",
-    "link": "https://dev.to/tidycents/critical-path-with-shared-resources-warn-dont-silently-reschedule-in6",
+    "title": "Native Static IP vs. Standard Static IP: What\u2019s the Difference? A Canadian Proxy Test",
+    "desc": "<p>If an API partner needs one source IP for its allowlist, start with a <strong>standard static IP</strong>. If the address block also has ",
+    "link": "https://dev.to/buluo/native-static-ip-vs-standard-static-ip-whats-the-difference-a-canadian-proxy-test-4jfh",
     "topic": "general"
   },
   {
-    "title": "The Retry Layer \u2014 Or, \"The Client Retried\" Is Not the Same as \"The Operation Ran Twice\"",
-    "desc": "<p>Every service that talks to another service eventually gets a retry. A timeout fires, a connection resets, a 502 comes back, and somewher",
-    "link": "https://dev.to/goodpa/the-retry-layer-or-the-client-retried-is-not-the-same-as-the-operation-ran-twice-3nc1",
+    "title": "Understanding SPF DNS Lookup Limits with an Example",
+    "desc": "<h2>\n  \n  \n  Introduction\n</h2>\n\n<p>SPF (Sender Policy Framework) is essential for email authentication, allowing mail servers to verify tha",
+    "link": "https://dev.to/usmanahmad1148/understanding-spf-dns-lookup-limits-with-an-example-27al",
     "topic": "general"
   },
   {
-    "title": "Self-Hosted Jira Replacements: A 2027 Deployment and Operations Guide",
-    "desc": "<p>Replacing Jira with self-hosted software means choosing not only where it runs, but also who maintains its dependencies, upgrades it, and",
-    "link": "https://dev.to/baileyrobinson/self-hosted-jira-replacements-a-2027-deployment-and-operations-guide-30mj",
+    "title": "Pacemaker \"Resource Active on 2 Nodes\": Why the Cluster Restarts It, and What multiple-active Does",
+    "desc": "<p><em>Originally published on <a href=\"https://sysadminplaybook.com/pacemaker/resource-active-on-multiple-nodes/\" rel=\"noopener noreferrer\"",
+    "link": "https://dev.to/ooyu_a97cfac41c3/pacemaker-resource-active-on-2-nodes-why-the-cluster-restarts-it-and-what-multiple-active-does-3f68",
     "topic": "general"
   },
   {
-    "title": "Most sites that publish security.txt still hide it from the person who needs it",
-    "desc": "<p>A security.txt file has one job: tell a researcher where to send a vulnerability report. Everything about it is deliberately dull, a Cont",
-    "link": "https://dev.to/coresec-io/most-sites-that-publish-securitytxt-still-hide-it-from-the-person-who-needs-it-3fn0",
-    "topic": "secops"
-  },
-  {
-    "title": "CI Went Red 11 Times in a Row, and Each Time the AI Said All Tests Passed",
-    "desc": "<p><em>A Carbon-Based Lifeform's Pilgrimage of Wisdom</em></p>\n\n<p>I asked the AI in passing: \"Does our CI use a decision model to triage fa",
-    "link": "https://dev.to/yang_goufang_23c7ba674984/ci-went-red-11-times-in-a-row-and-each-time-the-ai-said-all-tests-passed-17j6",
+    "title": "Free uptime monitoring checks: check interval, regions and alert limits",
+    "desc": "<p>A free uptime monitor is only useful if it notices problems quickly and tells the right person. Before relying on one, check the check in",
+    "link": "https://dev.to/daymethod/free-uptime-monitoring-checks-check-interval-regions-and-alert-limits-48nl",
     "topic": "general"
   },
   {
-    "title": "\u7d05\u71c8\u9023\u4eae 11 \u6b21\uff0cAI \u6bcf\u6b21\u90fd\u8aaa\u6e2c\u8a66\u5168\u904e",
-    "desc": "<p><em>\u4e00\u500b\u78b3\u57fa\u751f\u547d\u7684\u667a\u6167\u671d\u8056\u8def</em></p>\n\n<p>\u6211\u9806\u53e3\u554f\u4e86 AI \u4e00\u53e5\uff1a\u300cCI \u6709\u7528 decision model \u4f86\u6392\u67e5\u55ce\uff1f\u300d</p>\n\n<p>CI \u662f\u7a0b\u5f0f\u63a8\u4e0a\u53bb\u4e4b\u5f8c\uff0cGitHub \u81ea\u52d5\u518d\u6e2c\u4e00\u904d\u3002decision model \u662f\u5c08\u9580\u505a\u5224\u65b7\u7684\u5c0f\u6a21\u578b\uff0c\u770b\u4e00\u773c\uff0c\u5f9e\u5e7e",
-    "link": "https://dev.to/yang_goufang_23c7ba674984/hong-deng-lian-liang-11-ci-ai-mei-ci-du-shuo-ce-shi-quan-guo-47o1",
+    "title": "Keycloak 26.8.3 fixes a critical account takeover: 26.8.2 is no longer enough",
+    "desc": "<p>On 15 December 2026, Keycloak released version 26.8.3. It fixes CVE-2026-127227, an account takeover rated 9.6 out of 10. An attacker onl",
+    "link": "https://dev.to/julesrobineau/keycloak-2683-fixes-a-critical-account-takeover-2682-is-no-longer-enough-4idf",
+    "topic": "general"
+  },
+  {
+    "title": "Jira Cloud has no text gadget for dashboards. Here is what you can do instead",
+    "desc": "<p>If you used Jira Server or Data Center you probably remember the Text gadget: put a paragraph on a dashboard and be done. Open a Jira Clo",
+    "link": "https://dev.to/volutiontech/jira-cloud-has-no-text-gadget-for-dashboards-here-is-what-you-can-do-instead-4gj1",
+    "topic": "general"
+  },
+  {
+    "title": "Your AI Agent Can Roll Back Code. Can It Recall an Email?",
+    "desc": "<h1>\n  \n  \n  Your AI Agent Can Roll Back Code. Can It Recall an Email?\n</h1>\n\n<p>An agent sends a customer an appointment confirmation, then",
+    "link": "https://dev.to/isabelle_dubuis_d858453d7/your-ai-agent-can-roll-back-code-can-it-recall-an-email-a7i",
     "topic": "general"
   }
 ]
