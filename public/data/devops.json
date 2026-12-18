@@ -1,50 +1,50 @@
 [
   {
-    "title": "My coding agents wrote their own rules for three months. Only the rules that became code held",
-    "desc": "<p><em>A fleet of coding agents on one repository has kept a shared notebook since late August: 1,141 notes from 669 sessions. I traced whic",
-    "link": "https://dev.to/dm_maslennikov/my-coding-agents-wrote-their-own-rules-for-three-months-only-the-rules-that-became-code-held-5aph",
+    "title": "Deploy Watchdog: an OpenClaw agent that signs off every deploy, in an OpenShell sandbox",
+    "desc": "<p><em>This is a submission for the <a href=\"https://dev.to/challenges/openclaw-2026-12-16\">OpenClaw Challenge: Round 2</a>.</em></p>\n\n<h2>\n",
+    "link": "https://dev.to/pingshian0131/deploy-watchdog-an-openclaw-agent-that-signs-off-every-deploy-in-an-openshell-sandbox-1jmf",
     "topic": "general"
   },
   {
-    "title": "Kubernetes Troubleshooting in Production: CrashLoopBackOff, OOMKilled, Pending and More",
-    "desc": "<p>Most Kubernetes incidents come from a small set of failure modes. This guide covers how to recognise each one and the commands to fix it.",
-    "link": "https://dev.to/cloudopsdesk/kubernetes-troubleshooting-in-production-crashloopbackoff-oomkilled-pending-and-more-60g",
-    "topic": "kubernetes"
-  },
-  {
-    "title": "Docker for Beginners: From Zero to Hero in 10 Minutes",
-    "desc": "<h1>\n  \n  \n  Docker for Beginners: From Zero to Hero in 10 Minutes\n</h1>\n\n<p>Docker seems complicated, but it's actually simple once you und",
-    "link": "https://dev.to/gilmend_e9a5c8c703e02afb4/docker-for-beginners-from-zero-to-hero-in-10-minutes-464o",
-    "topic": "docker"
-  },
-  {
-    "title": "Git Mastery: Essential Commands Every Developer Must Know",
-    "desc": "<h1>\n  \n  \n  Git Mastery: Essential Commands Every Developer Must Know\n</h1>\n\n<p>Git is the backbone of modern software development. Master ",
-    "link": "https://dev.to/gilmend_e9a5c8c703e02afb4/git-mastery-essential-commands-every-developer-must-know-39i7",
+    "title": "Don't Deploy on Christmas Eve: A Small Holiday Freeze Checklist",
+    "desc": "<p>Every host learns the same December lesson, usually at 11pm: the holiday outage rarely comes from traffic. It comes from a change somebod",
+    "link": "https://dev.to/domainmonkee/dont-deploy-on-christmas-eve-a-small-holiday-freeze-checklist-53od",
     "topic": "general"
   },
   {
-    "title": "My coding agents said \"done\". In a third of the incidents they caused, that was all they said",
-    "desc": "<p><em>I traced 28 production incidents back to the agent session that caused each one and read what it told me at the end of its turn. Then",
-    "link": "https://dev.to/dm_maslennikov/my-coding-agents-said-done-in-a-third-of-the-incidents-they-caused-that-was-all-they-said-31mn",
-    "topic": "secops"
-  },
-  {
-    "title": "Crescent Island Shows Why Memory Is the Product",
-    "desc": "<p>Source: <a href=\"https://www.servethehome.com/intel-crescent-island-160gb-to-480gb-lpddr5x-ai-gpu-at-hot-chips-2026/\" rel=\"noopener noref",
-    "link": "https://dev.to/neticslabs/crescent-island-shows-why-memory-is-the-product-h14",
-    "topic": "general"
-  },
-  {
-    "title": "Why Our Incident Agent Kept Guessing\u2014Until We Gave It Memory with Hindsight",
+    "title": "I Moved My Website to a New Server. My Phone Didn\u2019t Get the Memo.",
     "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cfor",
-    "link": "https://dev.to/a_shivanand/why-our-incident-agent-kept-guessing-until-we-gave-it-memory-with-hindsight-2e8f",
-    "topic": "secops"
+    "link": "https://dev.to/digiapex_83e73b1ca343c8ff/i-moved-my-website-to-a-new-server-my-phone-didnt-get-the-memo-2dp8",
+    "topic": "general"
   },
   {
-    "title": "Can One Docker Sandbox Talk to Another?",
-    "desc": "<p>A developer asked me this recently, and it's a good question. Once you're running more than one AI agent, say a \"frontend\" agent in one s",
-    "link": "https://dev.to/ajeetraina/can-one-docker-sandbox-talk-to-another-o0c",
-    "topic": "docker"
+    "title": "Debugging SCP Permission Denied Without Breaking Server Permissions",
+    "desc": "<p>An SCP \u201cPermission denied\u201d error doesn\u2019t tell you by itself whether SSH login failed, a file couldn\u2019t be read, or a destination couldn\u2019t ",
+    "link": "https://dev.to/bush_ccbf6c336963d71d742c/debugging-scp-permission-denied-without-breaking-server-permissions-305f",
+    "topic": "general"
+  },
+  {
+    "title": "Linux File Permissions: Use chmod Without Breaking Access",
+    "desc": "<p>A file can be readable and still be inaccessible. A directory can look harmless but prevent users from reaching everything inside it. Whe",
+    "link": "https://dev.to/bush_ccbf6c336963d71d742c/linux-file-permissions-use-chmod-without-breaking-access-1n2h",
+    "topic": "general"
+  },
+  {
+    "title": "Test a TCP Port from PowerShell with Test-NetConnection",
+    "desc": "<p>When an SSH or web connection fails, first check whether your computer can reach the destination\u2019s TCP port. On Windows, PowerShell\u2019s <co",
+    "link": "https://dev.to/bush_ccbf6c336963d71d742c/test-a-tcp-port-from-powershell-with-test-netconnection-13p0",
+    "topic": "general"
+  },
+  {
+    "title": "Run your own Telegram Bot API server for files over 50 MB",
+    "desc": "<p>The cloud Bot API limits a bot: files up to 50 MB to send, 20 MB to download, about 30 messages per second, and the address api.telegram.",
+    "link": "https://dev.to/mamalubitlal/run-your-own-telegram-bot-api-server-for-files-over-50-mb-1i89",
+    "topic": "general"
+  },
+  {
+    "title": "Your DMS Task Says \"Running.\" It Captured Nothing for 4 Days.",
+    "desc": "<h2>\n  \n  \n  TL;DR\n</h2>\n\n<ul>\n<li>On an Oracle 19c PDB, DMS 3.6.1 rejects LogMiner. Binary Reader is your only option.</li>\n<li>Binary Read",
+    "link": "https://dev.to/pranay_raavi/your-dms-task-says-running-it-captured-nothing-for-4-days-1cde",
+    "topic": "general"
   }
 ]
