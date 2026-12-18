@@ -1,50 +1,50 @@
 [
   {
-    "title": "GitLab demonstra agentes de IA com governan\u00e7a no ciclo de desenvolvimento",
-    "desc": "<h2>\n  \n  \n  Agentes conectados ao GitLab Duo\n</h2>\n\n<p>A GitLab demonstrou como integrar agentes de intelig\u00eancia artificial ao ciclo de des",
-    "link": "https://dev.to/guiadeti/gitlab-demonstra-agentes-de-ia-com-governanca-no-ciclo-de-desenvolvimento-40fh",
+    "title": "My coding agents wrote their own rules for three months. Only the rules that became code held",
+    "desc": "<p><em>A fleet of coding agents on one repository has kept a shared notebook since late August: 1,141 notes from 669 sessions. I traced whic",
+    "link": "https://dev.to/dm_maslennikov/my-coding-agents-wrote-their-own-rules-for-three-months-only-the-rules-that-became-code-held-5aph",
     "topic": "general"
   },
   {
-    "title": "Why Self-Hosted n8n Drops Webhooks During Traffic Spikes (and How to Fix It)",
-    "desc": "<h2>\n  \n  \n  The silent failure mode\n</h2>\n\n<p>I run self-hosted n8n for several lead-capture workflows. For months, the dashboards looked g",
-    "link": "https://dev.to/pabloian92/why-self-hosted-n8n-drops-webhooks-during-traffic-spikes-and-how-to-fix-it-5h7",
-    "topic": "general"
-  },
-  {
-    "title": "Let cloud coding agents work on your own machines",
-    "desc": "<p>I built <strong>dwb-bridge</strong> after hitting a limitation of cloud coding agents: a test passed in the cloud workspace but failed on",
-    "link": "https://dev.to/vesofts/let-cloud-coding-agents-work-on-your-own-machines-58f5",
-    "topic": "general"
-  },
-  {
-    "title": "I Built a DevOps Agent That Remembers Failures With Hindsight",
-    "desc": "<p>A deployment can look perfectly reasonable in a pull request and still recreate the exact conditions of an earlier outage. The problem is",
-    "link": "https://dev.to/lonesynapse/i-built-a-devops-agent-that-remembers-failures-with-hindsight-5ml",
-    "topic": "general"
-  },
-  {
-    "title": "Prometheus and Grafana on Kubernetes: Production Monitoring Setup",
-    "desc": "<p>Kubernetes monitoring often starts with a quick Helm installation. Prometheus comes up, Grafana dashboards appear, and the cluster looks ",
-    "link": "https://dev.to/naveedkumbhar/prometheus-and-grafana-on-kubernetes-production-monitoring-setup-5cop",
+    "title": "Kubernetes Troubleshooting in Production: CrashLoopBackOff, OOMKilled, Pending and More",
+    "desc": "<p>Most Kubernetes incidents come from a small set of failure modes. This guide covers how to recognise each one and the commands to fix it.",
+    "link": "https://dev.to/cloudopsdesk/kubernetes-troubleshooting-in-production-crashloopbackoff-oomkilled-pending-and-more-60g",
     "topic": "kubernetes"
   },
   {
-    "title": "Overcoming GitHub Fine-Grained PAT Limitations in Engineering Workflows",
-    "desc": "<p>When establishing robust <strong><a href=\"https://dev.to/posts/apps-tools/github-pages-for-business-a-risky-bet-for-your-software-develop",
-    "link": "https://dev.to/devactivity/overcoming-github-fine-grained-pat-limitations-in-engineering-workflows-4flp",
+    "title": "Docker for Beginners: From Zero to Hero in 10 Minutes",
+    "desc": "<h1>\n  \n  \n  Docker for Beginners: From Zero to Hero in 10 Minutes\n</h1>\n\n<p>Docker seems complicated, but it's actually simple once you und",
+    "link": "https://dev.to/gilmend_e9a5c8c703e02afb4/docker-for-beginners-from-zero-to-hero-in-10-minutes-464o",
+    "topic": "docker"
+  },
+  {
+    "title": "Git Mastery: Essential Commands Every Developer Must Know",
+    "desc": "<h1>\n  \n  \n  Git Mastery: Essential Commands Every Developer Must Know\n</h1>\n\n<p>Git is the backbone of modern software development. Master ",
+    "link": "https://dev.to/gilmend_e9a5c8c703e02afb4/git-mastery-essential-commands-every-developer-must-know-39i7",
     "topic": "general"
   },
   {
-    "title": "A checklist for verifying a self-hosted publishing workflow",
-    "desc": "<blockquote>\n<p>Disclosure: This article was generated with AI assistance from observed results of a local self-hosted publishing integratio",
-    "link": "https://dev.to/jack_zhang/a-checklist-for-verifying-a-self-hosted-publishing-workflow-13ek",
+    "title": "My coding agents said \"done\". In a third of the incidents they caused, that was all they said",
+    "desc": "<p><em>I traced 28 production incidents back to the agent session that caused each one and read what it told me at the end of its turn. Then",
+    "link": "https://dev.to/dm_maslennikov/my-coding-agents-said-done-in-a-third-of-the-incidents-they-caused-that-was-all-they-said-31mn",
+    "topic": "secops"
+  },
+  {
+    "title": "Crescent Island Shows Why Memory Is the Product",
+    "desc": "<p>Source: <a href=\"https://www.servethehome.com/intel-crescent-island-160gb-to-480gb-lpddr5x-ai-gpu-at-hot-chips-2026/\" rel=\"noopener noref",
+    "link": "https://dev.to/neticslabs/crescent-island-shows-why-memory-is-the-product-h14",
     "topic": "general"
   },
   {
-    "title": "Kubernetes: se\u00f1ales SRE para emails de prueba",
-    "desc": "<p>En una suite de CI que valida registro y recuperaci\u00f3n de cuenta, el fallo suele llegar con un mensaje poco \u00fatil: \u201cno se encontr\u00f3 el email",
-    "link": "https://dev.to/alexcarteruk/kubernetes-senales-sre-para-emails-de-prueba-1ld",
-    "topic": "kubernetes"
+    "title": "Why Our Incident Agent Kept Guessing\u2014Until We Gave It Memory with Hindsight",
+    "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cfor",
+    "link": "https://dev.to/a_shivanand/why-our-incident-agent-kept-guessing-until-we-gave-it-memory-with-hindsight-2e8f",
+    "topic": "secops"
+  },
+  {
+    "title": "Can One Docker Sandbox Talk to Another?",
+    "desc": "<p>A developer asked me this recently, and it's a good question. Once you're running more than one AI agent, say a \"frontend\" agent in one s",
+    "link": "https://dev.to/ajeetraina/can-one-docker-sandbox-talk-to-another-o0c",
+    "topic": "docker"
   }
 ]

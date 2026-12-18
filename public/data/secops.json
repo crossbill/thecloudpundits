@@ -1,5 +1,11 @@
 [
   {
+    "title": "In Other News: Deloitte Breach Affects 390k, Google\u2019s Gemini Titanium, Record Crypto Theft",
+    "desc": "<p>Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kuberne",
+    "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+    "topic": "secops"
+  },
+  {
     "title": "Fake Job Interview Led to 1Password Data Breach",
     "desc": "<p>A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code.<",
     "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
@@ -39,12 +45,6 @@
     "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
     "desc": "<p>An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance\u2019s configuration and take over the operating",
     "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-    "topic": "secops"
-  },
-  {
-    "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-    "desc": "<p>The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws.</p>\n<p>The po",
-    "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
     "topic": "secops"
   }
 ]
