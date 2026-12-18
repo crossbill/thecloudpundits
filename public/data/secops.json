@@ -1,50 +1,50 @@
 [
   {
-    "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-    "desc": "<p>The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws.</p>\n<p>The po",
-    "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+    "title": "Fake Job Interview Led to 1Password Data Breach",
+    "desc": "<p>A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code.<",
+    "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
     "topic": "secops"
   },
   {
-    "title": "Redis Development Systems Hacked, Customer Data Exposed",
-    "desc": "<p>A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories.</p>\n<p>The po",
-    "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-    "topic": "general"
-  },
-  {
-    "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-    "desc": "<p>Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases.</p>\n<p>Th",
-    "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-    "topic": "secops"
-  },
-  {
-    "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-    "desc": "<p>Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process.</",
-    "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+    "title": "Microsoft Security Scan Triggered Major Azure Outage",
+    "desc": "<p>An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions.</p>\n<p>The po",
+    "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
     "topic": "azure"
   },
   {
-    "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-    "desc": "<p>Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences.</p>\n<p>The p",
-    "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+    "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+    "desc": "<p>Clutch Security\u2019s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks\u2019 Prisma AIRS and Idi",
+    "link": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
     "topic": "secops"
   },
   {
-    "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
-    "desc": "<p>CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances.</p>\n<p>The post <a href=",
-    "link": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+    "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+    "desc": "<p>An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated acces",
+    "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
     "topic": "secops"
   },
   {
-    "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
-    "desc": "<p>The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure.</p>\n<p>The ",
-    "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
-    "topic": "general"
+    "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+    "desc": "<p>CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal\u2019s JSON:API module and is being exploited.</p>\n<p>The p",
+    "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+    "topic": "anthropic"
   },
   {
-    "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-    "desc": "<p>Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally.</p>",
-    "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+    "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+    "desc": "<p>Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files.</p>\n<p>The ",
+    "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+    "topic": "secops"
+  },
+  {
+    "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+    "desc": "<p>An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance\u2019s configuration and take over the operating",
+    "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+    "topic": "secops"
+  },
+  {
+    "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+    "desc": "<p>The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws.</p>\n<p>The po",
+    "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
     "topic": "secops"
   }
 ]

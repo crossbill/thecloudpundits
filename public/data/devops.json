@@ -1,50 +1,50 @@
 [
   {
-    "title": "Python: which versions still get updates",
-    "desc": "<p>Which versions still get updates, which only security fixes \u2014 and which none. Updated daily.</p>\n\n<p>Recommended: Python 3.15 (latest 3.1",
-    "link": "https://dev.to/mikweb2025design/python-which-versions-still-get-updates-2nej",
+    "title": "GitLab demonstra agentes de IA com governan\u00e7a no ciclo de desenvolvimento",
+    "desc": "<h2>\n  \n  \n  Agentes conectados ao GitLab Duo\n</h2>\n\n<p>A GitLab demonstrou como integrar agentes de intelig\u00eancia artificial ao ciclo de des",
+    "link": "https://dev.to/guiadeti/gitlab-demonstra-agentes-de-ia-com-governanca-no-ciclo-de-desenvolvimento-40fh",
     "topic": "general"
   },
   {
-    "title": "Native Static IP vs. Standard Static IP: What\u2019s the Difference? A Canadian Proxy Test",
-    "desc": "<p>If an API partner needs one source IP for its allowlist, start with a <strong>standard static IP</strong>. If the address block also has ",
-    "link": "https://dev.to/buluo/native-static-ip-vs-standard-static-ip-whats-the-difference-a-canadian-proxy-test-4jfh",
+    "title": "Why Self-Hosted n8n Drops Webhooks During Traffic Spikes (and How to Fix It)",
+    "desc": "<h2>\n  \n  \n  The silent failure mode\n</h2>\n\n<p>I run self-hosted n8n for several lead-capture workflows. For months, the dashboards looked g",
+    "link": "https://dev.to/pabloian92/why-self-hosted-n8n-drops-webhooks-during-traffic-spikes-and-how-to-fix-it-5h7",
     "topic": "general"
   },
   {
-    "title": "Understanding SPF DNS Lookup Limits with an Example",
-    "desc": "<h2>\n  \n  \n  Introduction\n</h2>\n\n<p>SPF (Sender Policy Framework) is essential for email authentication, allowing mail servers to verify tha",
-    "link": "https://dev.to/usmanahmad1148/understanding-spf-dns-lookup-limits-with-an-example-27al",
+    "title": "Let cloud coding agents work on your own machines",
+    "desc": "<p>I built <strong>dwb-bridge</strong> after hitting a limitation of cloud coding agents: a test passed in the cloud workspace but failed on",
+    "link": "https://dev.to/vesofts/let-cloud-coding-agents-work-on-your-own-machines-58f5",
     "topic": "general"
   },
   {
-    "title": "Pacemaker \"Resource Active on 2 Nodes\": Why the Cluster Restarts It, and What multiple-active Does",
-    "desc": "<p><em>Originally published on <a href=\"https://sysadminplaybook.com/pacemaker/resource-active-on-multiple-nodes/\" rel=\"noopener noreferrer\"",
-    "link": "https://dev.to/ooyu_a97cfac41c3/pacemaker-resource-active-on-2-nodes-why-the-cluster-restarts-it-and-what-multiple-active-does-3f68",
+    "title": "I Built a DevOps Agent That Remembers Failures With Hindsight",
+    "desc": "<p>A deployment can look perfectly reasonable in a pull request and still recreate the exact conditions of an earlier outage. The problem is",
+    "link": "https://dev.to/lonesynapse/i-built-a-devops-agent-that-remembers-failures-with-hindsight-5ml",
     "topic": "general"
   },
   {
-    "title": "Free uptime monitoring checks: check interval, regions and alert limits",
-    "desc": "<p>A free uptime monitor is only useful if it notices problems quickly and tells the right person. Before relying on one, check the check in",
-    "link": "https://dev.to/daymethod/free-uptime-monitoring-checks-check-interval-regions-and-alert-limits-48nl",
+    "title": "Prometheus and Grafana on Kubernetes: Production Monitoring Setup",
+    "desc": "<p>Kubernetes monitoring often starts with a quick Helm installation. Prometheus comes up, Grafana dashboards appear, and the cluster looks ",
+    "link": "https://dev.to/naveedkumbhar/prometheus-and-grafana-on-kubernetes-production-monitoring-setup-5cop",
+    "topic": "kubernetes"
+  },
+  {
+    "title": "Overcoming GitHub Fine-Grained PAT Limitations in Engineering Workflows",
+    "desc": "<p>When establishing robust <strong><a href=\"https://dev.to/posts/apps-tools/github-pages-for-business-a-risky-bet-for-your-software-develop",
+    "link": "https://dev.to/devactivity/overcoming-github-fine-grained-pat-limitations-in-engineering-workflows-4flp",
     "topic": "general"
   },
   {
-    "title": "Keycloak 26.8.3 fixes a critical account takeover: 26.8.2 is no longer enough",
-    "desc": "<p>On 15 December 2026, Keycloak released version 26.8.3. It fixes CVE-2026-127227, an account takeover rated 9.6 out of 10. An attacker onl",
-    "link": "https://dev.to/julesrobineau/keycloak-2683-fixes-a-critical-account-takeover-2682-is-no-longer-enough-4idf",
+    "title": "A checklist for verifying a self-hosted publishing workflow",
+    "desc": "<blockquote>\n<p>Disclosure: This article was generated with AI assistance from observed results of a local self-hosted publishing integratio",
+    "link": "https://dev.to/jack_zhang/a-checklist-for-verifying-a-self-hosted-publishing-workflow-13ek",
     "topic": "general"
   },
   {
-    "title": "Jira Cloud has no text gadget for dashboards. Here is what you can do instead",
-    "desc": "<p>If you used Jira Server or Data Center you probably remember the Text gadget: put a paragraph on a dashboard and be done. Open a Jira Clo",
-    "link": "https://dev.to/volutiontech/jira-cloud-has-no-text-gadget-for-dashboards-here-is-what-you-can-do-instead-4gj1",
-    "topic": "general"
-  },
-  {
-    "title": "Your AI Agent Can Roll Back Code. Can It Recall an Email?",
-    "desc": "<h1>\n  \n  \n  Your AI Agent Can Roll Back Code. Can It Recall an Email?\n</h1>\n\n<p>An agent sends a customer an appointment confirmation, then",
-    "link": "https://dev.to/isabelle_dubuis_d858453d7/your-ai-agent-can-roll-back-code-can-it-recall-an-email-a7i",
-    "topic": "general"
+    "title": "Kubernetes: se\u00f1ales SRE para emails de prueba",
+    "desc": "<p>En una suite de CI que valida registro y recuperaci\u00f3n de cuenta, el fallo suele llegar con un mensaje poco \u00fatil: \u201cno se encontr\u00f3 el email",
+    "link": "https://dev.to/alexcarteruk/kubernetes-senales-sre-para-emails-de-prueba-1ld",
+    "topic": "kubernetes"
   }
 ]
