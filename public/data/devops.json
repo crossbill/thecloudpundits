@@ -1,50 +1,50 @@
 [
   {
-    "title": "Reviewing AI-Generated Terraform Like a TechOps Manager: My Kiro Checklist",
-    "desc": "<p>AI can write Terraform fast. That is not the hard part anymore.</p>\n\n<p>The hard part is what every TechOps and DevOps leader already kno",
-    "link": "https://dev.to/sunnys_techworld_2f5465/reviewing-ai-generated-terraform-like-a-techops-manager-my-kiro-checklist-26e4",
-    "topic": "terraform"
-  },
-  {
-    "title": "Disabled but Still Granted: Auditing a Model Editor Payload",
-    "desc": "<p>A disabled model can still carry direct and group grants in MonkeyAI's model editor payload. That matters when someone plans to re-enable",
-    "link": "https://dev.to/sofiamartinez502/disabled-but-still-granted-auditing-a-model-editor-payload-3016",
+    "title": "Cron Expressions, Explained Without the Guesswork",
+    "desc": "<p>A cron expression looks cryptic until you read it as five small questions: which minute, which hour, which day of the month, which month,",
+    "link": "https://dev.to/adeeltool/cron-expressions-explained-without-the-guesswork-1jag",
     "topic": "general"
   },
   {
-    "title": "Onboarding to a Team Model: Membership and Grant Are Separate",
-    "desc": "<p>A new teammate can exist in the workspace and still see no team model. That can happen when membership and model access are recorded in d",
-    "link": "https://dev.to/rahulgupta226/onboarding-to-a-team-model-membership-and-grant-are-separate-4a02",
+    "title": "Every Dashboard Is Green, Yet Production Is Broken: Diagnosing Gray Failures, Stale Reads, and Silent 200s",
+    "desc": "<p>Support tickets are coming in. Customers say checkout inventory is wrong, or search results are empty, or an entire enterprise account ca",
+    "link": "https://dev.to/devrim_ozcay_77596289f06b/every-dashboard-is-green-yet-production-is-broken-diagnosing-gray-failures-stale-reads-and-3lfh",
     "topic": "general"
   },
   {
-    "title": "Why 10 SPF DNS Lookups Break B2B Deliverability (RFC 7208 PermError & RFC 8058 Field Notes)",
-    "desc": "<p>Most B2B teams assume that once they publish an SPF record, add a DKIM key, and set a DMARC policy, their outbound email authentication i",
-    "link": "https://dev.to/hugo_he_0c888c1cee716bc47/why-10-spf-dns-lookups-break-b2b-deliverability-rfc-7208-permerror-rfc-8058-field-notes-30k8",
+    "title": "Notifio.exe says its company is GitHub, Inc., and the installer describes the app as alerts for two sites out of 15",
+    "desc": "<p>An earlier post of mine was about <a href=\"https://dev.to/daniel_pertu/our-mac-apps-code-signature-says-its-name-is-electron-and-its-laun",
+    "link": "https://dev.to/daniel_pertu/notifioexe-says-its-company-is-github-inc-and-the-installer-describes-the-app-as-alerts-for-two-174a",
     "topic": "general"
   },
   {
-    "title": "Why Hindsight Memory Should Advise, Not Authorize Deployments",
-    "desc": "<h1>\n  \n  \n  Why Hindsight Memory Should Advise, Not Authorize Deployments\n</h1>\n\n<p>An AI agent that remembers prior mistakes sounds obviou",
-    "link": "https://dev.to/voruganti_surya_subrahmanyam/why-hindsight-memory-should-advise-not-authorize-deployments-1151",
+    "title": "Your cron job runs when a visitor arrives: how WordPress scheduling really works",
+    "desc": "<p>A scheduled post that publishes four hours late, a backup that has not run since Tuesday, a cleanup task that never fires. All three are ",
+    "link": "https://dev.to/souinihosting/your-cron-job-runs-when-a-visitor-arrives-how-wordpress-scheduling-really-works-1318",
     "topic": "general"
   },
   {
-    "title": "escape2shell (CVE-2026-128988): an 18-year-old PHP escaping bug, and who still gets no fix",
-    "desc": "<p>PHP's December 17 security release fixes fifteen advisories, five of them critical. The headline, CVE-2026-128988 (\"escape2shell\"), is in",
-    "link": "https://dev.to/getpagespeed/escape2shell-cve-2026-128988-an-18-year-old-php-escaping-bug-and-who-still-gets-no-fix-1lcb",
+    "title": "All My Servers Went Down Because of One DNS Server",
+    "desc": "<p><em>A real sysadmin story: how I fixed a \"no internet\" problem, and what I learned.</em></p>\n\n<h2>\n  \n  \n  What happened\n</h2>\n\n<p>One mo",
+    "link": "https://dev.to/pratikmule127/all-my-servers-went-down-because-of-one-dns-server-19lh",
     "topic": "general"
   },
   {
-    "title": "My snapshot's timestamp described the last run, not the pages",
-    "desc": "<p>The header of my daily snapshot has one timestamp at the top, and for two weeks it was the first thing I read. On December 1 it said 17:1",
-    "link": "https://dev.to/petix_pleasure_2bbaae7ce9/my-snapshots-timestamp-described-the-last-run-not-the-pages-46jc",
+    "title": "Shadow mode before you trust an agent in production",
+    "desc": "<p>An offline evaluation tells you how a new agent does on the cases you thought to collect. It cannot tell you how it does on the ones you ",
+    "link": "https://dev.to/techworkslab/shadow-mode-before-you-trust-an-agent-in-production-3j9n",
     "topic": "general"
   },
   {
-    "title": "MonkeyAI Model Editor: enabled Is Read Separately From Grants",
-    "desc": "<h1>\n  \n  \n  MonkeyAI Model Editor: enabled Is Read Separately From Grants\n</h1>\n\n<p>A model can be disabled in the MonkeyAI model editor wh",
-    "link": "https://dev.to/elenaweber754/monkeyai-model-editor-enabled-is-read-separately-from-grants-1gc8",
+    "title": "Mistral 5 Nano & Flash: What It Means for AI Infrastructure Engineers",
+    "desc": "<h1>\n  \n  \n  1. What was released / announced\n</h1>\n\n<p>Mistral AI just dropped <strong>Mistral\u00a05\u202fNano</strong>, a 2.7\u202fB\u2011parameter dense lan",
+    "link": "https://dev.to/naveenmalothu/mistral-5-nano-flash-what-it-means-for-ai-infrastructure-engineers-4o9",
+    "topic": "general"
+  },
+  {
+    "title": "What Silently Broke After a Hosting Account Migration",
+    "desc": "<p>Moving a site to another account on the same host looks like a non-event. Our hosting plan change on 2026-11-07 copied every file, and ev",
+    "link": "https://dev.to/tlaboratory/what-silently-broke-after-a-hosting-account-migration-1cfc",
     "topic": "general"
   }
 ]
