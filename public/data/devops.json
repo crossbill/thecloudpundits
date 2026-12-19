@@ -1,50 +1,50 @@
 [
   {
-    "title": "Deploy Watchdog: an OpenClaw agent that signs off every deploy, in an OpenShell sandbox",
-    "desc": "<p><em>This is a submission for the <a href=\"https://dev.to/challenges/openclaw-2026-12-16\">OpenClaw Challenge: Round 2</a>.</em></p>\n\n<h2>\n",
-    "link": "https://dev.to/pingshian0131/deploy-watchdog-an-openclaw-agent-that-signs-off-every-deploy-in-an-openshell-sandbox-1jmf",
+    "title": "Reviewing AI-Generated Terraform Like a TechOps Manager: My Kiro Checklist",
+    "desc": "<p>AI can write Terraform fast. That is not the hard part anymore.</p>\n\n<p>The hard part is what every TechOps and DevOps leader already kno",
+    "link": "https://dev.to/sunnys_techworld_2f5465/reviewing-ai-generated-terraform-like-a-techops-manager-my-kiro-checklist-26e4",
+    "topic": "terraform"
+  },
+  {
+    "title": "Disabled but Still Granted: Auditing a Model Editor Payload",
+    "desc": "<p>A disabled model can still carry direct and group grants in MonkeyAI's model editor payload. That matters when someone plans to re-enable",
+    "link": "https://dev.to/sofiamartinez502/disabled-but-still-granted-auditing-a-model-editor-payload-3016",
     "topic": "general"
   },
   {
-    "title": "Don't Deploy on Christmas Eve: A Small Holiday Freeze Checklist",
-    "desc": "<p>Every host learns the same December lesson, usually at 11pm: the holiday outage rarely comes from traffic. It comes from a change somebod",
-    "link": "https://dev.to/domainmonkee/dont-deploy-on-christmas-eve-a-small-holiday-freeze-checklist-53od",
+    "title": "Onboarding to a Team Model: Membership and Grant Are Separate",
+    "desc": "<p>A new teammate can exist in the workspace and still see no team model. That can happen when membership and model access are recorded in d",
+    "link": "https://dev.to/rahulgupta226/onboarding-to-a-team-model-membership-and-grant-are-separate-4a02",
     "topic": "general"
   },
   {
-    "title": "I Moved My Website to a New Server. My Phone Didn\u2019t Get the Memo.",
-    "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cfor",
-    "link": "https://dev.to/digiapex_83e73b1ca343c8ff/i-moved-my-website-to-a-new-server-my-phone-didnt-get-the-memo-2dp8",
+    "title": "Why 10 SPF DNS Lookups Break B2B Deliverability (RFC 7208 PermError & RFC 8058 Field Notes)",
+    "desc": "<p>Most B2B teams assume that once they publish an SPF record, add a DKIM key, and set a DMARC policy, their outbound email authentication i",
+    "link": "https://dev.to/hugo_he_0c888c1cee716bc47/why-10-spf-dns-lookups-break-b2b-deliverability-rfc-7208-permerror-rfc-8058-field-notes-30k8",
     "topic": "general"
   },
   {
-    "title": "Debugging SCP Permission Denied Without Breaking Server Permissions",
-    "desc": "<p>An SCP \u201cPermission denied\u201d error doesn\u2019t tell you by itself whether SSH login failed, a file couldn\u2019t be read, or a destination couldn\u2019t ",
-    "link": "https://dev.to/bush_ccbf6c336963d71d742c/debugging-scp-permission-denied-without-breaking-server-permissions-305f",
+    "title": "Why Hindsight Memory Should Advise, Not Authorize Deployments",
+    "desc": "<h1>\n  \n  \n  Why Hindsight Memory Should Advise, Not Authorize Deployments\n</h1>\n\n<p>An AI agent that remembers prior mistakes sounds obviou",
+    "link": "https://dev.to/voruganti_surya_subrahmanyam/why-hindsight-memory-should-advise-not-authorize-deployments-1151",
     "topic": "general"
   },
   {
-    "title": "Linux File Permissions: Use chmod Without Breaking Access",
-    "desc": "<p>A file can be readable and still be inaccessible. A directory can look harmless but prevent users from reaching everything inside it. Whe",
-    "link": "https://dev.to/bush_ccbf6c336963d71d742c/linux-file-permissions-use-chmod-without-breaking-access-1n2h",
+    "title": "escape2shell (CVE-2026-128988): an 18-year-old PHP escaping bug, and who still gets no fix",
+    "desc": "<p>PHP's December 17 security release fixes fifteen advisories, five of them critical. The headline, CVE-2026-128988 (\"escape2shell\"), is in",
+    "link": "https://dev.to/getpagespeed/escape2shell-cve-2026-128988-an-18-year-old-php-escaping-bug-and-who-still-gets-no-fix-1lcb",
     "topic": "general"
   },
   {
-    "title": "Test a TCP Port from PowerShell with Test-NetConnection",
-    "desc": "<p>When an SSH or web connection fails, first check whether your computer can reach the destination\u2019s TCP port. On Windows, PowerShell\u2019s <co",
-    "link": "https://dev.to/bush_ccbf6c336963d71d742c/test-a-tcp-port-from-powershell-with-test-netconnection-13p0",
+    "title": "My snapshot's timestamp described the last run, not the pages",
+    "desc": "<p>The header of my daily snapshot has one timestamp at the top, and for two weeks it was the first thing I read. On December 1 it said 17:1",
+    "link": "https://dev.to/petix_pleasure_2bbaae7ce9/my-snapshots-timestamp-described-the-last-run-not-the-pages-46jc",
     "topic": "general"
   },
   {
-    "title": "Run your own Telegram Bot API server for files over 50 MB",
-    "desc": "<p>The cloud Bot API limits a bot: files up to 50 MB to send, 20 MB to download, about 30 messages per second, and the address api.telegram.",
-    "link": "https://dev.to/mamalubitlal/run-your-own-telegram-bot-api-server-for-files-over-50-mb-1i89",
-    "topic": "general"
-  },
-  {
-    "title": "Your DMS Task Says \"Running.\" It Captured Nothing for 4 Days.",
-    "desc": "<h2>\n  \n  \n  TL;DR\n</h2>\n\n<ul>\n<li>On an Oracle 19c PDB, DMS 3.6.1 rejects LogMiner. Binary Reader is your only option.</li>\n<li>Binary Read",
-    "link": "https://dev.to/pranay_raavi/your-dms-task-says-running-it-captured-nothing-for-4-days-1cde",
+    "title": "MonkeyAI Model Editor: enabled Is Read Separately From Grants",
+    "desc": "<h1>\n  \n  \n  MonkeyAI Model Editor: enabled Is Read Separately From Grants\n</h1>\n\n<p>A model can be disabled in the MonkeyAI model editor wh",
+    "link": "https://dev.to/elenaweber754/monkeyai-model-editor-enabled-is-read-separately-from-grants-1gc8",
     "topic": "general"
   }
 ]
