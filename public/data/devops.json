@@ -1,50 +1,50 @@
 [
   {
-    "title": "Kustomize vs Helm: Differences, Using Both and How to Pick",
-    "desc": "<p>Liquid syntax error: Unknown tag 'endraw'</p>",
-    "link": "https://dev.to/meteorops/kustomize-vs-helm-differences-using-both-and-how-to-pick-298o",
+    "title": "Infraestrutura e servi\u00e7os: como acompanhar no mesmo fluxo operacional",
+    "desc": "<h2>\n  \n  \n  Servidores e servi\u00e7os no mesmo painel\n</h2>\n\n<p>Muitas equipes enxergam a infraestrutura em um lugar e a sa\u00fade das APIs em outr",
+    "link": "https://dev.to/joaoquintino/infraestrutura-e-servicos-como-acompanhar-no-mesmo-fluxo-operacional-a0h",
     "topic": "general"
   },
   {
-    "title": "Best Doppler alternatives in 2027",
-    "desc": "<p>Doppler is a good hosted secrets service, and for many teams it's the right one. People look for an alternative for a few reasons: per-us",
-    "link": "https://dev.to/saurra3h/best-doppler-alternatives-in-2027-2ml8",
+    "title": "Quando a API fica lenta: por onde come\u00e7ar a investiga\u00e7\u00e3o",
+    "desc": "<h2>\n  \n  \n  Quando a API fica lenta, por onde voc\u00ea come\u00e7a?\n</h2>\n\n<p>Em produ\u00e7\u00e3o, uma API mais lenta costuma gerar perguntas em sequ\u00eancia: ",
+    "link": "https://dev.to/joaoquintino/quando-a-api-fica-lenta-por-onde-comecar-a-investigacao-5cd8",
     "topic": "general"
   },
   {
-    "title": "VPN\uc774\ub780 \ubb34\uc5c7\uc778\uac00? \uc791\ub3d9 \uc6d0\ub9ac\uc640 \uc0ac\uc6a9 \uc2dc \uc8fc\uc758\uc810",
-    "desc": "<p>VPN\uc740 \ub0b4 \uae30\uae30\uc640 VPN \uc11c\ubc84 \uc0ac\uc774\uc5d0 \ubcf4\ud638\ub41c \uc5f0\uacb0\uc744 \ub9cc\ub4e4\uc5b4 \uc778\ud130\ub137 \ud1b5\uc2e0\uc744 \uc911\uacc4\ud558\ub294 \uae30\uc220\uc785\ub2c8\ub2e4. \ucf1c\uba74 \uc6f9\uc0ac\uc774\ud2b8\uc5d0 \ubcf4\uc774\ub294 \uacf5\uc778 IP\uac00 \ud1b5\uc2e0\uc0ac IP\uc5d0\uc11c VPN \uc11c\ubc84 IP\ub85c \ubc14\ub00c\uace0, \uae30\uae30\uc640 VPN \uc11c\ubc84 \uc0ac\uc774 \uad6c\uac04\uc758 \ud1b5\uc2e0\uc774 \uc554\ud638\ud654\ub429\ub2c8\ub2e4. \ub2e4\ub9cc \uc644\uc804\ud55c \uc775",
-    "link": "https://dev.to/briefold/vpniran-mueosinga-jagdong-weonriwa-sayong-si-juyijeom-3048",
+    "title": "[GUIA AWS CLOUD PRACTITIONER] #11 - GERENCIAMENTO DE CUSTOS, PRECIFICA\u00c7\u00c3O E SUPORTE NA AWS",
+    "desc": "<p>Um dos principais benef\u00edcios da computa\u00e7\u00e3o em nuvem \u00e9 a possibilidade de ajustar os recursos conforme a demanda e pagar de acordo com o c",
+    "link": "https://dev.to/lima1301lucas/guia-aws-cloud-practitioner-11-gerenciamento-de-custos-precificacao-e-suporte-na-aws-46i8",
+    "topic": "aws"
+  },
+  {
+    "title": "Rolling back on health checks without waking anyone up",
+    "desc": "<p>The fastest rollback is the one nobody has to decide on at 3 AM.</p>\n\n<h2>\n  \n  \n  Decide the signal before the release\n</h2>\n\n<p>Pick th",
+    "link": "https://dev.to/v19changesafety/rolling-back-on-health-checks-without-waking-anyone-up-2g0j",
     "topic": "general"
   },
   {
-    "title": "Your Terminal Workflow Shouldn't Stop at `ssh`: Meet IntelliShell v4.0.0",
-    "desc": "<p>Hey dev.to community! \ud83d\udc4b</p>\n\n<p>We've all been there. You spend hours crafting the perfect terminal setup on your local machine. You have",
-    "link": "https://dev.to/lasantosr/your-terminal-workflow-shouldnt-stop-at-ssh-meet-intellishell-v400-10l1",
-    "topic": "general"
-  },
-  {
-    "title": "Skydive Comes to Windows With a Free Hour on a Timer",
-    "desc": "<p>OpenAI's holiday gift has a meter running. Skydive \u2014 the ChatGPT feature that can see your screen and drive your apps with its own cursor",
-    "link": "https://dev.to/kami_butt_69b922ade8de012/skydive-comes-to-windows-with-a-free-hour-on-a-timer-30jc",
-    "topic": "general"
-  },
-  {
-    "title": "Incident Response Agent: Building AI Agents That Learn Using Hindsight",
-    "desc": "<p>Introduction</p>\n\n<p>I'm excited to present my project, <strong>Incident Response Agent</strong>, built for the AI Agents That Learn Usin",
-    "link": "https://dev.to/srivallika_barpati/incident-response-agent-building-ai-agents-that-learn-using-hindsight-5hnk",
+    "title": "7 Common Server Security Mistakes That Are Easy to Avoid",
+    "desc": "<p>Server security is one of those things that people often take seriously only after something goes wrong.</p>\n\n<p>When setting up a new se",
+    "link": "https://dev.to/arthur_luca/7-common-server-security-mistakes-that-are-easy-to-avoid-4i13",
     "topic": "secops"
   },
   {
-    "title": "AI On-Call Handover Assistant: Building an Agent That Remembers Incidents",
-    "desc": "<h2>\n  \n  \n  Introduction\n</h2>\n\n<p>In IT operations, solving an incident is only one part of the job. Making sure the next engineer underst",
-    "link": "https://dev.to/sanjanareddy_uppunuri_a27/ai-on-call-handover-assistant-building-an-agent-that-remembers-incidents-5h7a",
-    "topic": "secops"
+    "title": "Kafka Consumer Lag Is Not Your Real Problem",
+    "desc": "<p>Every Kafka operator has seen the alert: consumer lag spiking, group falling behind, messages piling up. The instinct \u2014 add more consumer",
+    "link": "https://dev.to/aliasgarmk/kafka-consumer-lag-is-not-your-real-problem-393m",
+    "topic": "general"
   },
   {
-    "title": "Enabling the Kubelet seccompDefault Setting Changes Every Unconfined Pod to RuntimeDefault Without Touching Its Manifest",
-    "desc": "<p><em>Originally published on <a href=\"https://www.kbytechnologies.com/config-traps/kubelet-seccompdefault-moves-unconfined-pods-to-runtime",
-    "link": "https://dev.to/kbytech/enabling-the-kubelet-seccompdefault-setting-changes-every-unconfined-pod-to-runtimedefault-without-3l13",
+    "title": "Why Server Monitoring Matters for Every Growing Online Business",
+    "desc": "<p>When you run a website or an online business, you probably spend most of your time thinking about content, customers, and daily operation",
+    "link": "https://dev.to/arthur_luca/why-server-monitoring-matters-for-every-growing-online-business-2hpi",
+    "topic": "general"
+  },
+  {
+    "title": "Deploying a Next.js App from GitHub to Your Own Server: A Checklist",
+    "desc": "<p>Running <code>next start</code> on a server is easy. Running it so that it survives reboots, deploys without downtime, serves images corr",
+    "link": "https://dev.to/rimoin6545584/deploying-a-nextjs-app-from-github-to-your-own-server-a-checklist-40oc",
     "topic": "general"
   }
 ]
