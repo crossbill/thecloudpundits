@@ -1,50 +1,50 @@
 [
   {
-    "title": "Infraestrutura e servi\u00e7os: como acompanhar no mesmo fluxo operacional",
-    "desc": "<h2>\n  \n  \n  Servidores e servi\u00e7os no mesmo painel\n</h2>\n\n<p>Muitas equipes enxergam a infraestrutura em um lugar e a sa\u00fade das APIs em outr",
-    "link": "https://dev.to/joaoquintino/infraestrutura-e-servicos-como-acompanhar-no-mesmo-fluxo-operacional-a0h",
-    "topic": "general"
-  },
-  {
-    "title": "Quando a API fica lenta: por onde come\u00e7ar a investiga\u00e7\u00e3o",
-    "desc": "<h2>\n  \n  \n  Quando a API fica lenta, por onde voc\u00ea come\u00e7a?\n</h2>\n\n<p>Em produ\u00e7\u00e3o, uma API mais lenta costuma gerar perguntas em sequ\u00eancia: ",
-    "link": "https://dev.to/joaoquintino/quando-a-api-fica-lenta-por-onde-comecar-a-investigacao-5cd8",
-    "topic": "general"
-  },
-  {
-    "title": "[GUIA AWS CLOUD PRACTITIONER] #11 - GERENCIAMENTO DE CUSTOS, PRECIFICA\u00c7\u00c3O E SUPORTE NA AWS",
-    "desc": "<p>Um dos principais benef\u00edcios da computa\u00e7\u00e3o em nuvem \u00e9 a possibilidade de ajustar os recursos conforme a demanda e pagar de acordo com o c",
-    "link": "https://dev.to/lima1301lucas/guia-aws-cloud-practitioner-11-gerenciamento-de-custos-precificacao-e-suporte-na-aws-46i8",
+    "title": "[GUIA AWS CLOUD PRACTITIONER] #12 - MIGRA\u00c7\u00c3O PARA A NUVEM AWS",
+    "desc": "<p>A migra\u00e7\u00e3o para a nuvem \u00e9 um processo estrat\u00e9gico que exige planejamento, avalia\u00e7\u00e3o de depend\u00eancias e escolha das ferramentas adequadas. ",
+    "link": "https://dev.to/lima1301lucas/guia-aws-cloud-practitioner-12-migracao-para-a-nuvem-aws-17a9",
     "topic": "aws"
   },
   {
-    "title": "Rolling back on health checks without waking anyone up",
-    "desc": "<p>The fastest rollback is the one nobody has to decide on at 3 AM.</p>\n\n<h2>\n  \n  \n  Decide the signal before the release\n</h2>\n\n<p>Pick th",
-    "link": "https://dev.to/v19changesafety/rolling-back-on-health-checks-without-waking-anyone-up-2g0j",
+    "title": "Pacemaker Maintenance Mode vs Standby vs Unmanaged: Which One to Use",
+    "desc": "<p><em>Originally published on <a href=\"https://sysadminplaybook.com/pacemaker/maintenance-mode-standby-unmanaged/\" rel=\"noopener noreferrer",
+    "link": "https://dev.to/ooyu_a97cfac41c3/pacemaker-maintenance-mode-vs-standby-vs-unmanaged-which-one-to-use-1mde",
     "topic": "general"
   },
   {
-    "title": "7 Common Server Security Mistakes That Are Easy to Avoid",
-    "desc": "<p>Server security is one of those things that people often take seriously only after something goes wrong.</p>\n\n<p>When setting up a new se",
-    "link": "https://dev.to/arthur_luca/7-common-server-security-mistakes-that-are-easy-to-avoid-4i13",
+    "title": "Apache vs NGINX vs LiteSpeed on cPanel: Performance Tuning for WordPress at Scale",
+    "desc": "<h1>\n  \n  \n  Apache vs NGINX vs LiteSpeed on cPanel: Performance Tuning for WordPress at Scale\n</h1>\n\n<p>When a WordPress site on cPanel sta",
+    "link": "https://dev.to/sovrab/apache-vs-nginx-vs-litespeed-on-cpanel-performance-tuning-for-wordpress-at-scale-hl3",
+    "topic": "general"
+  },
+  {
+    "title": "Running a one-person AI software factory: what 80 days and 1,800 pull requests taught me",
+    "desc": "<blockquote>\n<p><strong>AI disclosure:</strong> This article was drafted with the help of an AI assistant (Claude) from my own notes, logs a",
+    "link": "https://dev.to/mycelium-factory/running-a-one-person-ai-software-factory-what-80-days-and-1800-pull-requests-taught-me-10e1",
+    "topic": "general"
+  },
+  {
+    "title": "How Early-Stage B2B SaaS Teams Clear Enterprise Security Questionnaires & SOC 2 Type I Without Burning 3 Weeks",
+    "desc": "<p>The pattern is familiar. A promising enterprise deal reaches procurement, and a spreadsheet arrives: dozens or hundreds of rows about enc",
+    "link": "https://dev.to/rileyfastdigital/how-early-stage-b2b-saas-teams-clear-enterprise-security-questionnaires-soc-2-type-i-without-3d1h",
     "topic": "secops"
   },
   {
-    "title": "Kafka Consumer Lag Is Not Your Real Problem",
-    "desc": "<p>Every Kafka operator has seen the alert: consumer lag spiking, group falling behind, messages piling up. The instinct \u2014 add more consumer",
-    "link": "https://dev.to/aliasgarmk/kafka-consumer-lag-is-not-your-real-problem-393m",
+    "title": "uv instead of pip: a venv for a bot in seconds",
+    "desc": "<p>On a small server, installing packages takes minutes: pip downloads and builds them one by one. uv does the same in seconds, because it k",
+    "link": "https://dev.to/mamalubitlal/uv-instead-of-pip-a-venv-for-a-bot-in-seconds-emn",
     "topic": "general"
   },
   {
-    "title": "Why Server Monitoring Matters for Every Growing Online Business",
-    "desc": "<p>When you run a website or an online business, you probably spend most of your time thinking about content, customers, and daily operation",
-    "link": "https://dev.to/arthur_luca/why-server-monitoring-matters-for-every-growing-online-business-2hpi",
+    "title": "Deploy a Telegram bot from GitHub: one push and a restart",
+    "desc": "<p>While a bot lives on a laptop, every edit costs the same steps: copy the file, log in by ssh, restart the service. Worse when the wrong f",
+    "link": "https://dev.to/mamalubitlal/deploy-a-telegram-bot-from-github-one-push-and-a-restart-183o",
     "topic": "general"
   },
   {
-    "title": "Deploying a Next.js App from GitHub to Your Own Server: A Checklist",
-    "desc": "<p>Running <code>next start</code> on a server is easy. Running it so that it survives reboots, deploys without downtime, serves images corr",
-    "link": "https://dev.to/rimoin6545584/deploying-a-nextjs-app-from-github-to-your-own-server-a-checklist-40oc",
+    "title": "Only 3 of my coding agents' 75 standing rules tell them how to work",
+    "desc": "<p><em>Microsoft's Freehand paper says the best agent harness is the one that decides the least. I sorted every rule my production agents ca",
+    "link": "https://dev.to/dm_maslennikov/only-3-of-my-coding-agents-75-standing-rules-tell-them-how-to-work-3oni",
     "topic": "general"
   }
 ]
