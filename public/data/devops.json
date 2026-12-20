@@ -1,50 +1,50 @@
 [
   {
-    "title": "DevOps Fundamentals in Practice: Core Concepts and a First Pipeline from Git to Nginx",
-    "desc": "<p>Most explanations of DevOps fundamentals stop at a diagram of an infinity loop and a list of principles. That is fine for a job interview",
-    "link": "https://dev.to/devopsdrops/devops-fundamentals-in-practice-core-concepts-and-a-first-pipeline-from-git-to-nginx-4bob",
+    "title": "An HTTPS-Only S3 Bucket Policy Cuts Off a Static Website Whose Endpoint Cannot Use HTTPS",
+    "desc": "<p><em>Originally published on <a href=\"https://www.kbytechnologies.com/config-traps/s3-securetransport-deny-cuts-off-static-website-endpoin",
+    "link": "https://dev.to/kbytech/an-https-only-s3-bucket-policy-cuts-off-a-static-website-whose-endpoint-cannot-use-https-5fd6",
     "topic": "general"
   },
   {
-    "title": "Redis: which versions still get updates",
-    "desc": "<p>Which versions still get updates, which only security fixes \u2014 and which none. Updated daily.</p>\n\n<p>Recommended: Redis 8.12 (latest 8.12",
-    "link": "https://dev.to/mikweb2025design/redis-which-versions-still-get-updates-eae",
+    "title": "CVE-2026-145717: Read the BIG-IP APM VDI Profile, the Build and the Hotfix",
+    "desc": "<h2>\n  \n  \n  TL;DR\n</h2>\n\n<ul>\n<li>CVE-2026-145717 is an eval injection flaw in F5 BIG-IP Access Policy Manager (APM), the access module a c",
+    "link": "https://dev.to/echakiri/cve-2026-145717-read-the-big-ip-apm-vdi-profile-the-build-and-the-hotfix-182p",
     "topic": "general"
   },
   {
-    "title": "Incident note: PHP: allowed memory size exhausted \u2013 how to fix",
-    "desc": "<h2>\n  \n  \n  Read the signal\n</h2>\n\n<p>Start with the exact wording of the error and its timestamp in the log. Then narrow down the cause be",
-    "link": "https://dev.to/mikweb2025design/incident-note-php-allowed-memory-size-exhausted-how-to-fix-22j0",
+    "title": "Your AI agent can now look after your machines",
+    "desc": "<p>Most questions about a computer that misbehaves start the same way: is it online, is it up to date, is its clock right, is the app even o",
+    "link": "https://dev.to/xhelato/your-ai-agent-can-now-look-after-your-machines-ga2",
+    "topic": "general"
+  },
+  {
+    "title": "Kubernetes OOMKilled (Exit Code 137): Causes and How to Fix It",
+    "desc": "<p><strong>Quick Fix:</strong> <code>OOMKilled</code> with <strong>exit code 137</strong> means the Linux kernel killed your container becau",
+    "link": "https://dev.to/yokepost/kubernetes-oomkilled-exit-code-137-causes-and-how-to-fix-it-2bdh",
+    "topic": "kubernetes"
+  },
+  {
+    "title": "Postfix/Dovecot Mail Server: SPF, DKIM, DMARC",
+    "desc": "<p>Anyone can install Postfix in an afternoon. Keeping its mail out of Gmail's spam folder for a year \u2014 while users forward mail, marketing ",
+    "link": "https://dev.to/shuvo_h/postfixdovecot-mail-server-spf-dkim-dmarc-4iil",
+    "topic": "general"
+  },
+  {
+    "title": "AWS Certificate Manager Basics: Public Certificates, DNS Validation and Auto-Renewal",
+    "desc": "<p>Every public website needs a TLS certificate to serve HTTPS. Buying one, installing it and remembering to renew it is a classic source of",
+    "link": "https://dev.to/robinsishodia/aws-certificate-manager-basics-public-certificates-dns-validation-and-auto-renewal-3pa2",
+    "topic": "aws"
+  },
+  {
+    "title": "A detection you have never attacked is a guess",
+    "desc": "<p>Ask a SOC team how many of their rules work and you will get a number with no evidence behind it. The rules were written once, some of th",
+    "link": "https://dev.to/kukrejaagirish/a-detection-you-have-never-attacked-is-a-guess-25lo",
     "topic": "secops"
   },
   {
-    "title": "MonkeyAI Group Deletion: Who Keeps a Model Grant?",
-    "desc": "<p>Deleting a group is often treated as one access change. In a model-grant setup, it can remove one path while another path still covers th",
-    "link": "https://dev.to/luciahansen155/monkeyai-group-deletion-who-keeps-a-model-grant-207f",
-    "topic": "general"
-  },
-  {
-    "title": "github.com did not exist for Alpine pods",
-    "desc": "<h2>\n  \n  \n  Symptom\n</h2>\n\n<p>Some pods could not resolve perfectly ordinary external names like <code>github.com</code>. Not all of them: ",
-    "link": "https://dev.to/bysalcedo/githubcom-did-not-exist-for-alpine-pods-5dp4",
-    "topic": "general"
-  },
-  {
-    "title": "A Model Editor Toggle Is Not a Server Access Decision",
-    "desc": "<p>An admin opens a team model, sees the <code>enabled</code> toggle off, and treats that screen as the answer to \u201cwho can use this model?\u201d ",
-    "link": "https://dev.to/byteio_3726/a-model-editor-toggle-is-not-a-server-access-decision-2k72",
-    "topic": "general"
-  },
-  {
-    "title": "Team Model Grants: When a Group Saves Grant Actions",
-    "desc": "<p>A team lead onboarding five people onto a self-hosted MonkeyAI (\u767e\u667a\u529e\u516c) instance has two separate records to create: each member and each m",
-    "link": "https://dev.to/aicpp_7811/team-model-grants-when-a-group-saves-grant-actions-168d",
-    "topic": "general"
-  },
-  {
-    "title": "Onboarding Audit: Member Record Is Not a Model Grant",
-    "desc": "<p>A new teammate can appear in System \u2192 Members / Groups yet still not see a team model. The setup guide places member creation and model g",
-    "link": "https://dev.to/gitgo_1900/onboarding-audit-member-record-is-not-a-model-grant-3j60",
+    "title": "Your cron job failed three weeks ago. Nobody noticed.",
+    "desc": "<p>Here's a story you've probably lived, or will.</p>\n\n<p>There's a nightly job. Backups, invoices, a data sync, a report finance reads ever",
+    "link": "https://dev.to/seiriapp/your-cron-job-failed-three-weeks-ago-nobody-noticed-17j0",
     "topic": "general"
   }
 ]

@@ -1,5 +1,11 @@
 [
   {
+    "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+    "desc": "<p>CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days.</p>\n<p>The post <a",
+    "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+    "topic": "aws"
+  },
+  {
     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
     "desc": "<p>Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.</p>\n<p>The post <",
     "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
@@ -40,11 +46,5 @@
     "desc": "<p>An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated acces",
     "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
     "topic": "secops"
-  },
-  {
-    "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-    "desc": "<p>CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal\u2019s JSON:API module and is being exploited.</p>\n<p>The p",
-    "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-    "topic": "anthropic"
   }
 ]
