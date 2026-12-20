@@ -1,50 +1,50 @@
 [
   {
-    "title": "Ox Alpha Shows Why Anonymous AI Model Provenance Is a Governance Risk",
-    "desc": "<h2>\n  \n  \n  TL;DR\n</h2>\n\n<p>Ox Alpha was released free on OpenRouter as a reasoning model for coding, sustained agentic work, and productio",
-    "link": "https://dev.to/neticslabs/ox-alpha-shows-why-anonymous-ai-model-provenance-is-a-governance-risk-2e6d",
+    "title": "Kubernetes Cost Allocation: Labels, Requests, and the Idle Capacity Nobody Owns",
+    "desc": "<p>A Kubernetes cluster is a shared pool, and shared pools hide their bills. The cloud invoice tells you what the cluster cost; it does not ",
+    "link": "https://dev.to/iictp/kubernetes-cost-allocation-labels-requests-and-the-idle-capacity-nobody-owns-4478",
+    "topic": "kubernetes"
+  },
+  {
+    "title": "Vendor API Breaking Change: Re-Accept Your AI Agent's Tool Contract",
+    "desc": "<h1>\n  \n  \n  Vendor API Breaking Change: Re-Accept Your AI Agent's Tool Contract\n</h1>\n\n<p>The workflow has been live for a quarter. It read",
+    "link": "https://dev.to/botslavehq/vendor-api-breaking-change-re-accept-your-ai-agents-tool-contract-p42",
     "topic": "general"
   },
   {
-    "title": "What High-Profile Attacks Reveal About Zero Trust in Software Delivery",
-    "desc": "<p>A compromised developer identity can expose far more than a workstation. The incidents involving 1Password and Safe, the wallet provider ",
-    "link": "https://dev.to/wgrimes84/what-high-profile-attacks-reveal-about-zero-trust-in-software-delivery-4ch3",
-    "topic": "secops"
+    "title": "FinOps for Engineers: Treat Cost Like Latency, Not Like a Surprise",
+    "desc": "<p>Most engineers can tell you their p95 latency. Far fewer can tell you what their service costs per request, which team owns the largest l",
+    "link": "https://dev.to/iictp/finops-for-engineers-treat-cost-like-latency-not-like-a-surprise-4cik",
+    "topic": "finops"
   },
   {
-    "title": "Devlog 003: Scope guardrails and fast probing",
-    "desc": "<p>Last round wired the Go recon stack into the pipeline. This round was about making it safe and fast enough to point at a real target.</p>",
-    "link": "https://dev.to/perimprobe/devlog-003-scope-guardrails-and-fast-probing-1877",
-    "topic": "guardrails"
+    "title": "I Audited 18 Dedicated Mac Cloud Providers (Hidden AWS Egress Fees, M6 24 GB Gaps & Apple SLA \u00a73)",
+    "desc": "<p>If you ship iOS or macOS apps, hosted CI pricing feels simple until your workflow grows past a couple of hours a day\u2014or you start pricing",
+    "link": "https://dev.to/iarmak_54/i-audited-18-dedicated-mac-cloud-providers-hidden-aws-egress-fees-m6-24-gb-gaps-apple-sla-ss3-31ci",
+    "topic": "aws"
   },
   {
-    "title": "ORA-12154: The Alias Is in tnsnames.ora. The Client Is Reading a Different File.",
-    "desc": "<p>The connect string works on your laptop. On the application server it fails with the most familiar error in Oracle networking:<br />\n</p>",
-    "link": "https://dev.to/uptimearchitect/ora-12154-the-alias-is-in-tnsnamesora-the-client-is-reading-a-different-file-3p7g",
+    "title": "Keyless ACME DNS-01 with AWS Route 53 and Web Identity",
+    "desc": "<p>When cert-manager uses Amazon Route 53 for ACME DNS-01 challenges, it needs AWS credentials to create and remove public TXT records.</p>\n",
+    "link": "https://dev.to/guangyuan_zhang_c508769d0/public-tls-for-private-aks-applications-with-acme-dns-01-and-route-53-48h5",
+    "topic": "aws"
+  },
+  {
+    "title": "Multi-Cloud Without the Regret: Pick the Simplest Pattern That Meets the Need",
+    "desc": "<p>Multi-cloud means running work on more than one cloud provider. That sounds like a resilience strategy. Sometimes it is. Often it is just",
+    "link": "https://dev.to/iictp/multi-cloud-without-the-regret-pick-the-simplest-pattern-that-meets-the-need-47gj",
     "topic": "general"
   },
   {
-    "title": "Automating Technical SEO & SSL Security Header Audits in CI/CD and AI Agents",
-    "desc": "<p>Two classes of regressions ship quietly: a missing canonical or a 404 in the main navigation that nobody notices for a month, and an expi",
-    "link": "https://dev.to/kuminart/automating-technical-seo-ssl-security-header-audits-in-cicd-and-ai-agents-2h3",
-    "topic": "secops"
-  },
-  {
-    "title": "We Built an AI-Search & llms.txt Readiness Auditor \u2014 Here Are the 7 Things Silently Blocking ChatGPT, Claude & Perplexity From Citing Your Site",
-    "desc": "<p>When we checked where our own first paying B2B customers came from, traditional Google organic search wasn't #1 \u2014 <strong>ChatGPT Search ",
-    "link": "https://dev.to/creasework/we-built-an-ai-search-llmstxt-readiness-auditor-here-are-the-7-things-silently-blocking-43d2",
-    "topic": "openai"
-  },
-  {
-    "title": "Speed and Stability Are the Same Job",
-    "desc": "<p>Most teams believe they have to choose: ship fast, or ship safely. The research behind the second domain of the <a href=\"https://blogs.ii",
-    "link": "https://dev.to/iictp/speed-and-stability-are-the-same-job-20bl",
+    "title": "Why the Agentic AI Economy Needs a New Execution Layer (And Why Legacy Runtimes Can\u2019t Retrofit It)",
+    "desc": "<p>Every era of software has been defined by its execution layer. Virtual machines unlocked the public cloud. Linux containers made microser",
+    "link": "https://dev.to/nexengine/why-the-agentic-ai-economy-needs-a-new-execution-layer-and-why-legacy-runtimes-cant-retrofit-it-3kki",
     "topic": "general"
   },
   {
-    "title": "AI Agent Least Privilege: Scoped Credentials for Portal Access",
-    "desc": "<h1>\n  \n  \n  AI Agent Least Privilege: Scoped Credentials for Portal Access\n</h1>\n\n<p>An AI agent that logs into a supplier portal to downlo",
-    "link": "https://dev.to/botslavehq/ai-agent-least-privilege-scoped-credentials-for-portal-access-53ac",
+    "title": "Stripe Updated Its Privacy Policy (Ai Training Rights) \u2014 SHA-256 Diff",
+    "desc": "<h3>\n  \n  \n  Stripe \u2014 Privacy Policy Material Clause Shift (CRITICAL, 100/100)\n</h3>\n\n<ul>\n<li>\n<strong>Risk Category:</strong> Ai Training ",
+    "link": "https://dev.to/ninja_nobody/stripe-updated-its-privacy-policy-ai-training-rights-sha-256-diff-59e0",
     "topic": "general"
   }
 ]
