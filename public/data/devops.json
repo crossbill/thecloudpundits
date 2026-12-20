@@ -1,50 +1,50 @@
 [
   {
-    "title": "Sentry Seer Webhook Changes on January 12, 2027: The Silent Failure That Will Hang Your AI Agent Workflow",
-    "desc": "<p>If you have wired Sentry\u2019s Seer webhooks into an automation, a Slack bot, a ticketing flow or an AI coding agent, put a date in your cale",
-    "link": "https://dev.to/instatunnel/sentry-seer-webhook-changes-on-january-12-2027-the-silent-failure-that-will-hang-your-ai-agent-5ekm",
+    "title": "DevOps Fundamentals in Practice: Core Concepts and a First Pipeline from Git to Nginx",
+    "desc": "<p>Most explanations of DevOps fundamentals stop at a diagram of an infinity loop and a list of principles. That is fine for a job interview",
+    "link": "https://dev.to/devopsdrops/devops-fundamentals-in-practice-core-concepts-and-a-first-pipeline-from-git-to-nginx-4bob",
     "topic": "general"
   },
   {
-    "title": "Running a Small IRC Community in 2026: UnrealIRCd, The Lounge, and a Native Android Client",
-    "desc": "<p><em>Disclosure: I am the founder of PriyoBD, the small IRC community described in this article. PriyoBD is for adults only (18+).</em></p",
-    "link": "https://dev.to/fokhrul_islam/running-a-small-irc-community-in-2026-unrealircd-the-lounge-and-a-native-android-client-300f",
+    "title": "Redis: which versions still get updates",
+    "desc": "<p>Which versions still get updates, which only security fixes \u2014 and which none. Updated daily.</p>\n\n<p>Recommended: Redis 8.12 (latest 8.12",
+    "link": "https://dev.to/mikweb2025design/redis-which-versions-still-get-updates-eae",
     "topic": "general"
   },
   {
-    "title": "Year-End LLM Deprecations & Silent Price Hikes (Dec 2026): 9 Sunsets Before Dec 31 and +178% Cost Spikes",
-    "desc": "<p>Year-end freezes make silent LLM changes especially painful: model aliases expire on fixed dates, and pricing shifts land without a break",
-    "link": "https://dev.to/marketbrief247pixel/year-end-llm-deprecations-silent-price-hikes-dec-2026-9-sunsets-before-dec-31-and-178-cost-3lg9",
+    "title": "Incident note: PHP: allowed memory size exhausted \u2013 how to fix",
+    "desc": "<h2>\n  \n  \n  Read the signal\n</h2>\n\n<p>Start with the exact wording of the error and its timestamp in the log. Then narrow down the cause be",
+    "link": "https://dev.to/mikweb2025design/incident-note-php-allowed-memory-size-exhausted-how-to-fix-22j0",
+    "topic": "secops"
+  },
+  {
+    "title": "MonkeyAI Group Deletion: Who Keeps a Model Grant?",
+    "desc": "<p>Deleting a group is often treated as one access change. In a model-grant setup, it can remove one path while another path still covers th",
+    "link": "https://dev.to/luciahansen155/monkeyai-group-deletion-who-keeps-a-model-grant-207f",
     "topic": "general"
   },
   {
-    "title": "Watch a bot from outside: uptime, restarts, alerts",
-    "desc": "<p>The \"running\" label in a panel shows that the process started. It does not show that the bot answers. A check from outside answers a diff",
-    "link": "https://dev.to/mamalubitlal/watch-a-bot-from-outside-uptime-restarts-alerts-3i4p",
+    "title": "github.com did not exist for Alpine pods",
+    "desc": "<h2>\n  \n  \n  Symptom\n</h2>\n\n<p>Some pods could not resolve perfectly ordinary external names like <code>github.com</code>. Not all of them: ",
+    "link": "https://dev.to/bysalcedo/githubcom-did-not-exist-for-alpine-pods-5dp4",
     "topic": "general"
   },
   {
-    "title": "[GUIA AWS CLOUD PRACTITIONER] #13 - SOLU\u00c7\u00d5ES BEM ARQUITETADAS",
-    "desc": "<p>A AWS oferece diversos servi\u00e7os especializados para atender necessidades espec\u00edficas de desenvolvimento, aplica\u00e7\u00f5es empresariais, computa",
-    "link": "https://dev.to/lima1301lucas/guia-aws-cloud-practitioner-13-solucoes-bem-arquitetadas-mi1",
-    "topic": "aws"
-  },
-  {
-    "title": "DevOps vs SRE: Which Does Your Team Need?",
-    "desc": "<p><strong>Key takeaways</strong></p>\n\n<ul>\n<li>DevOps vs SRE in one line: DevOps focuses on shipping changes quickly and safely; SRE (site ",
-    "link": "https://dev.to/kestronai/devops-vs-sre-which-does-your-team-need-5f7b",
+    "title": "A Model Editor Toggle Is Not a Server Access Decision",
+    "desc": "<p>An admin opens a team model, sees the <code>enabled</code> toggle off, and treats that screen as the answer to \u201cwho can use this model?\u201d ",
+    "link": "https://dev.to/byteio_3726/a-model-editor-toggle-is-not-a-server-access-decision-2k72",
     "topic": "general"
   },
   {
-    "title": "Docker Compose for Spring Boot, PostgreSQL and Redis",
-    "desc": "<p><em>Originally published at <a href=\"https://shippedcode.dev/docker-compose-spring-boot-postgres-redis/\" rel=\"noopener noreferrer\">Shippe",
-    "link": "https://dev.to/duong_vu_849ad2e23c665cff/docker-compose-for-spring-boot-postgresql-and-redis-1k91",
-    "topic": "docker"
+    "title": "Team Model Grants: When a Group Saves Grant Actions",
+    "desc": "<p>A team lead onboarding five people onto a self-hosted MonkeyAI (\u767e\u667a\u529e\u516c) instance has two separate records to create: each member and each m",
+    "link": "https://dev.to/aicpp_7811/team-model-grants-when-a-group-saves-grant-actions-168d",
+    "topic": "general"
   },
   {
-    "title": "502 Bad Gateway on a bot webhook: where to look",
-    "desc": "<p>Telegram reports 502 Bad Gateway and the bot is silent. The error does not come from Telegram and does not come from your code: nginx sen",
-    "link": "https://dev.to/mamalubitlal/502-bad-gateway-on-a-bot-webhook-where-to-look-4k0f",
+    "title": "Onboarding Audit: Member Record Is Not a Model Grant",
+    "desc": "<p>A new teammate can appear in System \u2192 Members / Groups yet still not see a team model. The setup guide places member creation and model g",
+    "link": "https://dev.to/gitgo_1900/onboarding-audit-member-record-is-not-a-model-grant-3j60",
     "topic": "general"
   }
 ]
