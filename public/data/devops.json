@@ -1,50 +1,50 @@
 [
   {
-    "title": "An HTTPS-Only S3 Bucket Policy Cuts Off a Static Website Whose Endpoint Cannot Use HTTPS",
-    "desc": "<p><em>Originally published on <a href=\"https://www.kbytechnologies.com/config-traps/s3-securetransport-deny-cuts-off-static-website-endpoin",
-    "link": "https://dev.to/kbytech/an-https-only-s3-bucket-policy-cuts-off-a-static-website-whose-endpoint-cannot-use-https-5fd6",
+    "title": "Ox Alpha Shows Why Anonymous AI Model Provenance Is a Governance Risk",
+    "desc": "<h2>\n  \n  \n  TL;DR\n</h2>\n\n<p>Ox Alpha was released free on OpenRouter as a reasoning model for coding, sustained agentic work, and productio",
+    "link": "https://dev.to/neticslabs/ox-alpha-shows-why-anonymous-ai-model-provenance-is-a-governance-risk-2e6d",
     "topic": "general"
   },
   {
-    "title": "CVE-2026-145717: Read the BIG-IP APM VDI Profile, the Build and the Hotfix",
-    "desc": "<h2>\n  \n  \n  TL;DR\n</h2>\n\n<ul>\n<li>CVE-2026-145717 is an eval injection flaw in F5 BIG-IP Access Policy Manager (APM), the access module a c",
-    "link": "https://dev.to/echakiri/cve-2026-145717-read-the-big-ip-apm-vdi-profile-the-build-and-the-hotfix-182p",
-    "topic": "general"
-  },
-  {
-    "title": "Your AI agent can now look after your machines",
-    "desc": "<p>Most questions about a computer that misbehaves start the same way: is it online, is it up to date, is its clock right, is the app even o",
-    "link": "https://dev.to/xhelato/your-ai-agent-can-now-look-after-your-machines-ga2",
-    "topic": "general"
-  },
-  {
-    "title": "Kubernetes OOMKilled (Exit Code 137): Causes and How to Fix It",
-    "desc": "<p><strong>Quick Fix:</strong> <code>OOMKilled</code> with <strong>exit code 137</strong> means the Linux kernel killed your container becau",
-    "link": "https://dev.to/yokepost/kubernetes-oomkilled-exit-code-137-causes-and-how-to-fix-it-2bdh",
-    "topic": "kubernetes"
-  },
-  {
-    "title": "Postfix/Dovecot Mail Server: SPF, DKIM, DMARC",
-    "desc": "<p>Anyone can install Postfix in an afternoon. Keeping its mail out of Gmail's spam folder for a year \u2014 while users forward mail, marketing ",
-    "link": "https://dev.to/shuvo_h/postfixdovecot-mail-server-spf-dkim-dmarc-4iil",
-    "topic": "general"
-  },
-  {
-    "title": "AWS Certificate Manager Basics: Public Certificates, DNS Validation and Auto-Renewal",
-    "desc": "<p>Every public website needs a TLS certificate to serve HTTPS. Buying one, installing it and remembering to renew it is a classic source of",
-    "link": "https://dev.to/robinsishodia/aws-certificate-manager-basics-public-certificates-dns-validation-and-auto-renewal-3pa2",
-    "topic": "aws"
-  },
-  {
-    "title": "A detection you have never attacked is a guess",
-    "desc": "<p>Ask a SOC team how many of their rules work and you will get a number with no evidence behind it. The rules were written once, some of th",
-    "link": "https://dev.to/kukrejaagirish/a-detection-you-have-never-attacked-is-a-guess-25lo",
+    "title": "What High-Profile Attacks Reveal About Zero Trust in Software Delivery",
+    "desc": "<p>A compromised developer identity can expose far more than a workstation. The incidents involving 1Password and Safe, the wallet provider ",
+    "link": "https://dev.to/wgrimes84/what-high-profile-attacks-reveal-about-zero-trust-in-software-delivery-4ch3",
     "topic": "secops"
   },
   {
-    "title": "Your cron job failed three weeks ago. Nobody noticed.",
-    "desc": "<p>Here's a story you've probably lived, or will.</p>\n\n<p>There's a nightly job. Backups, invoices, a data sync, a report finance reads ever",
-    "link": "https://dev.to/seiriapp/your-cron-job-failed-three-weeks-ago-nobody-noticed-17j0",
+    "title": "Devlog 003: Scope guardrails and fast probing",
+    "desc": "<p>Last round wired the Go recon stack into the pipeline. This round was about making it safe and fast enough to point at a real target.</p>",
+    "link": "https://dev.to/perimprobe/devlog-003-scope-guardrails-and-fast-probing-1877",
+    "topic": "guardrails"
+  },
+  {
+    "title": "ORA-12154: The Alias Is in tnsnames.ora. The Client Is Reading a Different File.",
+    "desc": "<p>The connect string works on your laptop. On the application server it fails with the most familiar error in Oracle networking:<br />\n</p>",
+    "link": "https://dev.to/uptimearchitect/ora-12154-the-alias-is-in-tnsnamesora-the-client-is-reading-a-different-file-3p7g",
+    "topic": "general"
+  },
+  {
+    "title": "Automating Technical SEO & SSL Security Header Audits in CI/CD and AI Agents",
+    "desc": "<p>Two classes of regressions ship quietly: a missing canonical or a 404 in the main navigation that nobody notices for a month, and an expi",
+    "link": "https://dev.to/kuminart/automating-technical-seo-ssl-security-header-audits-in-cicd-and-ai-agents-2h3",
+    "topic": "secops"
+  },
+  {
+    "title": "We Built an AI-Search & llms.txt Readiness Auditor \u2014 Here Are the 7 Things Silently Blocking ChatGPT, Claude & Perplexity From Citing Your Site",
+    "desc": "<p>When we checked where our own first paying B2B customers came from, traditional Google organic search wasn't #1 \u2014 <strong>ChatGPT Search ",
+    "link": "https://dev.to/creasework/we-built-an-ai-search-llmstxt-readiness-auditor-here-are-the-7-things-silently-blocking-43d2",
+    "topic": "openai"
+  },
+  {
+    "title": "Speed and Stability Are the Same Job",
+    "desc": "<p>Most teams believe they have to choose: ship fast, or ship safely. The research behind the second domain of the <a href=\"https://blogs.ii",
+    "link": "https://dev.to/iictp/speed-and-stability-are-the-same-job-20bl",
+    "topic": "general"
+  },
+  {
+    "title": "AI Agent Least Privilege: Scoped Credentials for Portal Access",
+    "desc": "<h1>\n  \n  \n  AI Agent Least Privilege: Scoped Credentials for Portal Access\n</h1>\n\n<p>An AI agent that logs into a supplier portal to downlo",
+    "link": "https://dev.to/botslavehq/ai-agent-least-privilege-scoped-credentials-for-portal-access-53ac",
     "topic": "general"
   }
 ]
