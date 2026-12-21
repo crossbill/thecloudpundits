@@ -1,8 +1,14 @@
 [
   {
-    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
     "desc": "",
-    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "topic": "general"
+  },
+  {
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "desc": "",
+    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
     "topic": "general"
   },
   {
@@ -40,11 +46,5 @@
     "desc": "",
     "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
     "topic": "huggingface"
-  },
-  {
-    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-    "desc": "",
-    "link": "https://huggingface.co/blog/tokenizers-v1-release",
-    "topic": "general"
   }
 ]

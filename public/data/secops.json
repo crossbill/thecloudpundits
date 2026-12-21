@@ -1,5 +1,29 @@
 [
   {
+    "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+    "desc": "<p>Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline.",
+    "link": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+    "topic": "azure"
+  },
+  {
+    "title": "2026: The Year Cybersecurity Changed Speed",
+    "desc": "<p>AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed th",
+    "link": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+    "topic": "secops"
+  },
+  {
+    "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+    "desc": "<p>Hackers accessed personal information and health insurance details from the clinical laboratory\u2019s Quanum Lab Services Manager system.</p>",
+    "link": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+    "topic": "secops"
+  },
+  {
+    "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+    "desc": "<p>Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low.</p>\n<p>The post <a href=\"https://",
+    "link": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+    "topic": "general"
+  },
+  {
     "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
     "desc": "<p>OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude.</p>",
     "link": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
@@ -21,30 +45,6 @@
     "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
     "desc": "<p>Congress is rushing to clamp down on national security risks in the aftermath of Nvidia\u2019s technology making its way to China.</p>\n<p>The ",
     "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
-    "topic": "general"
-  },
-  {
-    "title": "Konami Data Breach May Affect 2.2 Million Records",
-    "desc": "<p>Hackers compromised the Konami Style online service and potentially leaked account data, including personal information.</p>\n<p>The post ",
-    "link": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
-    "topic": "secops"
-  },
-  {
-    "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-    "desc": "<p>CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days.</p>\n<p>The post <a",
-    "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
-    "topic": "aws"
-  },
-  {
-    "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-    "desc": "<p>Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.</p>\n<p>The post <",
-    "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
-    "topic": "aws"
-  },
-  {
-    "title": "Russian Jailed in US for Role in ICS Hacking Spree",
-    "desc": "<p>Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.</p>\n<p",
-    "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
     "topic": "general"
   }
 ]

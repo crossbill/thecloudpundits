@@ -1,50 +1,50 @@
 [
   {
-    "title": "A mobile exit and a mobile screen test different parts of your site",
-    "desc": "<p>Your checkout team gets a report that a carrier customer sees a different delivery offer. A laptop using a mobile proxy can help reproduc",
-    "link": "https://dev.to/proxydata/a-mobile-exit-and-a-mobile-screen-test-different-parts-of-your-site-451e",
+    "title": "vLLM 0.35.0 upgrade checklist: Python 3.14 images, CUDA 13.2.1 and the --root-path auth bypass fix",
+    "desc": "<p>vLLM 0.35.0 is not a \"bump the tag and forget it\" release. For operators, three things change: the default Docker images move to Python 3",
+    "link": "https://dev.to/metaqsolapp/vllm-0350-upgrade-checklist-python-314-images-cuda-1321-and-the-root-path-auth-bypass-fix-32g1",
     "topic": "general"
   },
   {
-    "title": "A Blackwall on Shared Hosting: Adaptive Bot Protection with .htaccess, PHP and Cron",
-    "desc": "<p>When I was working on protecting one of the online stores I maintain, I needed a way to control Apache from PHP. There was one condition:",
-    "link": "https://dev.to/oe_2108/a-blackwall-on-shared-hosting-adaptive-bot-protection-with-htaccess-php-and-cron-3acc",
+    "title": "Stop Asking Your Coding Agent to Self-Police Prompt Injections: Put an Inline Proxy in Front of MCP",
+    "desc": "<p>Let's be honest about how most teams \"secure\" their AI coding agents today:</p>\n\n<p>They add a line to <code>CLAUDE.md</code> or <code>.c",
+    "link": "https://dev.to/ooyu_a97cfac41c3/stop-asking-your-coding-agent-to-self-police-prompt-injections-put-an-inline-proxy-in-front-of-mcp-k1f",
+    "topic": "guardrails"
+  },
+  {
+    "title": "Kafka consumer skips old messages even with auto.offset.reset=earliest",
+    "desc": "<p><em>Disclosure: I build QueueHunter, which comes up at the end of this guide. This article first appeared on the <a href=\"https://queuehu",
+    "link": "https://dev.to/queuehunter/kafka-consumer-skips-old-messages-even-with-autooffsetresetearliest-1ck6",
     "topic": "general"
   },
   {
-    "title": "Find your riskiest files with one git log command",
-    "desc": "<p>Myth: you need a tool to find your riskiest files. Reality: one git log command gives you a good first list.<br />\n</p>\n\n<div class=\"high",
-    "link": "https://dev.to/parisam/find-your-riskiest-files-with-one-git-log-command-3m7d",
+    "title": "AI Agent Cost per Run: A Step Limit Is Not a Spend Limit",
+    "desc": "<h1>\n  \n  \n  AI Agent Cost per Run: A Step Limit Is Not a Spend Limit\n</h1>\n\n<p>A pilot is approved with three sentences in a document. The ",
+    "link": "https://dev.to/botslavehq/ai-agent-cost-per-run-a-step-limit-is-not-a-spend-limit-1pf8",
     "topic": "general"
   },
   {
-    "title": "How Cloud Platforms Handle Sudden Traffic Spikes",
-    "desc": "<p><strong>Cloud platforms handle spikes by adding capacity automatically, but adding capacity takes time.</strong> A sudden jump in traffic",
-    "link": "https://dev.to/mukhil_77/how-cloud-platforms-handle-sudden-traffic-spikes-1k96",
+    "title": "An Editor Screenshot Is Not Access Evidence: Build a Two-Record Review",
+    "desc": "<p>Access reviews for self-hosted AI workspaces often end with a screenshot of a model's editor. That screenshot can show a normalized UI st",
+    "link": "https://dev.to/odd_background_328/an-editor-screenshot-is-not-access-evidence-build-a-two-record-review-3dpc",
     "topic": "general"
   },
   {
-    "title": "Five static sites in one afternoon with the Netlify API, and the 401 that hides them",
-    "desc": "<p>Five static pages went live in one afternoon. No CI, no dashboards, no clicking around a UI. Here is the whole loop, plus the one setting",
-    "link": "https://dev.to/leo_wong_12555ba8c901c8ce/five-static-sites-in-one-afternoon-with-the-netlify-api-and-the-401-that-hides-them-42ih",
+    "title": "The Patch Shipped on Dec 8. Exploitation Started on Dec 9. What NemesIIS (CVE-2026-142748) Means for IIS and ASP.NET Servers.",
+    "desc": "<blockquote>\n<p><strong>Key points</strong></p>\n\n<ul>\n<li>NemesIIS (CVE-2026-142748, CVSS 9.8) is a remote code execution flaw in classic AS",
+    "link": "https://dev.to/sonbyeongdae9/the-patch-shipped-on-dec-8-exploitation-started-on-dec-9-what-nemesiis-cve-2026-142748-means-4ji4",
     "topic": "general"
   },
   {
-    "title": "Why Kubernetes Is Not Always the Right Choice for Every Application",
-    "desc": "<p><strong>Kubernetes is a powerful tool for running many containers across many machines, but many applications don\u2019t need that.</strong> F",
-    "link": "https://dev.to/mukhil_77/why-kubernetes-is-not-always-the-right-choice-for-every-application-3gg",
-    "topic": "kubernetes"
+    "title": "Claude Opus 5.6 y Sonnet 5.6: \u00bfcu\u00e1nto cuesta llegar a un PR aprobado?",
+    "desc": "<p><em>Publicado originalmente en <a href=\"https://juliancardozo.github.io/blog/claude-opus-5-6-sonnet-5-6-costo-pr-aprobado/\" rel=\"noopener",
+    "link": "https://dev.to/julian_cardozo_dev/claude-opus-56-y-sonnet-56-cuanto-cuesta-llegar-a-un-pr-aprobado-1m9i",
+    "topic": "anthropic"
   },
   {
-    "title": "Adding a Member Does Not Grant a Model: A Two-Record Onboarding Check",
-    "desc": "<p>In MonkeyAI, adding a teammate to a workspace and granting that teammate a team model are separate administrative actions. The self-host ",
-    "link": "https://dev.to/codepro_4664/adding-a-member-does-not-grant-a-model-a-two-record-onboarding-check-41km",
-    "topic": "general"
-  },
-  {
-    "title": "Kubernetes Interview Prep: Why Your 3-Replica API Died During a Node Upgrade",
-    "desc": "<p>f you are interviewing for a DevOps, SRE, or Platform Engineer role, you are almost guaranteed to run into some variation of this scenari",
-    "link": "https://dev.to/naveens16/kubernetes-interview-prep-why-your-3-replica-api-died-during-a-node-upgrade-3596",
+    "title": "Kubernetes: rota tus buzones de prueba sin sorpresas",
+    "desc": "<p>En una suite de CI, crear un buz\u00f3n de prueba parece una operaci\u00f3n peque\u00f1a: reservar una direcci\u00f3n, esperar un mensaje y borrarlo. El prob",
+    "link": "https://dev.to/alexcarteruk/kubernetes-rota-tus-buzones-de-prueba-sin-sorpresas-1nif",
     "topic": "kubernetes"
   }
 ]
