@@ -1,50 +1,50 @@
 [
   {
-    "title": "Install Rabbitmq and Basic Setup",
-    "desc": "<p>Pada postingan ini adalaha catatan saya untuk menginstall dan basic setup rabbitmq, kita langsung saja masuk ke tutorialnya.</p>\n\n<p>Pert",
-    "link": "https://dev.to/seno21/install-rabbitmq-and-basic-setup-41dg",
+    "title": "A mobile exit and a mobile screen test different parts of your site",
+    "desc": "<p>Your checkout team gets a report that a carrier customer sees a different delivery offer. A laptop using a mobile proxy can help reproduc",
+    "link": "https://dev.to/proxydata/a-mobile-exit-and-a-mobile-screen-test-different-parts-of-your-site-451e",
     "topic": "general"
   },
   {
-    "title": "Uptime SLA Calculator: 99.9% vs 99.99% Downtime in Minutes",
-    "desc": "<p>99.9% uptime sounds perfect. It still allows 43 minutes down every month.</p>\n\n<p>That is the trap with uptime percentages: the extra nin",
-    "link": "https://dev.to/liveprobe/uptime-sla-calculator-999-vs-9999-downtime-in-minutes-1bab",
+    "title": "A Blackwall on Shared Hosting: Adaptive Bot Protection with .htaccess, PHP and Cron",
+    "desc": "<p>When I was working on protecting one of the online stores I maintain, I needed a way to control Apache from PHP. There was one condition:",
+    "link": "https://dev.to/oe_2108/a-blackwall-on-shared-hosting-adaptive-bot-protection-with-htaccess-php-and-cron-3acc",
     "topic": "general"
   },
   {
-    "title": "Building an Async Daily Proxy Health-Checker in Python: Concurrent Benchmarking & Dead-Node Eviction",
-    "desc": "<p>When developers wire a <strong>daily proxy</strong> feed into a staging scraper, CI smoke test, or local geo-redirect checker, the first ",
-    "link": "https://dev.to/yeye/building-an-async-daily-proxy-health-checker-in-python-concurrent-benchmarking-dead-node-eviction-5cc3",
+    "title": "Find your riskiest files with one git log command",
+    "desc": "<p>Myth: you need a tool to find your riskiest files. Reality: one git log command gives you a good first list.<br />\n</p>\n\n<div class=\"high",
+    "link": "https://dev.to/parisam/find-your-riskiest-files-with-one-git-log-command-3m7d",
     "topic": "general"
   },
   {
-    "title": "Nginx 504 Gateway Timeout on Laravel (PHP-FPM): Fix",
-    "desc": "<p><em>I'm building <a href=\"https://tryrelia.com/r/viraj\" rel=\"noopener noreferrer\">Relia</a>, a monitoring agent for small teams without a",
-    "link": "https://dev.to/try_relia/nginx-504-gateway-timeout-on-laravel-php-fpm-fix-2bmg",
+    "title": "How Cloud Platforms Handle Sudden Traffic Spikes",
+    "desc": "<p><strong>Cloud platforms handle spikes by adding capacity automatically, but adding capacity takes time.</strong> A sudden jump in traffic",
+    "link": "https://dev.to/mukhil_77/how-cloud-platforms-handle-sudden-traffic-spikes-1k96",
     "topic": "general"
   },
   {
-    "title": "What actually needs me when I return to my side project?",
-    "desc": "<p>I opened IssueFlow this evening to 45 active issues. One was executing. Five were waiting on me. And 35 were waiting due to a stage capac",
-    "link": "https://dev.to/mottych/what-actually-needs-me-when-i-return-to-my-side-project-1lp2",
+    "title": "Five static sites in one afternoon with the Netlify API, and the 401 that hides them",
+    "desc": "<p>Five static pages went live in one afternoon. No CI, no dashboards, no clicking around a UI. Here is the whole loop, plus the one setting",
+    "link": "https://dev.to/leo_wong_12555ba8c901c8ce/five-static-sites-in-one-afternoon-with-the-netlify-api-and-the-401-that-hides-them-42ih",
     "topic": "general"
   },
   {
-    "title": "Fixing \"symbol lookup error: undefined symbol gcCrmModeGet\" on a Fresh V95 Install",
-    "desc": "<p>GBASE's GBase 8a sets up its runtime through OS environment variables. If low-version cluster files and configuration are left over befor",
-    "link": "https://dev.to/michaelfv/fixing-symbol-lookup-error-undefined-symbol-gccrmmodeget-on-a-fresh-v95-install-10kf",
+    "title": "Why Kubernetes Is Not Always the Right Choice for Every Application",
+    "desc": "<p><strong>Kubernetes is a powerful tool for running many containers across many machines, but many applications don\u2019t need that.</strong> F",
+    "link": "https://dev.to/mukhil_77/why-kubernetes-is-not-always-the-right-choice-for-every-application-3gg",
+    "topic": "kubernetes"
+  },
+  {
+    "title": "Adding a Member Does Not Grant a Model: A Two-Record Onboarding Check",
+    "desc": "<p>In MonkeyAI, adding a teammate to a workspace and granting that teammate a team model are separate administrative actions. The self-host ",
+    "link": "https://dev.to/codepro_4664/adding-a-member-does-not-grant-a-model-a-two-record-onboarding-check-41km",
     "topic": "general"
   },
   {
-    "title": "The 26-byte robots.txt: a sleeping Render free instance blocked Google Search Console",
-    "desc": "<p><em>Disclosure: I build the tool on this domain (Ongyeol GEO/AEO Self-Audit, a free 32-check AI-search readiness audit) and this article ",
-    "link": "https://dev.to/ongyeollab/the-26-byte-robotstxt-a-sleeping-render-free-instance-blocked-google-search-console-2obg",
-    "topic": "general"
-  },
-  {
-    "title": "Testing a WebAssembly rollback in ShareS when both builds return $12.50",
-    "desc": "<p>I\u2019m looking for three developers who manage kiosks, retail terminals or other remote PCs to try a rollback in <a href=\"https://github.com",
-    "link": "https://dev.to/_3c507e8a3e1e03e5f5ce5/testing-a-webassembly-rollback-in-shares-when-both-builds-return-1250-3in0",
-    "topic": "general"
+    "title": "Kubernetes Interview Prep: Why Your 3-Replica API Died During a Node Upgrade",
+    "desc": "<p>f you are interviewing for a DevOps, SRE, or Platform Engineer role, you are almost guaranteed to run into some variation of this scenari",
+    "link": "https://dev.to/naveens16/kubernetes-interview-prep-why-your-3-replica-api-died-during-a-node-upgrade-3596",
+    "topic": "kubernetes"
   }
 ]

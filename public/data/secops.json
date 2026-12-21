@@ -1,5 +1,35 @@
 [
   {
+    "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+    "desc": "<p>OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude.</p>",
+    "link": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+    "topic": "openai"
+  },
+  {
+    "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+    "desc": "<p>HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch.</p>\n<p>The post <a href",
+    "link": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+    "topic": "secops"
+  },
+  {
+    "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+    "desc": "<p>Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data.</p>\n<p>T",
+    "link": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+    "topic": "secops"
+  },
+  {
+    "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+    "desc": "<p>Congress is rushing to clamp down on national security risks in the aftermath of Nvidia\u2019s technology making its way to China.</p>\n<p>The ",
+    "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+    "topic": "general"
+  },
+  {
+    "title": "Konami Data Breach May Affect 2.2 Million Records",
+    "desc": "<p>Hackers compromised the Konami Style online service and potentially leaked account data, including personal information.</p>\n<p>The post ",
+    "link": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+    "topic": "secops"
+  },
+  {
     "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
     "desc": "<p>CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days.</p>\n<p>The post <a",
     "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
@@ -16,35 +46,5 @@
     "desc": "<p>Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.</p>\n<p",
     "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
     "topic": "general"
-  },
-  {
-    "title": "In Other News: Deloitte Breach Affects 390k, Google\u2019s Gemini Titanium, Record Crypto Theft",
-    "desc": "<p>Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kuberne",
-    "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-    "topic": "secops"
-  },
-  {
-    "title": "Fake Job Interview Led to 1Password Data Breach",
-    "desc": "<p>A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code.<",
-    "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-    "topic": "secops"
-  },
-  {
-    "title": "Microsoft Security Scan Triggered Major Azure Outage",
-    "desc": "<p>An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions.</p>\n<p>The po",
-    "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-    "topic": "azure"
-  },
-  {
-    "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-    "desc": "<p>Clutch Security\u2019s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks\u2019 Prisma AIRS and Idi",
-    "link": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-    "topic": "secops"
-  },
-  {
-    "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-    "desc": "<p>An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated acces",
-    "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-    "topic": "secops"
   }
 ]
