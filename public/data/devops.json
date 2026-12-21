@@ -1,50 +1,50 @@
 [
   {
-    "title": "Kubernetes Cost Allocation: Labels, Requests, and the Idle Capacity Nobody Owns",
-    "desc": "<p>A Kubernetes cluster is a shared pool, and shared pools hide their bills. The cloud invoice tells you what the cluster cost; it does not ",
-    "link": "https://dev.to/iictp/kubernetes-cost-allocation-labels-requests-and-the-idle-capacity-nobody-owns-4478",
-    "topic": "kubernetes"
-  },
-  {
-    "title": "Vendor API Breaking Change: Re-Accept Your AI Agent's Tool Contract",
-    "desc": "<h1>\n  \n  \n  Vendor API Breaking Change: Re-Accept Your AI Agent's Tool Contract\n</h1>\n\n<p>The workflow has been live for a quarter. It read",
-    "link": "https://dev.to/botslavehq/vendor-api-breaking-change-re-accept-your-ai-agents-tool-contract-p42",
+    "title": "Install Rabbitmq and Basic Setup",
+    "desc": "<p>Pada postingan ini adalaha catatan saya untuk menginstall dan basic setup rabbitmq, kita langsung saja masuk ke tutorialnya.</p>\n\n<p>Pert",
+    "link": "https://dev.to/seno21/install-rabbitmq-and-basic-setup-41dg",
     "topic": "general"
   },
   {
-    "title": "FinOps for Engineers: Treat Cost Like Latency, Not Like a Surprise",
-    "desc": "<p>Most engineers can tell you their p95 latency. Far fewer can tell you what their service costs per request, which team owns the largest l",
-    "link": "https://dev.to/iictp/finops-for-engineers-treat-cost-like-latency-not-like-a-surprise-4cik",
-    "topic": "finops"
-  },
-  {
-    "title": "I Audited 18 Dedicated Mac Cloud Providers (Hidden AWS Egress Fees, M6 24 GB Gaps & Apple SLA \u00a73)",
-    "desc": "<p>If you ship iOS or macOS apps, hosted CI pricing feels simple until your workflow grows past a couple of hours a day\u2014or you start pricing",
-    "link": "https://dev.to/iarmak_54/i-audited-18-dedicated-mac-cloud-providers-hidden-aws-egress-fees-m6-24-gb-gaps-apple-sla-ss3-31ci",
-    "topic": "aws"
-  },
-  {
-    "title": "Keyless ACME DNS-01 with AWS Route 53 and Web Identity",
-    "desc": "<p>When cert-manager uses Amazon Route 53 for ACME DNS-01 challenges, it needs AWS credentials to create and remove public TXT records.</p>\n",
-    "link": "https://dev.to/guangyuan_zhang_c508769d0/public-tls-for-private-aks-applications-with-acme-dns-01-and-route-53-48h5",
-    "topic": "aws"
-  },
-  {
-    "title": "Multi-Cloud Without the Regret: Pick the Simplest Pattern That Meets the Need",
-    "desc": "<p>Multi-cloud means running work on more than one cloud provider. That sounds like a resilience strategy. Sometimes it is. Often it is just",
-    "link": "https://dev.to/iictp/multi-cloud-without-the-regret-pick-the-simplest-pattern-that-meets-the-need-47gj",
+    "title": "Uptime SLA Calculator: 99.9% vs 99.99% Downtime in Minutes",
+    "desc": "<p>99.9% uptime sounds perfect. It still allows 43 minutes down every month.</p>\n\n<p>That is the trap with uptime percentages: the extra nin",
+    "link": "https://dev.to/liveprobe/uptime-sla-calculator-999-vs-9999-downtime-in-minutes-1bab",
     "topic": "general"
   },
   {
-    "title": "Why the Agentic AI Economy Needs a New Execution Layer (And Why Legacy Runtimes Can\u2019t Retrofit It)",
-    "desc": "<p>Every era of software has been defined by its execution layer. Virtual machines unlocked the public cloud. Linux containers made microser",
-    "link": "https://dev.to/nexengine/why-the-agentic-ai-economy-needs-a-new-execution-layer-and-why-legacy-runtimes-cant-retrofit-it-3kki",
+    "title": "Building an Async Daily Proxy Health-Checker in Python: Concurrent Benchmarking & Dead-Node Eviction",
+    "desc": "<p>When developers wire a <strong>daily proxy</strong> feed into a staging scraper, CI smoke test, or local geo-redirect checker, the first ",
+    "link": "https://dev.to/yeye/building-an-async-daily-proxy-health-checker-in-python-concurrent-benchmarking-dead-node-eviction-5cc3",
     "topic": "general"
   },
   {
-    "title": "Stripe Updated Its Privacy Policy (Ai Training Rights) \u2014 SHA-256 Diff",
-    "desc": "<h3>\n  \n  \n  Stripe \u2014 Privacy Policy Material Clause Shift (CRITICAL, 100/100)\n</h3>\n\n<ul>\n<li>\n<strong>Risk Category:</strong> Ai Training ",
-    "link": "https://dev.to/ninja_nobody/stripe-updated-its-privacy-policy-ai-training-rights-sha-256-diff-59e0",
+    "title": "Nginx 504 Gateway Timeout on Laravel (PHP-FPM): Fix",
+    "desc": "<p><em>I'm building <a href=\"https://tryrelia.com/r/viraj\" rel=\"noopener noreferrer\">Relia</a>, a monitoring agent for small teams without a",
+    "link": "https://dev.to/try_relia/nginx-504-gateway-timeout-on-laravel-php-fpm-fix-2bmg",
+    "topic": "general"
+  },
+  {
+    "title": "What actually needs me when I return to my side project?",
+    "desc": "<p>I opened IssueFlow this evening to 45 active issues. One was executing. Five were waiting on me. And 35 were waiting due to a stage capac",
+    "link": "https://dev.to/mottych/what-actually-needs-me-when-i-return-to-my-side-project-1lp2",
+    "topic": "general"
+  },
+  {
+    "title": "Fixing \"symbol lookup error: undefined symbol gcCrmModeGet\" on a Fresh V95 Install",
+    "desc": "<p>GBASE's GBase 8a sets up its runtime through OS environment variables. If low-version cluster files and configuration are left over befor",
+    "link": "https://dev.to/michaelfv/fixing-symbol-lookup-error-undefined-symbol-gccrmmodeget-on-a-fresh-v95-install-10kf",
+    "topic": "general"
+  },
+  {
+    "title": "The 26-byte robots.txt: a sleeping Render free instance blocked Google Search Console",
+    "desc": "<p><em>Disclosure: I build the tool on this domain (Ongyeol GEO/AEO Self-Audit, a free 32-check AI-search readiness audit) and this article ",
+    "link": "https://dev.to/ongyeollab/the-26-byte-robotstxt-a-sleeping-render-free-instance-blocked-google-search-console-2obg",
+    "topic": "general"
+  },
+  {
+    "title": "Testing a WebAssembly rollback in ShareS when both builds return $12.50",
+    "desc": "<p>I\u2019m looking for three developers who manage kiosks, retail terminals or other remote PCs to try a rollback in <a href=\"https://github.com",
+    "link": "https://dev.to/_3c507e8a3e1e03e5f5ce5/testing-a-webassembly-rollback-in-shares-when-both-builds-return-1250-3in0",
     "topic": "general"
   }
 ]
