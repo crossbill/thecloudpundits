@@ -1,50 +1,50 @@
 [
   {
-    "title": "Cron expressions without the guesswork: fields, steps, and the Sunday trap",
-    "desc": "<p>A cron expression is five fields \u2014 minute, hour, day of month, month, day of week \u2014 and most scheduling bugs come from reading those fiel",
-    "link": "https://dev.to/farazfreetools/cron-expressions-without-the-guesswork-fields-steps-and-the-sunday-trap-4j5e",
+    "title": "I benchmarked six PgBouncer pool sizes. Reads and writes wanted different ones",
+    "desc": "<p>The usual starting advice for PgBouncer's <code>default_pool_size</code> is about <code>2 \u00d7 CPU cores + 1</code>. On a 4-core box, that m",
+    "link": "https://dev.to/hamza_rafique544/i-benchmarked-six-pgbouncer-pool-sizes-reads-and-writes-wanted-different-ones-2pk4",
     "topic": "general"
   },
   {
-    "title": "Timing Git's new way to fold commits against the old one",
-    "desc": "<p>Git 2.98 shipped this week, and the part of the release notes that stopped me scrolling was a new subcommand: <code>git history squash</c",
-    "link": "https://dev.to/alexgeorgiev17/timing-gits-new-way-to-fold-commits-against-the-old-one-2848",
+    "title": "Two Access Arrays, One ID: Reviewing MonkeyAI Model Lists",
+    "desc": "<p>A review can lose information when the same numeric ID appears as both a group and a member. Keep the two arrays separate: MonkeyAI's mod",
+    "link": "https://dev.to/gitjs_8094/two-access-arrays-one-id-reviewing-monkeyai-model-lists-ckc",
     "topic": "general"
   },
   {
-    "title": "Our watchdog died with the stream. The machine under both was being replaced every two hours.",
-    "desc": "<p>Earlier this week we wrote about our sports stream freezing for six hours while the platform insisted it was live, and then about the wat",
-    "link": "https://dev.to/matthew_douglas_2fa684680/our-watchdog-died-with-the-stream-the-machine-under-both-was-being-replaced-every-two-hours-3k76",
+    "title": "Fail the PR when your code adds a new AI vendor: a GitHub Action walkthrough with real output",
+    "desc": "<p>If you sell software to bigger companies, the security review will ask for your AI subprocessors. That means every outside company that g",
+    "link": "https://dev.to/diasso/fail-the-pr-when-your-code-adds-a-new-ai-vendor-a-github-action-walkthrough-with-real-output-2g7i",
     "topic": "general"
   },
   {
-    "title": "Building a Terminology Pipeline for Multilingual Compliance Documents",
-    "desc": "<p>If you've ever built tooling around ISO certification, quality management systems, or industrial reporting, you know the documents themse",
-    "link": "https://dev.to/diogoheleno/building-a-terminology-pipeline-for-multilingual-compliance-documents-2p32",
+    "title": "How Agencies Audit 50+ Client Domains for Email Security (SPF/DKIM/DMARC/BIMI/MTA-STS) and AI-Search GEO in Under 5 Minutes",
+    "desc": "<p>If you manage email or websites for clients, you have probably been asked some version of: <em>\"Are all our domains set up correctly for ",
+    "link": "https://dev.to/timothee_busch_67110bdddb/how-agencies-audit-50-client-domains-for-email-security-spfdkimdmarcbimimta-sts-and-40h7",
+    "topic": "secops"
+  },
+  {
+    "title": "Two and a Half Months of AI Oncall: 688 Incidents, 94% Without Me",
+    "desc": "<p>I run My AI Team (<code>mat</code>) on several machines at once: agents that pick up tickets, plan, write code, review it and run the tes",
+    "link": "https://dev.to/shukebeta/two-and-a-half-months-of-ai-oncall-688-incidents-94-without-me-5983",
+    "topic": "secops"
+  },
+  {
+    "title": "Catching CPU, Heap & Lock Regressions Always-On: 14 Primary Specs for Continuous Profiling (Pyroscope, Parca & pprof)",
+    "desc": "<blockquote>\n<p>Full Japanese checklist (Clean Blog): <a href=\"https://my-web-app-b67f4.web.app/blog/post?id=3a3d0daa-f0b9-46fd-9abe-4420d22",
+    "link": "https://dev.to/kanta13jp1/catching-cpu-heap-lock-regressions-always-on-14-primary-specs-for-continuous-profiling-146l",
     "topic": "general"
   },
   {
-    "title": "Self-hosted Heroku alternatives in 2027: Easypanel, Coolify, Dokploy, Dokku, CapRover and Kamal compared",
-    "desc": "<p><strong>Disclosure: I work on Easypanel, the first tool on this list.</strong> I think it's the best choice for most teams that want to s",
-    "link": "https://dev.to/deiucanta/self-hosted-heroku-alternatives-in-2027-easypanel-coolify-dokploy-dokku-caprover-and-kamal-4ci2",
+    "title": "Proving Uptime From the Outside: 14 Primary Specs for Synthetic Monitoring, Quorum Probes & External SLOs",
+    "desc": "<blockquote>\n<p>Full Japanese checklist (Clean Blog): <a href=\"https://my-web-app-b67f4.web.app/blog/post?id=4cd6d98e-6310-4ecb-938b-05d8a8c",
+    "link": "https://dev.to/kanta13jp1/proving-uptime-from-the-outside-14-primary-specs-for-synthetic-monitoring-quorum-probes--390h",
     "topic": "general"
   },
   {
-    "title": "The 3 sudoers Rules I Use to Delegate Root Without Giving Away the Kitchen",
-    "desc": "<p>Every small team hits the same wall: someone needs to restart a service, check a log, or rotate a key, and the only person who can do it ",
-    "link": "https://dev.to/kaizhou_sec/the-3-sudoers-rules-i-use-to-delegate-root-without-giving-away-the-kitchen-3dck",
-    "topic": "general"
-  },
-  {
-    "title": "Why I Switched from NGINX Ingress to Envoy Gateway, Part 1: Design and Cost",
-    "desc": "<p><strong>TL;DR:</strong> I replaced NGINX Ingress (behind a passthrough Network Load Balancer) with a two-tier design: a GKE Gateway (glob",
-    "link": "https://dev.to/ilya_gorban/why-i-switched-from-nginx-ingress-to-envoy-gateway-part-1-design-and-cost-236l",
-    "topic": "general"
-  },
-  {
-    "title": "What Is a Service Mesh? A Node.js Developer's Guide to Microservice Networking",
-    "desc": "<h3>\n  \n  \n  1. What Is a Service Mesh?\n</h3>\n\n<p>A service mesh is a dedicated, configurable infrastructure layer that handles communicatio",
-    "link": "https://dev.to/saurav_tb_pandey/what-is-a-service-mesh-a-nodejs-developers-guide-to-microservice-networking-9f6",
-    "topic": "general"
+    "title": "Best PostgreSQL Hosting for SaaS Startups (2026): Railway vs Neon vs Supabase vs AWS RDS (-91% TCO)",
+    "desc": "<p><a href=\"https://99plug.com/guides/best-postgres-hosting-for-saas-startups\" rel=\"noopener noreferrer\"><img alt=\"99plug Verified TCO: Rail",
+    "link": "https://dev.to/99plug/best-postgresql-hosting-for-saas-startups-2026-railway-vs-neon-vs-supabase-vs-aws-rds-91-tco-119d",
+    "topic": "aws"
   }
 ]
