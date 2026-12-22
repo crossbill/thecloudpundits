@@ -1,50 +1,50 @@
 [
   {
-    "title": "I benchmarked six PgBouncer pool sizes. Reads and writes wanted different ones",
-    "desc": "<p>The usual starting advice for PgBouncer's <code>default_pool_size</code> is about <code>2 \u00d7 CPU cores + 1</code>. On a 4-core box, that m",
-    "link": "https://dev.to/hamza_rafique544/i-benchmarked-six-pgbouncer-pool-sizes-reads-and-writes-wanted-different-ones-2pk4",
+    "title": "230 Gemini Images, a 25,200 KRW Bill, and a Wrong Free Label",
+    "desc": "<p>We generated about 230 images with a Gemini image model and got a bill for 25,200 KRW, roughly 110 KRW per image. The cause was not heavy",
+    "link": "https://dev.to/sungwoo_lee_e0f26be4a29fd/230-gemini-images-a-25200-krw-bill-and-a-wrong-free-label-b63",
     "topic": "general"
   },
   {
-    "title": "Two Access Arrays, One ID: Reviewing MonkeyAI Model Lists",
-    "desc": "<p>A review can lose information when the same numeric ID appears as both a group and a member. Keep the two arrays separate: MonkeyAI's mod",
-    "link": "https://dev.to/gitjs_8094/two-access-arrays-one-id-reviewing-monkeyai-model-lists-ckc",
+    "title": "I made a nicer way to schedule and chain GitHub Actions",
+    "desc": "<p>I got tired of GitHub running my scheduled workflows whenever it feels like it, so I made Exectly.</p>\n\n<p><a class=\"article-body-image-w",
+    "link": "https://dev.to/pedrocatalao/i-made-a-nicer-way-to-schedule-and-chain-github-actions-3npi",
     "topic": "general"
   },
   {
-    "title": "Fail the PR when your code adds a new AI vendor: a GitHub Action walkthrough with real output",
-    "desc": "<p>If you sell software to bigger companies, the security review will ask for your AI subprocessors. That means every outside company that g",
-    "link": "https://dev.to/diasso/fail-the-pr-when-your-code-adds-a-new-ai-vendor-a-github-action-walkthrough-with-real-output-2g7i",
+    "title": "HTTP 200 OK Means Nothing for AI Agents: Self-Hosted Tracing Without the $99/Mo SaaS Tax",
+    "desc": "<p>Your APM dashboard is solid green: <code>HTTP 200 OK</code>, <code>p95 latency: 4.2s</code>, zero 500 errors.</p>\n\n<p>Meanwhile, your AI ",
+    "link": "https://dev.to/ooyu_a97cfac41c3/http-200-ok-means-nothing-for-ai-agents-self-hosted-tracing-without-the-99mo-saas-tax-1091",
     "topic": "general"
   },
   {
-    "title": "How Agencies Audit 50+ Client Domains for Email Security (SPF/DKIM/DMARC/BIMI/MTA-STS) and AI-Search GEO in Under 5 Minutes",
-    "desc": "<p>If you manage email or websites for clients, you have probably been asked some version of: <em>\"Are all our domains set up correctly for ",
-    "link": "https://dev.to/timothee_busch_67110bdddb/how-agencies-audit-50-client-domains-for-email-security-spfdkimdmarcbimimta-sts-and-40h7",
-    "topic": "secops"
-  },
-  {
-    "title": "Two and a Half Months of AI Oncall: 688 Incidents, 94% Without Me",
-    "desc": "<p>I run My AI Team (<code>mat</code>) on several machines at once: agents that pick up tickets, plan, write code, review it and run the tes",
-    "link": "https://dev.to/shukebeta/two-and-a-half-months-of-ai-oncall-688-incidents-94-without-me-5983",
-    "topic": "secops"
-  },
-  {
-    "title": "Catching CPU, Heap & Lock Regressions Always-On: 14 Primary Specs for Continuous Profiling (Pyroscope, Parca & pprof)",
-    "desc": "<blockquote>\n<p>Full Japanese checklist (Clean Blog): <a href=\"https://my-web-app-b67f4.web.app/blog/post?id=3a3d0daa-f0b9-46fd-9abe-4420d22",
-    "link": "https://dev.to/kanta13jp1/catching-cpu-heap-lock-regressions-always-on-14-primary-specs-for-continuous-profiling-146l",
+    "title": "The night shift: what my AI agents do while I sleep",
+    "desc": "<p><em>Including the failure that broke my own rule about watchdogs.</em></p>\n\n<p>My company has a shift that works from 23:00 to 06:00 and ",
+    "link": "https://dev.to/cryptopunk_dz2_bd054446a6/the-night-shift-what-my-ai-agents-do-while-i-sleep-2fm6",
     "topic": "general"
   },
   {
-    "title": "Proving Uptime From the Outside: 14 Primary Specs for Synthetic Monitoring, Quorum Probes & External SLOs",
-    "desc": "<blockquote>\n<p>Full Japanese checklist (Clean Blog): <a href=\"https://my-web-app-b67f4.web.app/blog/post?id=4cd6d98e-6310-4ecb-938b-05d8a8c",
-    "link": "https://dev.to/kanta13jp1/proving-uptime-from-the-outside-14-primary-specs-for-synthetic-monitoring-quorum-probes--390h",
+    "title": "Why my crons could not see a key that was lying right there",
+    "desc": "<p><em>Two Windows traps in one incident, both reproducible.</em></p>\n\n<p>In my multi-machine setup, cross-machine consensus events are sign",
+    "link": "https://dev.to/cryptopunk_dz2_bd054446a6/why-my-crons-could-not-see-a-key-that-was-lying-right-there-2a2a",
     "topic": "general"
   },
   {
-    "title": "Best PostgreSQL Hosting for SaaS Startups (2026): Railway vs Neon vs Supabase vs AWS RDS (-91% TCO)",
-    "desc": "<p><a href=\"https://99plug.com/guides/best-postgres-hosting-for-saas-startups\" rel=\"noopener noreferrer\"><img alt=\"99plug Verified TCO: Rail",
-    "link": "https://dev.to/99plug/best-postgresql-hosting-for-saas-startups-2026-railway-vs-neon-vs-supabase-vs-aws-rds-91-tco-119d",
-    "topic": "aws"
+    "title": "Three times an AI agent deleted production, and the boring habits that prevent it",
+    "desc": "<p>AI agents are good at building. In each of the three stories below, one step reached production.</p>\n\n<p>These are public stories, told w",
+    "link": "https://dev.to/v19changesafety/three-times-an-ai-agent-deleted-production-and-the-boring-habits-that-prevent-it-3pmo",
+    "topic": "general"
+  },
+  {
+    "title": "You paid, and the bot still does not start: six checks in order",
+    "desc": "<p>A payment that lands and a bot that stays dead is the worst support ticket to write, because the customer did everything right. On our ho",
+    "link": "https://dev.to/mamalubitlal/you-paid-and-the-bot-still-does-not-start-six-checks-in-order-553f",
+    "topic": "general"
+  },
+  {
+    "title": "A decision checklist for Google Workspace billing transfers and mailbox migrations",
+    "desc": "<p>A change of business email provider can mean three different jobs: creating accounts for a new domain, changing who handles a Workspace s",
+    "link": "https://dev.to/afifapk/a-decision-checklist-for-google-workspace-billing-transfers-and-mailbox-migrations-dng",
+    "topic": "general"
   }
 ]
