@@ -1,50 +1,50 @@
 [
   {
-    "title": "vLLM 0.35.0 upgrade checklist: Python 3.14 images, CUDA 13.2.1 and the --root-path auth bypass fix",
-    "desc": "<p>vLLM 0.35.0 is not a \"bump the tag and forget it\" release. For operators, three things change: the default Docker images move to Python 3",
-    "link": "https://dev.to/metaqsolapp/vllm-0350-upgrade-checklist-python-314-images-cuda-1321-and-the-root-path-auth-bypass-fix-32g1",
+    "title": "Why Every Developer Needs a Better Task Manager Before Things Get Messy",
+    "desc": "<p>Working on multiple projects at once sounds exciting, especially when there are new ideas to explore, features to build, and goals to ach",
+    "link": "https://dev.to/jessa_chuck/why-every-developer-needs-a-better-task-manager-before-things-get-messy-3594",
     "topic": "general"
   },
   {
-    "title": "Stop Asking Your Coding Agent to Self-Police Prompt Injections: Put an Inline Proxy in Front of MCP",
-    "desc": "<p>Let's be honest about how most teams \"secure\" their AI coding agents today:</p>\n\n<p>They add a line to <code>CLAUDE.md</code> or <code>.c",
-    "link": "https://dev.to/ooyu_a97cfac41c3/stop-asking-your-coding-agent-to-self-police-prompt-injections-put-an-inline-proxy-in-front-of-mcp-k1f",
-    "topic": "guardrails"
-  },
-  {
-    "title": "Kafka consumer skips old messages even with auto.offset.reset=earliest",
-    "desc": "<p><em>Disclosure: I build QueueHunter, which comes up at the end of this guide. This article first appeared on the <a href=\"https://queuehu",
-    "link": "https://dev.to/queuehunter/kafka-consumer-skips-old-messages-even-with-autooffsetresetearliest-1ck6",
+    "title": "Architecture fitness functions, with examples for agent-built systems",
+    "desc": "<p>An architecture fitness function is a check that tells you, without anyone's opinion, whether your system still has a property you decide",
+    "link": "https://dev.to/skeletiq/architecture-fitness-functions-with-examples-for-agent-built-systems-4g2e",
     "topic": "general"
   },
   {
-    "title": "AI Agent Cost per Run: A Step Limit Is Not a Spend Limit",
-    "desc": "<h1>\n  \n  \n  AI Agent Cost per Run: A Step Limit Is Not a Spend Limit\n</h1>\n\n<p>A pilot is approved with three sentences in a document. The ",
-    "link": "https://dev.to/botslavehq/ai-agent-cost-per-run-a-step-limit-is-not-a-spend-limit-1pf8",
+    "title": "The Build Script Didn't Fail. It Deleted 335 Lines and Deployed Green.",
+    "desc": "<p>The 16:44 deployment succeeded. HTTP 200, correct content type, charts drew, the numbers were real. It also deleted 335 lines of code I h",
+    "link": "https://dev.to/sellermind/the-build-script-didnt-fail-it-deleted-335-lines-and-deployed-green-kla",
     "topic": "general"
   },
   {
-    "title": "An Editor Screenshot Is Not Access Evidence: Build a Two-Record Review",
-    "desc": "<p>Access reviews for self-hosted AI workspaces often end with a screenshot of a model's editor. That screenshot can show a normalized UI st",
-    "link": "https://dev.to/odd_background_328/an-editor-screenshot-is-not-access-evidence-build-a-two-record-review-3dpc",
+    "title": "One event from 61 Kinesis records, still one after two replays: a pipeline with locked evidence and human review on AWS Emulator",
+    "desc": "<p><em>Part 7 of a series on <a href=\"https://docs.aws.amazon.com/emulator/latest/userguide/\" rel=\"noopener noreferrer\">AWS Emulator</a>, th",
+    "link": "https://dev.to/vovanduc/one-event-from-61-kinesis-records-still-one-after-two-replays-a-pipeline-with-locked-evidence-and-4c2a",
+    "topic": "aws"
+  },
+  {
+    "title": "A job abort cancels only the robot that hadn't started: an OTA rollout to 5 robots with IoT Jobs on AWS Emulator, and four places it differs from the docs",
+    "desc": "<p><em>Part 6 of a series on <a href=\"https://docs.aws.amazon.com/emulator/latest/userguide/\" rel=\"noopener noreferrer\">AWS Emulator</a>, th",
+    "link": "https://dev.to/vovanduc/a-job-abort-cancels-only-the-robot-that-hadnt-started-an-ota-rollout-to-5-robots-with-iot-jobs-on-6g0",
+    "topic": "aws"
+  },
+  {
+    "title": "5 DDoS Attack Trends from 2026 That DevOps and Security Engineers Should Prepare for in 2027",
+    "desc": "<p>The DDoS threat landscape in 2026 presents several challenges for security and infrastructure teams. Network-layer attacks are occurring ",
+    "link": "https://dev.to/alviny/5-ddos-attack-trends-from-2026-that-devops-and-security-engineers-should-prepare-for-in-2027-49on",
+    "topic": "secops"
+  },
+  {
+    "title": "GitHub Code Scanning Adds a Webhook for Finished SARIF Uploads",
+    "desc": "<p>GitHub code scanning now has a webhook that fires when a SARIF upload has finished processing, so integrations no longer need to poll the",
+    "link": "https://dev.to/qikeng222/github-code-scanning-adds-a-webhook-for-finished-sarif-uploads-2bgf",
     "topic": "general"
   },
   {
-    "title": "The Patch Shipped on Dec 8. Exploitation Started on Dec 9. What NemesIIS (CVE-2026-142748) Means for IIS and ASP.NET Servers.",
-    "desc": "<blockquote>\n<p><strong>Key points</strong></p>\n\n<ul>\n<li>NemesIIS (CVE-2026-142748, CVSS 9.8) is a remote code execution flaw in classic AS",
-    "link": "https://dev.to/sonbyeongdae9/the-patch-shipped-on-dec-8-exploitation-started-on-dec-9-what-nemesiis-cve-2026-142748-means-4ji4",
+    "title": "How to Cancel Forgotten Side Project Services (Before the Next Bill)",
+    "desc": "<p>Shipping a side project takes an afternoon. Shutting one down properly takes a checklist, because the costs are spread across five or six",
+    "link": "https://dev.to/cobwebcheck/how-to-cancel-forgotten-side-project-services-before-the-next-bill-2hob",
     "topic": "general"
-  },
-  {
-    "title": "Claude Opus 5.6 y Sonnet 5.6: \u00bfcu\u00e1nto cuesta llegar a un PR aprobado?",
-    "desc": "<p><em>Publicado originalmente en <a href=\"https://juliancardozo.github.io/blog/claude-opus-5-6-sonnet-5-6-costo-pr-aprobado/\" rel=\"noopener",
-    "link": "https://dev.to/julian_cardozo_dev/claude-opus-56-y-sonnet-56-cuanto-cuesta-llegar-a-un-pr-aprobado-1m9i",
-    "topic": "anthropic"
-  },
-  {
-    "title": "Kubernetes: rota tus buzones de prueba sin sorpresas",
-    "desc": "<p>En una suite de CI, crear un buz\u00f3n de prueba parece una operaci\u00f3n peque\u00f1a: reservar una direcci\u00f3n, esperar un mensaje y borrarlo. El prob",
-    "link": "https://dev.to/alexcarteruk/kubernetes-rota-tus-buzones-de-prueba-sin-sorpresas-1nif",
-    "topic": "kubernetes"
   }
 ]
