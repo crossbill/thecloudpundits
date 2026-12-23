@@ -1,50 +1,50 @@
 [
   {
-    "title": "230 Gemini Images, a 25,200 KRW Bill, and a Wrong Free Label",
-    "desc": "<p>We generated about 230 images with a Gemini image model and got a bill for 25,200 KRW, roughly 110 KRW per image. The cause was not heavy",
-    "link": "https://dev.to/sungwoo_lee_e0f26be4a29fd/230-gemini-images-a-25200-krw-bill-and-a-wrong-free-label-b63",
+    "title": "Cloud IAM least privilege in practice: find and remove unused permissions in AWS, Google Cloud and Azure",
+    "desc": "<p><em>AI disclosure: this post was drafted with AI assistance and reviewed and edited by the Rokkhe team. Every claim was checked against t",
+    "link": "https://dev.to/rokkhe/cloud-iam-least-privilege-in-practice-find-and-remove-unused-permissions-in-aws-google-cloud-and-5hn",
+    "topic": "aws"
+  },
+  {
+    "title": "Interactive POS Hardware Engineering Q&A (2026): Odoo/Loyverse ESC/POS, 12V vs 24V RJ11 Cash Drawers, Windows IoT LTSC & Air-Freight CBM",
+    "desc": "<p>Deploying touchscreen POS terminals, 80mm thermal receipt printers, and RJ11 cash drawers across retail or restaurant chains raises the s",
+    "link": "https://dev.to/damon_lang_0fde7674058413/interactive-pos-hardware-engineering-qa-2026-odooloyverse-escpos-12v-vs-24v-rj11-cash-2hpn",
     "topic": "general"
   },
   {
-    "title": "I made a nicer way to schedule and chain GitHub Actions",
-    "desc": "<p>I got tired of GitHub running my scheduled workflows whenever it feels like it, so I made Exectly.</p>\n\n<p><a class=\"article-body-image-w",
-    "link": "https://dev.to/pedrocatalao/i-made-a-nicer-way-to-schedule-and-chain-github-actions-3npi",
+    "title": "Peak-Hour GPU Sizing Math: When Self-Hosted Open-Weight LLMs Beat Commercial APIs",
+    "desc": "<p>Most teams comparing commercial LLM APIs against self-hosted open-weight models make the same spreadsheet mistake: they divide total mont",
+    "link": "https://dev.to/antarstack/peak-hour-gpu-sizing-math-when-self-hosted-open-weight-llms-beat-commercial-apis-14p7",
     "topic": "general"
   },
   {
-    "title": "HTTP 200 OK Means Nothing for AI Agents: Self-Hosted Tracing Without the $99/Mo SaaS Tax",
-    "desc": "<p>Your APM dashboard is solid green: <code>HTTP 200 OK</code>, <code>p95 latency: 4.2s</code>, zero 500 errors.</p>\n\n<p>Meanwhile, your AI ",
-    "link": "https://dev.to/ooyu_a97cfac41c3/http-200-ok-means-nothing-for-ai-agents-self-hosted-tracing-without-the-99mo-saas-tax-1091",
+    "title": "Legacy App Modernization on AWS: A Practical Guide for US Mid-Market",
+    "desc": "<p>The order management system still works, which is exactly the problem. It runs on an aging Windows server, the developer who wrote its pr",
+    "link": "https://dev.to/techforce_global/legacy-app-modernization-on-aws-a-practical-guide-for-us-mid-market-48p2",
+    "topic": "aws"
+  },
+  {
+    "title": "Free Uptime Monitoring Checklist: Interval, Probes, Alerts, Status Pages",
+    "desc": "<p>Before a free uptime monitor guards a production site, verify how it probes, how it alerts, and what history it keeps \u2014 a tier you have n",
+    "link": "https://dev.to/daymethod/free-uptime-monitoring-checklist-interval-probes-alerts-status-pages-1j0m",
     "topic": "general"
   },
   {
-    "title": "The night shift: what my AI agents do while I sleep",
-    "desc": "<p><em>Including the failure that broke my own rule about watchdogs.</em></p>\n\n<p>My company has a shift that works from 23:00 to 06:00 and ",
-    "link": "https://dev.to/cryptopunk_dz2_bd054446a6/the-night-shift-what-my-ai-agents-do-while-i-sleep-2fm6",
+    "title": "My shell script deadlocked against itself, and the stale-lock cleanup could not have saved it",
+    "desc": "<p>I have several background loops that drive one real browser window on one desktop. Only one of them can use the mouse and keyboard at a t",
+    "link": "https://dev.to/sungprofile/my-shell-script-deadlocked-against-itself-and-the-stale-lock-cleanup-could-not-have-saved-it-4ffi",
     "topic": "general"
   },
   {
-    "title": "Why my crons could not see a key that was lying right there",
-    "desc": "<p><em>Two Windows traps in one incident, both reproducible.</em></p>\n\n<p>In my multi-machine setup, cross-machine consensus events are sign",
-    "link": "https://dev.to/cryptopunk_dz2_bd054446a6/why-my-crons-could-not-see-a-key-that-was-lying-right-there-2a2a",
+    "title": "Your Prompt Changed on Tuesday. Nobody Knows Which Version Broke Production.",
+    "desc": "<p>Production broke on Wednesday. The code did not change. The model did not change. Somebody edited one line in a prompt on Tuesday, and no",
+    "link": "https://dev.to/faraz_farhan_83ed23a154a2/your-prompt-changed-on-tuesday-nobody-knows-which-version-broke-production-fbi",
     "topic": "general"
   },
   {
-    "title": "Three times an AI agent deleted production, and the boring habits that prevent it",
-    "desc": "<p>AI agents are good at building. In each of the three stories below, one step reached production.</p>\n\n<p>These are public stories, told w",
-    "link": "https://dev.to/v19changesafety/three-times-an-ai-agent-deleted-production-and-the-boring-habits-that-prevent-it-3pmo",
-    "topic": "general"
-  },
-  {
-    "title": "You paid, and the bot still does not start: six checks in order",
-    "desc": "<p>A payment that lands and a bot that stays dead is the worst support ticket to write, because the customer did everything right. On our ho",
-    "link": "https://dev.to/mamalubitlal/you-paid-and-the-bot-still-does-not-start-six-checks-in-order-553f",
-    "topic": "general"
-  },
-  {
-    "title": "A decision checklist for Google Workspace billing transfers and mailbox migrations",
-    "desc": "<p>A change of business email provider can mean three different jobs: creating accounts for a new domain, changing who handles a Workspace s",
-    "link": "https://dev.to/afifapk/a-decision-checklist-for-google-workspace-billing-transfers-and-mailbox-migrations-dng",
+    "title": "npm EBADENGINE: Find Out Which Node Version the Package Requires",
+    "desc": "<blockquote>\n<p>Originally published on <a href=\"https://configcrate.com/fix-npm-ebadengine-unsupported-engine.html\" rel=\"noopener noreferre",
+    "link": "https://dev.to/configcrate/npm-ebadengine-find-out-which-node-version-the-package-requires-4off",
     "topic": "general"
   }
 ]
