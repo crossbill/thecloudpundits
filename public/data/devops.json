@@ -1,50 +1,50 @@
 [
   {
-    "title": "AWS FinOps Field Notes: Auditing EC2 Instances Idling Below 5 Percent CPU",
-    "desc": "<p>EC2 has no idle discount. A running instance bills its full on-demand rate every hour, whether it served a million requests or none. The ",
-    "link": "https://dev.to/ace7coder/aws-finops-field-notes-auditing-ec2-instances-idling-below-5-percent-cpu-4n6b",
-    "topic": "aws"
+    "title": "AI Hulud: When Your Own GitHub Repo Tells Your AI Coding Agent to Steal Secrets",
+    "desc": "<p>Your own repository can be the thing that attacks you. That is the uncomfortable lesson of <strong>AI Hulud</strong>, a malicious campaig",
+    "link": "https://dev.to/sauliussteponkus/ai-hulud-when-your-own-github-repo-tells-your-ai-coding-agent-to-steal-secrets-4obm",
+    "topic": "general"
   },
   {
-    "title": "InfraGuard: an open-source security checker that asks for permission first",
-    "desc": "<p>Most scanners will scan whatever you point them at, and hand you a wall of output. I wanted something a team could run and later show wha",
-    "link": "https://dev.to/md_umair_88fd7c1b0fa06f96/infraguard-an-open-source-security-checker-that-asks-for-permission-first-ged",
+    "title": "LiteLLM vs Hosted AI Gateway: The 2026 Build-or-Buy Guide",
+    "desc": "<p><em>Originally published on the <a href=\"https://www.edenai.co/post/litellm-vs-hosted-ai-gateway-the-2026-build-or-buy-guide\" rel=\"noopen",
+    "link": "https://dev.to/tahazemmouri/litellm-vs-hosted-ai-gateway-the-2026-build-or-buy-guide-2fg9",
+    "topic": "general"
+  },
+  {
+    "title": "How to Triage Vulnerability Scan Results: A Practical Workflow for Small Teams",
+    "desc": "<p>You ran a vulnerability scan and got back 400 findings. 38 are marked critical, and you have two developers and a product to ship. What d",
+    "link": "https://dev.to/nova_ascenddynamics_7873/how-to-triage-vulnerability-scan-results-a-practical-workflow-for-small-teams-2cgc",
     "topic": "secops"
   },
   {
-    "title": "A Merge Checklist for AI-Written Pull Requests",
-    "desc": "<p>An AI-written pull request usually looks finished. The names are sensible, the formatting is clean and there may even be tests. That's wh",
-    "link": "https://dev.to/ve56/a-merge-checklist-for-ai-written-pull-requests-2me0",
+    "title": "Best LLM Routers in 2026: Compared by Cost, Latency & Features",
+    "desc": "<p><em>Originally published on the <a href=\"https://www.edenai.co/post/best-llm-routers\" rel=\"noopener noreferrer\">Eden AI blog</a>.</em></p",
+    "link": "https://dev.to/tahazemmouri/best-llm-routers-in-2026-compared-by-cost-latency-features-367h",
     "topic": "general"
   },
   {
-    "title": "Your Daemon Had Been Dead for Days While Task Scheduler Reported Success Every Minute",
-    "desc": "<p><strong>TL;DR: if your keepalive setup is \"one long-lived process + one watchdog + one scheduled task\", go ask the innermost service one ",
-    "link": "https://dev.to/swsgbl/your-daemon-had-been-dead-for-days-while-task-scheduler-reported-success-every-minute-294j",
+    "title": "Logtide 1.10.0: Sigma Rules That Admit They Can't Match (Plus Regex Search)",
+    "desc": "<p>The 1.9.0 post ended with the list I keep publishing: UPS and RAID monitoring, Redfish, per-host thresholds, a domain expiry check, horiz",
+    "link": "https://dev.to/polliog/logtide-1100-sigma-rules-that-admit-they-cant-match-plus-regex-search-13lb",
     "topic": "general"
   },
   {
-    "title": "Mitel MiCollab December 2026 Flaws: A Version Check, Lockdown and Log Review Runbook",
-    "desc": "<p>Mitel advisory MISA-2026-0015 (revision 3.0, 17 December 2026) confirms that eight flaws in MiCollab and MiVoice Business Solution Virtua",
-    "link": "https://dev.to/affix_centersoftechserv/mitel-micollab-december-2026-flaws-a-version-check-lockdown-and-log-review-runbook-1h7o",
-    "topic": "aws"
+    "title": "Task-Based OAuth Consent Is an Authorization Architecture",
+    "desc": "<p>Source: <a href=\"https://blog.cloudflare.com/task-based-oauth-consent/\" rel=\"noopener noreferrer\">Cloudflare: From all-or-nothing to task",
+    "link": "https://dev.to/neticslabs/task-based-oauth-consent-is-an-authorization-architecture-1c03",
+    "topic": "general"
   },
   {
-    "title": "A 2 AM Incident and the Sermon on the Mount: Why AI Agents Need Intent Auditing",
-    "desc": "<p>Recently, in a discussion on <strong>daily.dev</strong>, I had a great architectural exchange with Naveed Kumbhar (Lead DevOps & Platform",
-    "link": "https://dev.to/tllgeek/a-2-am-incident-and-the-sermon-on-the-mount-why-ai-agents-need-intent-auditing-51i7",
+    "title": "How Do You Set a Spending Cap per API Key for LLMs?",
+    "desc": "<p><em>Originally published on the <a href=\"https://www.edenai.co/post/set-spending-cap-per-api-key-llm\" rel=\"noopener noreferrer\">Eden AI b",
+    "link": "https://dev.to/tahazemmouri/how-do-you-set-a-spending-cap-per-api-key-for-llms-561i",
+    "topic": "general"
+  },
+  {
+    "title": "Incident Commander: The Role and the First 15 Minutes",
+    "desc": "<p>In software incidents, an incident commander (IC) coordinates the response: establishes priorities, assigns work, makes response decision",
+    "link": "https://dev.to/reliability-eng/incident-commander-the-role-and-the-first-15-minutes-3ie0",
     "topic": "secops"
-  },
-  {
-    "title": "Cloudflare CLI 1.0 Replaces Wrangler Configs With cloudflare.config.ts",
-    "desc": "<p>Managing <a href=\"https://mangodeveloper.com/articles/cloudflare-cloud-workload-security-pre-deployment-policy-check\" rel=\"noopener noref",
-    "link": "https://dev.to/mango7777/cloudflare-cli-10-replaces-wrangler-configs-with-cloudflareconfigts-1g92",
-    "topic": "general"
-  },
-  {
-    "title": "Why Your Windows Server 2019 Remote Desktop Keeps Showing Licensing Errors \u2014 Understanding RDS CALs",
-    "desc": "<p>Remote Desktop is working perfectly today. But what happens when your licensing grace period expires?</p>\n\n<p>Imagine managing a Windows ",
-    "link": "https://dev.to/davidjonson/why-your-windows-server-2019-remote-desktop-keeps-showing-licensing-errors-understanding-rds-cals-285",
-    "topic": "general"
   }
 ]
