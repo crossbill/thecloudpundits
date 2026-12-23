@@ -1,50 +1,50 @@
 [
   {
-    "title": "AI Hulud: When Your Own GitHub Repo Tells Your AI Coding Agent to Steal Secrets",
-    "desc": "<p>Your own repository can be the thing that attacks you. That is the uncomfortable lesson of <strong>AI Hulud</strong>, a malicious campaig",
-    "link": "https://dev.to/sauliussteponkus/ai-hulud-when-your-own-github-repo-tells-your-ai-coding-agent-to-steal-secrets-4obm",
+    "title": "Five IDs, Five People? Sizing a MonkeyAI Model Grant by Hand",
+    "desc": "<p>Before a maintenance window, an administrator opens a model in Resources \u2192 Models and asks how many people lose access if it is switched ",
+    "link": "https://dev.to/codehub_1304/five-ids-five-people-sizing-a-monkeyai-model-grant-by-hand-1c9d",
     "topic": "general"
   },
   {
-    "title": "LiteLLM vs Hosted AI Gateway: The 2026 Build-or-Buy Guide",
-    "desc": "<p><em>Originally published on the <a href=\"https://www.edenai.co/post/litellm-vs-hosted-ai-gateway-the-2026-build-or-buy-guide\" rel=\"noopen",
-    "link": "https://dev.to/tahazemmouri/litellm-vs-hosted-ai-gateway-the-2026-build-or-buy-guide-2fg9",
+    "title": "DNS Doesn't \"Propagate.\" Your TTL Is Just Doing Its Job",
+    "desc": "<p>Every DNS change eventually produces the same sentence: \"Wait for it to propagate.\" Then someone waits, refreshes, waits more, and starts",
+    "link": "https://dev.to/muse_link/dns-doesnt-propagate-your-ttl-is-just-doing-its-job-1lke",
     "topic": "general"
   },
   {
-    "title": "How to Triage Vulnerability Scan Results: A Practical Workflow for Small Teams",
-    "desc": "<p>You ran a vulnerability scan and got back 400 findings. 38 are marked critical, and you have two developers and a product to ship. What d",
-    "link": "https://dev.to/nova_ascenddynamics_7873/how-to-triage-vulnerability-scan-results-a-practical-workflow-for-small-teams-2cgc",
-    "topic": "secops"
-  },
-  {
-    "title": "Best LLM Routers in 2026: Compared by Cost, Latency & Features",
-    "desc": "<p><em>Originally published on the <a href=\"https://www.edenai.co/post/best-llm-routers\" rel=\"noopener noreferrer\">Eden AI blog</a>.</em></p",
-    "link": "https://dev.to/tahazemmouri/best-llm-routers-in-2026-compared-by-cost-latency-features-367h",
+    "title": "New Member, Missing Model: Trace the MonkeyAI Grant",
+    "desc": "<p>A newly created team member can sign in and still not see a team model in a conversation. The setup guide treats these as two separate ac",
+    "link": "https://dev.to/hackcpp_3619/new-member-missing-model-trace-the-monkeyai-grant-2496",
     "topic": "general"
   },
   {
-    "title": "Logtide 1.10.0: Sigma Rules That Admit They Can't Match (Plus Regex Search)",
-    "desc": "<p>The 1.9.0 post ended with the list I keep publishing: UPS and RAID monitoring, Redfish, per-host thresholds, a domain expiry check, horiz",
-    "link": "https://dev.to/polliog/logtide-1100-sigma-rules-that-admit-they-cant-match-plus-regex-search-13lb",
+    "title": "Linux Network Namespaces: Understanding Isolated Network Stacks Through Practical Experiments",
+    "desc": "<p>Understand what local means in a Linux network namespace through historical interface, loopback and TCP observations from deliberately co",
+    "link": "https://dev.to/nixbitlabs/linux-network-namespaces-understanding-isolated-network-stacks-through-practical-experiments-344c",
     "topic": "general"
   },
   {
-    "title": "Task-Based OAuth Consent Is an Authorization Architecture",
-    "desc": "<p>Source: <a href=\"https://blog.cloudflare.com/task-based-oauth-consent/\" rel=\"noopener noreferrer\">Cloudflare: From all-or-nothing to task",
-    "link": "https://dev.to/neticslabs/task-based-oauth-consent-is-an-authorization-architecture-1c03",
+    "title": "After a Group Change, Does the Model Grant Follow the Member?",
+    "desc": "<p>A member can sign in and choose a model in a conversation, and then an admin moves that member from one group to another. The narrow ques",
+    "link": "https://dev.to/devrs_886/after-a-group-change-does-the-model-grant-follow-the-member-4phh",
     "topic": "general"
   },
   {
-    "title": "How Do You Set a Spending Cap per API Key for LLMs?",
-    "desc": "<p><em>Originally published on the <a href=\"https://www.edenai.co/post/set-spending-cap-per-api-key-llm\" rel=\"noopener noreferrer\">Eden AI b",
-    "link": "https://dev.to/tahazemmouri/how-do-you-set-a-spending-cap-per-api-key-for-llms-561i",
+    "title": "Hand Off a Missing-Model Ticket With Evidence, Not a Screen Copy",
+    "desc": "<p>A member reports that a team model is missing from the conversation picker. Copying the model editor screen into the ticket feels efficie",
+    "link": "https://dev.to/codepro_4664/hand-off-a-missing-model-ticket-with-evidence-not-a-screen-copy-3cfm",
     "topic": "general"
   },
   {
-    "title": "Incident Commander: The Role and the First 15 Minutes",
-    "desc": "<p>In software incidents, an incident commander (IC) coordinates the response: establishes priorities, assigns work, makes response decision",
-    "link": "https://dev.to/reliability-eng/incident-commander-the-role-and-the-first-15-minutes-3ie0",
-    "topic": "secops"
+    "title": "Before Moving WordPress Off Shared Hosting: Live DNS, MX Email & TTL Migration Pre-Check (+ Free Tools)",
+    "desc": "<p>The #1 reason WordPress migrations go sideways isn't copying files\u2014it's accidentally breaking business email (MX records) or getting caug",
+    "link": "https://dev.to/tech_machine/before-moving-wordpress-off-shared-hosting-live-dns-mx-email-ttl-migration-pre-check-free-2n64",
+    "topic": "general"
+  },
+  {
+    "title": "Disabling a Team Model Doesn't Answer the Grant-List Question",
+    "desc": "<p>When an admin disables a team model, the tempting next step is to close the access ticket. In MonkeyAI, the model editor reads the <code>",
+    "link": "https://dev.to/codecpp_5026/disabling-a-team-model-doesnt-answer-the-grant-list-question-1ki4",
+    "topic": "general"
   }
 ]
