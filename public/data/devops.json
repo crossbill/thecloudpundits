@@ -1,50 +1,50 @@
 [
   {
-    "title": "Cloud IAM least privilege in practice: find and remove unused permissions in AWS, Google Cloud and Azure",
-    "desc": "<p><em>AI disclosure: this post was drafted with AI assistance and reviewed and edited by the Rokkhe team. Every claim was checked against t",
-    "link": "https://dev.to/rokkhe/cloud-iam-least-privilege-in-practice-find-and-remove-unused-permissions-in-aws-google-cloud-and-5hn",
+    "title": "AWS FinOps Field Notes: Auditing EC2 Instances Idling Below 5 Percent CPU",
+    "desc": "<p>EC2 has no idle discount. A running instance bills its full on-demand rate every hour, whether it served a million requests or none. The ",
+    "link": "https://dev.to/ace7coder/aws-finops-field-notes-auditing-ec2-instances-idling-below-5-percent-cpu-4n6b",
     "topic": "aws"
   },
   {
-    "title": "Interactive POS Hardware Engineering Q&A (2026): Odoo/Loyverse ESC/POS, 12V vs 24V RJ11 Cash Drawers, Windows IoT LTSC & Air-Freight CBM",
-    "desc": "<p>Deploying touchscreen POS terminals, 80mm thermal receipt printers, and RJ11 cash drawers across retail or restaurant chains raises the s",
-    "link": "https://dev.to/damon_lang_0fde7674058413/interactive-pos-hardware-engineering-qa-2026-odooloyverse-escpos-12v-vs-24v-rj11-cash-2hpn",
+    "title": "InfraGuard: an open-source security checker that asks for permission first",
+    "desc": "<p>Most scanners will scan whatever you point them at, and hand you a wall of output. I wanted something a team could run and later show wha",
+    "link": "https://dev.to/md_umair_88fd7c1b0fa06f96/infraguard-an-open-source-security-checker-that-asks-for-permission-first-ged",
+    "topic": "secops"
+  },
+  {
+    "title": "A Merge Checklist for AI-Written Pull Requests",
+    "desc": "<p>An AI-written pull request usually looks finished. The names are sensible, the formatting is clean and there may even be tests. That's wh",
+    "link": "https://dev.to/ve56/a-merge-checklist-for-ai-written-pull-requests-2me0",
     "topic": "general"
   },
   {
-    "title": "Peak-Hour GPU Sizing Math: When Self-Hosted Open-Weight LLMs Beat Commercial APIs",
-    "desc": "<p>Most teams comparing commercial LLM APIs against self-hosted open-weight models make the same spreadsheet mistake: they divide total mont",
-    "link": "https://dev.to/antarstack/peak-hour-gpu-sizing-math-when-self-hosted-open-weight-llms-beat-commercial-apis-14p7",
+    "title": "Your Daemon Had Been Dead for Days While Task Scheduler Reported Success Every Minute",
+    "desc": "<p><strong>TL;DR: if your keepalive setup is \"one long-lived process + one watchdog + one scheduled task\", go ask the innermost service one ",
+    "link": "https://dev.to/swsgbl/your-daemon-had-been-dead-for-days-while-task-scheduler-reported-success-every-minute-294j",
     "topic": "general"
   },
   {
-    "title": "Legacy App Modernization on AWS: A Practical Guide for US Mid-Market",
-    "desc": "<p>The order management system still works, which is exactly the problem. It runs on an aging Windows server, the developer who wrote its pr",
-    "link": "https://dev.to/techforce_global/legacy-app-modernization-on-aws-a-practical-guide-for-us-mid-market-48p2",
+    "title": "Mitel MiCollab December 2026 Flaws: A Version Check, Lockdown and Log Review Runbook",
+    "desc": "<p>Mitel advisory MISA-2026-0015 (revision 3.0, 17 December 2026) confirms that eight flaws in MiCollab and MiVoice Business Solution Virtua",
+    "link": "https://dev.to/affix_centersoftechserv/mitel-micollab-december-2026-flaws-a-version-check-lockdown-and-log-review-runbook-1h7o",
     "topic": "aws"
   },
   {
-    "title": "Free Uptime Monitoring Checklist: Interval, Probes, Alerts, Status Pages",
-    "desc": "<p>Before a free uptime monitor guards a production site, verify how it probes, how it alerts, and what history it keeps \u2014 a tier you have n",
-    "link": "https://dev.to/daymethod/free-uptime-monitoring-checklist-interval-probes-alerts-status-pages-1j0m",
+    "title": "A 2 AM Incident and the Sermon on the Mount: Why AI Agents Need Intent Auditing",
+    "desc": "<p>Recently, in a discussion on <strong>daily.dev</strong>, I had a great architectural exchange with Naveed Kumbhar (Lead DevOps & Platform",
+    "link": "https://dev.to/tllgeek/a-2-am-incident-and-the-sermon-on-the-mount-why-ai-agents-need-intent-auditing-51i7",
+    "topic": "secops"
+  },
+  {
+    "title": "Cloudflare CLI 1.0 Replaces Wrangler Configs With cloudflare.config.ts",
+    "desc": "<p>Managing <a href=\"https://mangodeveloper.com/articles/cloudflare-cloud-workload-security-pre-deployment-policy-check\" rel=\"noopener noref",
+    "link": "https://dev.to/mango7777/cloudflare-cli-10-replaces-wrangler-configs-with-cloudflareconfigts-1g92",
     "topic": "general"
   },
   {
-    "title": "My shell script deadlocked against itself, and the stale-lock cleanup could not have saved it",
-    "desc": "<p>I have several background loops that drive one real browser window on one desktop. Only one of them can use the mouse and keyboard at a t",
-    "link": "https://dev.to/sungprofile/my-shell-script-deadlocked-against-itself-and-the-stale-lock-cleanup-could-not-have-saved-it-4ffi",
-    "topic": "general"
-  },
-  {
-    "title": "Your Prompt Changed on Tuesday. Nobody Knows Which Version Broke Production.",
-    "desc": "<p>Production broke on Wednesday. The code did not change. The model did not change. Somebody edited one line in a prompt on Tuesday, and no",
-    "link": "https://dev.to/faraz_farhan_83ed23a154a2/your-prompt-changed-on-tuesday-nobody-knows-which-version-broke-production-fbi",
-    "topic": "general"
-  },
-  {
-    "title": "npm EBADENGINE: Find Out Which Node Version the Package Requires",
-    "desc": "<blockquote>\n<p>Originally published on <a href=\"https://configcrate.com/fix-npm-ebadengine-unsupported-engine.html\" rel=\"noopener noreferre",
-    "link": "https://dev.to/configcrate/npm-ebadengine-find-out-which-node-version-the-package-requires-4off",
+    "title": "Why Your Windows Server 2019 Remote Desktop Keeps Showing Licensing Errors \u2014 Understanding RDS CALs",
+    "desc": "<p>Remote Desktop is working perfectly today. But what happens when your licensing grace period expires?</p>\n\n<p>Imagine managing a Windows ",
+    "link": "https://dev.to/davidjonson/why-your-windows-server-2019-remote-desktop-keeps-showing-licensing-errors-understanding-rds-cals-285",
     "topic": "general"
   }
 ]
