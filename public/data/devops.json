@@ -1,50 +1,50 @@
 [
   {
-    "title": "GPU memory stays taken after the pod is deleted",
-    "desc": "<p>I delete the notebook pod. A minute later the next job is OOM before it loads a model. On the node, <code>nvidia-smi</code> still lists a",
-    "link": "https://dev.to/mealiclay01/gpu-memory-stays-taken-after-the-pod-is-deleted-1i69",
+    "title": "wordpress-with-docker: one Docker Compose stack for dev and production",
+    "desc": "<p>I built wordpress-with-docker to solve a recurring problem: most of my WordPress projects need a local environment that matches productio",
+    "link": "https://dev.to/alfiosalanitri/wordpress-with-docker-one-docker-compose-stack-for-dev-and-production-504h",
+    "topic": "docker"
+  },
+  {
+    "title": "Running 3 Coding Agents in Parallel Broke My Repo (and Burned $40): Fix It With Git Worktree Locks",
+    "desc": "<p>Last week I tried the hottest late-2026 workflow everyone on Hacker News and Reddit is bragging about: spinning up 3 coding agents at onc",
+    "link": "https://dev.to/ooyu_a97cfac41c3/running-3-coding-agents-in-parallel-broke-my-repo-and-burned-40-fix-it-with-git-worktree-locks-acg",
     "topic": "general"
   },
   {
-    "title": "Redis was breached through GitHub Actions and had to replace its signing keys. What to update, and what to copy for your own CI",
-    "desc": "<p>Most of us think about supply chain attacks from the consumer side: a bad npm package, a poisoned Docker image. The Redis incident this m",
-    "link": "https://dev.to/amitshuklabag/redis-was-breached-through-github-actions-and-had-to-replace-its-signing-keys-what-to-update-and-48ke",
-    "topic": "secops"
+    "title": "imapsync-docker: migrate an IMAP mailbox with one docker run command",
+    "desc": "<p>If you ever need to move a mailbox between providers, you probably know imapsync. It is the standard tool for the job, but it is a Perl p",
+    "link": "https://dev.to/alfiosalanitri/imapsync-docker-migrate-an-imap-mailbox-with-one-docker-run-command-2367",
+    "topic": "docker"
   },
   {
-    "title": "Meta Box AIO CVE-2026-13355: Unauthenticated Admin Takeover Now Being Probed in the Wild",
-    "desc": "<p>Patchstack recorded the first exploitation attempts against CVE-2026-13355 on <strong>17 December 2026 at 04:11 UTC</strong>, 87 days aft",
-    "link": "https://dev.to/stanleya/meta-box-aio-cve-2026-13355-unauthenticated-admin-takeover-now-being-probed-in-the-wild-4fli",
+    "title": "Building the Best CI/CD Pipelines for Containerized AI Development",
+    "desc": "<p>Running AI applications in containers introduces a deployment challenge that standard software pipelines were never built to solve: train",
+    "link": "https://dev.to/pustotips/building-the-best-cicd-pipelines-for-containerized-ai-development-2enc",
+    "topic": "docker"
+  },
+  {
+    "title": "The install button asked for a file nobody has",
+    "desc": "<p>A person signed up for the free bot slot, uploaded <code>main.py</code>, pasted his Discord token, and pressed the button marked \"Install",
+    "link": "https://dev.to/mamalubitlal/the-install-button-asked-for-a-file-nobody-has-3gnc",
     "topic": "general"
   },
   {
-    "title": "My Server Said the Internet Was Down. DNS Was Lying to Me.",
-    "desc": "<p>Last night my automation container reported that the entire internet was down. Every site timed out \u2014 Google, dev.to, freelancer, everyth",
-    "link": "https://dev.to/kaizhou_sec/my-server-said-the-internet-was-down-dns-was-lying-to-me-2o30",
+    "title": "Managing AI Model Deployments with Experiment Tracking and Runtime Configuration",
+    "desc": "<p>Deploying new AI models into production carries real risk, and teams need a way to test changes without exposing every user to a potentia",
+    "link": "https://dev.to/pustotips/managing-ai-model-deployments-with-experiment-tracking-and-runtime-configuration-2jch",
     "topic": "general"
   },
   {
-    "title": "Why Anthropic's 2024 Sleeper Agents Paper Failed the Reproducibility",
-    "desc": "<p>Anthropic's Sleeper Agents paper sparked \"anti-scientific\" condemnation because researchers found the code, data, and methodology insuffi",
-    "link": "https://dev.to/guang_diyuzhi_74b0fec2c09/why-anthropics-2024-sleeper-agents-paper-failed-the-reproducibility-1428",
-    "topic": "anthropic"
-  },
-  {
-    "title": "TiDB Partitioning: Pick the Right Type and Avoid the Unique Key Error",
-    "desc": "<p>You partition a large orders table by date in TiDB. Then the CREATE TABLE fails because of the primary key, or a query still reads every ",
-    "link": "https://dev.to/bindu_kirankn_17/tidb-partitioning-pick-the-right-type-and-avoid-the-unique-key-error-3kgf",
+    "title": "Ray vs Slurm: which should you use to schedule GPU training jobs?",
+    "desc": "<p>Slurm is the better scheduler for a fixed GPU cluster that many people share through a batch queue, and Ray is better when training is on",
+    "link": "https://dev.to/viswaretas_kotra/ray-vs-slurm-which-should-you-use-to-schedule-gpu-training-jobs-2g12",
     "topic": "general"
   },
   {
-    "title": "ASP.NET Machine Key: The NemesIIS Patch Fixes the Runtime. It Does Not Revoke the Key",
-    "desc": "<p>For ASP.NET Web Forms, the ASP.NET machine key configuration supplies the cryptographic keys used to protect ViewState between postbacks.",
-    "link": "https://dev.to/ntctech/aspnet-machine-key-the-nemesiis-patch-fixes-the-runtime-it-does-not-revoke-the-key-4eog",
-    "topic": "general"
-  },
-  {
-    "title": "We tested five AI API gateways with an invalid key. The errors differ \u2014 and that costs you retries.",
-    "desc": "<p>A rotating API key breaks five gateways in three different shapes. Your retry logic will treat each one differently.</p>\n\n<p>At 00:01 the",
-    "link": "https://dev.to/tokenlat/we-tested-five-ai-api-gateways-with-an-invalid-key-the-errors-differ-and-that-costs-you-retries-80n",
+    "title": "Postmortem: How a $3 USB Hub Linked Two of My Six Storefronts for 40 Minutes",
+    "desc": "<p>I run six small storefronts by myself, and until last winter all six seller apps lived on one laptop. I had read enough to know that was ",
+    "link": "https://dev.to/growthmktg/postmortem-how-a-3-usb-hub-linked-two-of-my-six-storefronts-for-40-minutes-53cl",
     "topic": "general"
   }
 ]
