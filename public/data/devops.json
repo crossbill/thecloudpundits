@@ -1,50 +1,50 @@
 [
   {
-    "title": "wordpress-with-docker: one Docker Compose stack for dev and production",
-    "desc": "<p>I built wordpress-with-docker to solve a recurring problem: most of my WordPress projects need a local environment that matches productio",
-    "link": "https://dev.to/alfiosalanitri/wordpress-with-docker-one-docker-compose-stack-for-dev-and-production-504h",
-    "topic": "docker"
-  },
-  {
-    "title": "Running 3 Coding Agents in Parallel Broke My Repo (and Burned $40): Fix It With Git Worktree Locks",
-    "desc": "<p>Last week I tried the hottest late-2026 workflow everyone on Hacker News and Reddit is bragging about: spinning up 3 coding agents at onc",
-    "link": "https://dev.to/ooyu_a97cfac41c3/running-3-coding-agents-in-parallel-broke-my-repo-and-burned-40-fix-it-with-git-worktree-locks-acg",
+    "title": "Verification Is the Bottleneck: Why Our AI-Native Dev Environments Run on TiDB Branches",
+    "desc": "<blockquote>\n<p><em>AI assistance disclosure: This article was drafted with the help of Claude. All technical content, design decisions, cod",
+    "link": "https://dev.to/ryantsuji/verification-is-the-bottleneck-why-our-ai-native-dev-environments-run-on-tidb-branches-2369",
     "topic": "general"
   },
   {
-    "title": "imapsync-docker: migrate an IMAP mailbox with one docker run command",
-    "desc": "<p>If you ever need to move a mailbox between providers, you probably know imapsync. It is the standard tool for the job, but it is a Perl p",
-    "link": "https://dev.to/alfiosalanitri/imapsync-docker-migrate-an-imap-mailbox-with-one-docker-run-command-2367",
-    "topic": "docker"
+    "title": "AWS Cloud Security Roadmap, Phase 0 / Ch.3: Shell, Git and Python for Automation (Health Checks, Safe Git, a Log Parser)",
+    "desc": "<blockquote>\n<p><strong>This is Chapter 3 of a full series.</strong> The complete roadmap (networking \u2192 Linux \u2192 AWS \u2192 DevOps \u2192 DevSecOps \u2192 C",
+    "link": "https://dev.to/ichraf_sassi/aws-cloud-security-roadmap-phase-0-ch3-shell-git-and-python-for-automation-health-checks-2b4p",
+    "topic": "aws"
   },
   {
-    "title": "Building the Best CI/CD Pipelines for Containerized AI Development",
-    "desc": "<p>Running AI applications in containers introduces a deployment challenge that standard software pipelines were never built to solve: train",
-    "link": "https://dev.to/pustotips/building-the-best-cicd-pipelines-for-containerized-ai-development-2enc",
-    "topic": "docker"
-  },
-  {
-    "title": "The install button asked for a file nobody has",
-    "desc": "<p>A person signed up for the free bot slot, uploaded <code>main.py</code>, pasted his Discord token, and pressed the button marked \"Install",
-    "link": "https://dev.to/mamalubitlal/the-install-button-asked-for-a-file-nobody-has-3gnc",
+    "title": "The MCP Authorization Trust Gap: Why Your LLM Still Trusts a Sticky Note Saying 'I Am Authorized",
+    "desc": "<p>One of the wildest security discussions on Hacker News this month is the <strong>MCP Authorization Trust Gap (MATG)</strong>.</p>\n\n<p>And",
+    "link": "https://dev.to/ooyu_a97cfac41c3/the-mcp-authorization-trust-gap-why-your-llm-still-trusts-a-sticky-note-saying-i-am-authorized-2dbj",
     "topic": "general"
   },
   {
-    "title": "Managing AI Model Deployments with Experiment Tracking and Runtime Configuration",
-    "desc": "<p>Deploying new AI models into production carries real risk, and teams need a way to test changes without exposing every user to a potentia",
-    "link": "https://dev.to/pustotips/managing-ai-model-deployments-with-experiment-tracking-and-runtime-configuration-2jch",
+    "title": "Running NVIDIA GPUs on Kubernetes and Serving LLMs with vLLM Without the Usual Footguns",
+    "desc": "<p>Getting GPUs to show up in Kubernetes is usually the easy part. You install the NVIDIA GPU Operator or the device plugin, <code>kubectl d",
+    "link": "https://dev.to/mshew001/running-nvidia-gpus-on-kubernetes-and-serving-llms-with-vllm-without-the-usual-footguns-n13",
+    "topic": "kubernetes"
+  },
+  {
+    "title": "DailiTech Migrates LINE MAN Wongnai's 5,000 Servers and 10 PB to AWS Thailand",
+    "desc": "<p>Cloud migrations usually force a choice. Copy your virtual machines as they are and hit the deadline, or refactor first and watch the clo",
+    "link": "https://dev.to/mango7777/dailitech-migrates-line-man-wongnais-5000-servers-and-10-pb-to-aws-thailand-13gh",
+    "topic": "aws"
+  },
+  {
+    "title": "GitHub Actions runner pricing in 2026 (free minutes and self-hosted costs)",
+    "desc": "<p>For a private repo on GitHub Free, the first 2,000 minutes a month on a standard two-core Linux x64 runner cost $0. At 5,000 minutes you ",
+    "link": "https://dev.to/openrunners/github-actions-runner-pricing-in-2026-free-minutes-self-hosted-costs-and-10-providers-3465",
     "topic": "general"
   },
   {
-    "title": "Ray vs Slurm: which should you use to schedule GPU training jobs?",
-    "desc": "<p>Slurm is the better scheduler for a fixed GPU cluster that many people share through a batch queue, and Ray is better when training is on",
-    "link": "https://dev.to/viswaretas_kotra/ray-vs-slurm-which-should-you-use-to-schedule-gpu-training-jobs-2g12",
-    "topic": "general"
+    "title": "Bots Attacked My Site. My Server Knew. I Didn't.",
+    "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cfor",
+    "link": "https://dev.to/digiapex_83e73b1ca343c8ff/bots-attacked-my-site-my-server-knew-i-didnt-1d45",
+    "topic": "secops"
   },
   {
-    "title": "Postmortem: How a $3 USB Hub Linked Two of My Six Storefronts for 40 Minutes",
-    "desc": "<p>I run six small storefronts by myself, and until last winter all six seller apps lived on one laptop. I had read enough to know that was ",
-    "link": "https://dev.to/growthmktg/postmortem-how-a-3-usb-hub-linked-two-of-my-six-storefronts-for-40-minutes-53cl",
+    "title": "Linux Memory Explained: Buffers, Cache, Swap and When to Worry",
+    "desc": "<h1>\n  \n  \n  Linux Memory Explained: Buffers, Cache, Swap and When to Worry\n</h1>\n\n<p>Almost every week someone sends me a screenshot of <co",
+    "link": "https://dev.to/sovrab/linux-memory-explained-buffers-cache-swap-and-when-to-worry-58hn",
     "topic": "general"
   }
 ]
