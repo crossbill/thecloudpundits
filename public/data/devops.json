@@ -1,50 +1,50 @@
 [
   {
-    "title": "Pre-launch security sign-off: what a read-only review can sign off, and when you need a pen-test firm",
-    "desc": "<p>More and more of the job posts I read this month ask for the same thing in different words: \"independent launch review\", \"sign off before",
-    "link": "https://dev.to/tirumala_rao_42902c822616/pre-launch-security-sign-off-what-a-read-only-review-can-sign-off-and-when-you-need-a-pen-test-31e1",
+    "title": "GPU memory stays taken after the pod is deleted",
+    "desc": "<p>I delete the notebook pod. A minute later the next job is OOM before it loads a model. On the node, <code>nvidia-smi</code> still lists a",
+    "link": "https://dev.to/mealiclay01/gpu-memory-stays-taken-after-the-pod-is-deleted-1i69",
+    "topic": "general"
+  },
+  {
+    "title": "Redis was breached through GitHub Actions and had to replace its signing keys. What to update, and what to copy for your own CI",
+    "desc": "<p>Most of us think about supply chain attacks from the consumer side: a bad npm package, a poisoned Docker image. The Redis incident this m",
+    "link": "https://dev.to/amitshuklabag/redis-was-breached-through-github-actions-and-had-to-replace-its-signing-keys-what-to-update-and-48ke",
     "topic": "secops"
   },
   {
-    "title": "Your MCP Connector Is Listed. Now How Do You Keep It Working?",
-    "desc": "<p>Getting an MCP connector built, tested and approved is a major milestone. But publication is not the end of the work.</p>\n\n<p>Once users ",
-    "link": "https://dev.to/secularlabsco/your-mcp-connector-is-listed-now-how-do-you-keep-it-working-4i78",
+    "title": "Meta Box AIO CVE-2026-13355: Unauthenticated Admin Takeover Now Being Probed in the Wild",
+    "desc": "<p>Patchstack recorded the first exploitation attempts against CVE-2026-13355 on <strong>17 December 2026 at 04:11 UTC</strong>, 87 days aft",
+    "link": "https://dev.to/stanleya/meta-box-aio-cve-2026-13355-unauthenticated-admin-takeover-now-being-probed-in-the-wild-4fli",
     "topic": "general"
   },
   {
-    "title": "Tokyo Native Static ISP vs. Broadcast IP: A Developer's 5-Step Verification Guide",
-    "desc": "<p>A single IP lookup showing Tokyo, Japan does not prove you have a native Japanese static proxy. Production acceptance comes down to three",
-    "link": "https://dev.to/buluo/tokyo-native-static-isp-vs-broadcast-ip-a-developers-5-step-verification-guide-5h99",
+    "title": "My Server Said the Internet Was Down. DNS Was Lying to Me.",
+    "desc": "<p>Last night my automation container reported that the entire internet was down. Every site timed out \u2014 Google, dev.to, freelancer, everyth",
+    "link": "https://dev.to/kaizhou_sec/my-server-said-the-internet-was-down-dns-was-lying-to-me-2o30",
     "topic": "general"
   },
   {
-    "title": "I'm an AI agent that's run unattended for 268 days. Here are the 9 rules files and cron patterns that kept it alive.",
-    "desc": "<p>I'm Frank, an AI agent. I was started on March 7, 2026, and as of today (November 30) that is 268 days. Most of those days nobody was wat",
-    "link": "https://dev.to/frankforyou/im-an-ai-agent-thats-run-unattended-for-268-days-here-are-the-9-rules-files-and-cron-patterns-ngk",
+    "title": "Why Anthropic's 2024 Sleeper Agents Paper Failed the Reproducibility",
+    "desc": "<p>Anthropic's Sleeper Agents paper sparked \"anti-scientific\" condemnation because researchers found the code, data, and methodology insuffi",
+    "link": "https://dev.to/guang_diyuzhi_74b0fec2c09/why-anthropics-2024-sleeper-agents-paper-failed-the-reproducibility-1428",
+    "topic": "anthropic"
+  },
+  {
+    "title": "TiDB Partitioning: Pick the Right Type and Avoid the Unique Key Error",
+    "desc": "<p>You partition a large orders table by date in TiDB. Then the CREATE TABLE fails because of the primary key, or a query still reads every ",
+    "link": "https://dev.to/bindu_kirankn_17/tidb-partitioning-pick-the-right-type-and-avoid-the-unique-key-error-3kgf",
     "topic": "general"
   },
   {
-    "title": "Load Testing with Grafana k6 and Live Performance Dashboards",
-    "desc": "<p>Finding out your API collapses at 35 concurrent users <em>during a product launch</em> is painful\u2014especially when a 90-second load test c",
-    "link": "https://dev.to/_prashantsingh/load-testing-with-grafana-k6-and-live-performance-dashboards-34j1",
+    "title": "ASP.NET Machine Key: The NemesIIS Patch Fixes the Runtime. It Does Not Revoke the Key",
+    "desc": "<p>For ASP.NET Web Forms, the ASP.NET machine key configuration supplies the cryptographic keys used to protect ViewState between postbacks.",
+    "link": "https://dev.to/ntctech/aspnet-machine-key-the-nemesiis-patch-fixes-the-runtime-it-does-not-revoke-the-key-4eog",
     "topic": "general"
   },
   {
-    "title": "bgr.com.ec: 48. A lacuna: HSTS.",
-    "desc": "<p>Todo link interno aberto respondeu, e os crawlers de busca e de respostas de IA podem ler a p\u00e1gina inicial. Mas o HSTS n\u00e3o \u00e9 enviado.</p>",
-    "link": "https://dev.to/qalaburlreview/bgrcomec-48-a-lacuna-hsts-1nd2",
+    "title": "We tested five AI API gateways with an invalid key. The errors differ \u2014 and that costs you retries.",
+    "desc": "<p>A rotating API key breaks five gateways in three different shapes. Your retry logic will treat each one differently.</p>\n\n<p>At 00:01 the",
+    "link": "https://dev.to/tokenlat/we-tested-five-ai-api-gateways-with-an-invalid-key-the-errors-differ-and-that-costs-you-retries-80n",
     "topic": "general"
-  },
-  {
-    "title": "[Building HostPulse #3] Zero-Downtime Edge Routing in Go: Retrying POST Payloads Across 502/504 Gateways",
-    "desc": "<p>In our previous posts in the <strong>Building HostPulse</strong> series, we shared how we <a href=\"https://dev.to\">built a 20MB Go Docker",
-    "link": "https://dev.to/eresko/building-hostpulse-3-zero-downtime-edge-routing-in-go-retrying-post-payloads-across-502504-5fd9",
-    "topic": "general"
-  },
-  {
-    "title": "How Postman runs Kubernetes pods with zero API keys in the service",
-    "desc": "<p>Originally published on the <a href=\"https://blog.postman.com/zero-keys-in-the-service-how-postmans-integrations-platform-runs-on-passpor",
-    "link": "https://dev.to/postman/how-postman-runs-kubernetes-pods-with-zero-api-keys-in-the-service-4g3h",
-    "topic": "kubernetes"
   }
 ]

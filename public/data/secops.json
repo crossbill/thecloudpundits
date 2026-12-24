@@ -1,5 +1,35 @@
 [
   {
+    "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+    "desc": "<p>The vulnerabilities could allow attackers to create administrator accounts and use them to access the application.</p>\n<p>The post <a hre",
+    "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+    "topic": "general"
+  },
+  {
+    "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+    "desc": "<p>The vulnerabilities allow attackers to execute OS commands and obtain sensitive information.</p>\n<p>The post <a href=\"https://www.securit",
+    "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+    "topic": "secops"
+  },
+  {
+    "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+    "desc": "<p>A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB\u2019s development, CI/CD, and production environments.</p>\n<p",
+    "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+    "topic": "secops"
+  },
+  {
+    "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+    "desc": "<p>The acquisition will bring Terra\u2019s AI-powered penetration testing and red teaming capabilities to the Cortex platform.</p>\n<p>The post <a",
+    "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+    "topic": "secops"
+  },
+  {
+    "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic\u2019s AI Scanner",
+    "desc": "<p>Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic\u2019s OSS Scanner since October.</p>\n<p>T",
+    "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+    "topic": "anthropic"
+  },
+  {
     "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
     "desc": "<p>The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions.</p>\n<p",
     "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
@@ -16,35 +46,5 @@
     "desc": "<p>The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances.</p>\n<p>The post <a href",
     "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
     "topic": "general"
-  },
-  {
-    "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-    "desc": "<p>Hackers accessed two Voya portals in October and stole financial advisors\u2019 personal data, including Social Security numbers.</p>\n<p>The p",
-    "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-    "topic": "secops"
-  },
-  {
-    "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-    "desc": "<p>The cybersecurity firm has patched three HX appliance flaws, but it\u2019s unclear how many of them were exploited before fixes arrived.</p>\n<",
-    "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-    "topic": "secops"
-  },
-  {
-    "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-    "desc": "<p>Hackers breached the company\u2019s internal systems and accessed names, email addresses, and nutrition and fitness profile information.</p>\n<",
-    "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-    "topic": "general"
-  },
-  {
-    "title": "Game Over: Continue?",
-    "desc": "<p>Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever.</p>\n<p>The post <a href=\"https://www.securityweek",
-    "link": "https://www.securityweek.com/game-over-continue/",
-    "topic": "general"
-  },
-  {
-    "title": "OpenAI\u2019s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-    "desc": "<p>GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches.</p>\n<p>The ",
-    "link": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-    "topic": "aws"
   }
 ]
