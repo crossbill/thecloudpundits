@@ -1,50 +1,50 @@
 [
   {
-    "title": "Stop Spreadsheet Glue: 5-Minute Automation for Startups",
-    "desc": "<p>To eliminate fragile spreadsheet handoffs without adding third-party SaaS dependencies, route incoming founder operations events through ",
-    "link": "https://dev.to/nathanielbrooks/stop-spreadsheet-glue-5-minute-automation-for-startups-n92",
+    "title": "Docker Container \"unhealthy\": Why the Healthcheck Fails and Why Docker Won't Restart It",
+    "desc": "<p><em>Originally published on <a href=\"https://sysadminplaybook.com/docker/docker-container-unhealthy-healthcheck/\" rel=\"noopener noreferre",
+    "link": "https://dev.to/ooyu_a97cfac41c3/docker-container-unhealthy-why-the-healthcheck-fails-and-why-docker-wont-restart-it-50p2",
+    "topic": "docker"
+  },
+  {
+    "title": "Practical Checklist for Launching a Fast, Secure Website in Saudi Arabia (DNS, SSL, SAR Domains & AI Search)",
+    "desc": "<p>Launching a website for a Saudi or Arabic-speaking audience is mostly about getting the boring infrastructure right before launch day. Us",
+    "link": "https://dev.to/dcs_sa/practical-checklist-for-launching-a-fast-secure-website-in-saudi-arabia-dns-ssl-sar-domains--1dfm",
     "topic": "general"
   },
   {
-    "title": "Linux VPS Management",
-    "desc": "<p>Effective Linux VPS management involves implementing automated backups, configuring UFW firewall, and utilizing systemd services to ensur",
-    "link": "https://dev.to/muhammad_zeeshan_c5b0bf5b/linux-vps-management-4fgb",
-    "topic": "general"
-  },
-  {
-    "title": "Add a Second Corosync Link Without Downtime (pcs cluster link add)",
-    "desc": "<p><em>Originally published on <a href=\"https://sysadminplaybook.com/pacemaker/add-second-corosync-link/\" rel=\"noopener noreferrer\">Sysadmin",
-    "link": "https://dev.to/ooyu_a97cfac41c3/add-a-second-corosync-link-without-downtime-pcs-cluster-link-add-3ag9",
-    "topic": "general"
-  },
-  {
-    "title": "Zero-Copy Data Branching: Implementing Git Workflows on LakeFS",
-    "desc": "<p>In application development, nobody merges unreviewed, unvalidated pull requests directly into production. Yet in data engineering, batch ",
-    "link": "https://dev.to/techjunky94/zero-copy-data-branching-implementing-git-workflows-on-lakefs-481d",
-    "topic": "general"
-  },
-  {
-    "title": "Xray 26.12.22 dropped settings.vnext: what breaks and what to serve instead",
-    "desc": "<p>On 22 December 2026 Xray-core 26.12.22 stopped reading the nested <code>vnext</code> and <code>servers</code> lists. Within two days OneX",
-    "link": "https://dev.to/thuggervpn/xray-261222-dropped-settingsvnext-what-breaks-and-what-to-serve-instead-40ad",
-    "topic": "general"
-  },
-  {
-    "title": "Six Shops, Six Authenticator Codes: How I Kept 2FA From Crossing Between Cloud Phones",
-    "desc": "<p>Last month my Saturday helper held the towel while I glazed a batch and asked me for a code. A supplier portal had texted a six-digit log",
-    "link": "https://dev.to/growthmktg/six-shops-six-authenticator-codes-how-i-kept-2fa-from-crossing-between-cloud-phones-35m",
-    "topic": "general"
-  },
-  {
-    "title": "2026-12-25 Vulnerability Patch Digest: 3 Critical Priority Advisories",
-    "desc": "<blockquote>\n<p>3 of 3 confirmed in CISA KEV \u00b7 Highest CVSS severity: Critical</p>\n</blockquote>\n\n<h2>\n  \n  \n  Executive Summary\n</h2>\n\n<ul>",
-    "link": "https://dev.to/jeff_shin/2026-12-25-vulnerability-patch-digest-3-critical-priority-advisories-5hbe",
+    "title": "Free Live SVG Security & AI-Readiness Badges + SPF/DMARC Checks in GitHub Actions",
+    "desc": "<p>Most security headers, TLS expiries, broken links, and <code>robots.txt</code> regressions slip into production silently because teams on",
+    "link": "https://dev.to/creasework/free-live-svg-security-ai-readiness-badges-spfdmarc-checks-in-github-actions-2c59",
     "topic": "secops"
   },
   {
-    "title": "Post-Quantum Planning Starts Before the Threat Is Visible",
-    "desc": "<blockquote>\n<p>TL;DR \u2022 Cloudflare now supports post-quantum authentication on the Cloudflare-to-origin connection via ML-DSA (FIPS 204) in ",
-    "link": "https://dev.to/echakiri/post-quantum-planning-starts-before-the-threat-is-visible-4452",
+    "title": "FieldDiff vs Issue History for Jira (2026): Word-Level Text Diffs Without External Data Egress",
+    "desc": "<p><em>Pricing and listing data verified December 24, 2026 (Atlassian Marketplace, 11-100 user Cloud tier).</em></p>\n\n<h2>\n  \n  \n  TL;DR Ver",
+    "link": "https://dev.to/isogramstudio/fielddiff-vs-issue-history-for-jira-2026-word-level-text-diffs-without-external-data-egress-4d03",
+    "topic": "general"
+  },
+  {
+    "title": "seder: Declarative In-Place Linux and Android Convergence Without Daemons",
+    "desc": "<p>Imperative setup scripts and Ansible task lists describe <em>steps</em> (\"remove package X\", \"symlink file Y\"). On a fresh install, clean",
+    "link": "https://dev.to/ben_sivan_94f68a633875c91/seder-declarative-in-place-linux-and-android-convergence-without-daemons-g51",
+    "topic": "general"
+  },
+  {
+    "title": "Three GitHub Actions settings to check before your next iOS CI run",
+    "desc": "<p>When an iOS build in GitHub Actions starts taking longer or piling up runs on active pull requests, these three workflow checks are a pra",
+    "link": "https://dev.to/xenoci/three-github-actions-settings-to-check-before-your-next-ios-ci-run-40ln",
+    "topic": "general"
+  },
+  {
+    "title": "warden: Single-Loop Process Supervision, Namespaces, and Overlap-Free Timers",
+    "desc": "<p>Process supervisors usually fall into one of two extremes: heavyweight init suites spanning dozens of daemons and custom unit-file parser",
+    "link": "https://dev.to/ben_sivan_94f68a633875c91/warden-single-loop-process-supervision-namespaces-and-overlap-free-timers-fae",
+    "topic": "general"
+  },
+  {
+    "title": "France 2026 E-Invoicing API Guide: Validating Factur-X EN 16931 XML, EU VIES VAT & SEPA IBAN Mod-97 Without Calling an LLM",
+    "desc": "<p>France's mandatory B2B e-invoicing reform moves into production in two waves:</p>\n\n<ul>\n<li>\n<strong>September 1, 2026:</strong> Mandator",
+    "link": "https://dev.to/creasework/france-2026-e-invoicing-api-guide-validating-factur-x-en-16931-xml-eu-vies-vat-sepa-iban-mod-97-29ic",
     "topic": "general"
   }
 ]
