@@ -1,50 +1,50 @@
 [
   {
-    "title": "What a broken deploy actually costs",
-    "desc": "<p><strong>Key takeaways</strong></p>\n\n<ul>\n<li>A file-by-file transfer can leave a site live and unstyled when the transfer stops halfway.<",
-    "link": "https://dev.to/techveus/what-a-broken-deploy-actually-costs-466c",
+    "title": "Stop Spreadsheet Glue: 5-Minute Automation for Startups",
+    "desc": "<p>To eliminate fragile spreadsheet handoffs without adding third-party SaaS dependencies, route incoming founder operations events through ",
+    "link": "https://dev.to/nathanielbrooks/stop-spreadsheet-glue-5-minute-automation-for-startups-n92",
     "topic": "general"
   },
   {
-    "title": "CBOM Scanner in Python for PQC Migration",
-    "desc": "<p>A complete beginner\u2019s guide to cryptographic inventories (CBOM), with a Python scanner you can run on any project in two minutes.</p>\n\n<p",
-    "link": "https://dev.to/sreya_e_p/cbom-scanner-in-python-for-pqc-migration-4pgo",
+    "title": "Linux VPS Management",
+    "desc": "<p>Effective Linux VPS management involves implementing automated backups, configuring UFW firewall, and utilizing systemd services to ensur",
+    "link": "https://dev.to/muhammad_zeeshan_c5b0bf5b/linux-vps-management-4fgb",
     "topic": "general"
   },
   {
-    "title": "The Real Culprit That Burned My 5-Hour AI Quota in 90 Minutes Was an Overly Diligent AI",
-    "desc": "<p>In my previous post, I shared how my 5-hour token quota evaporated in just 90 minutes. If you are already deep into AI-driven development",
-    "link": "https://dev.to/dev_toshi_root/the-real-culprit-that-burned-my-5-hour-ai-quota-in-90-minutes-was-an-overly-diligent-ai-1da4",
+    "title": "Add a Second Corosync Link Without Downtime (pcs cluster link add)",
+    "desc": "<p><em>Originally published on <a href=\"https://sysadminplaybook.com/pacemaker/add-second-corosync-link/\" rel=\"noopener noreferrer\">Sysadmin",
+    "link": "https://dev.to/ooyu_a97cfac41c3/add-a-second-corosync-link-without-downtime-pcs-cluster-link-add-3ag9",
     "topic": "general"
   },
   {
-    "title": "The Eight Weeks After the Three-Day Launch",
-    "desc": "<p>Last post: a storefront built in three days, one product, no cart, no payment provider, first order the same day.</p>\n\n<p>This is the inv",
-    "link": "https://dev.to/alexandroskyv/the-eight-weeks-after-the-three-day-launch-2jig",
+    "title": "Zero-Copy Data Branching: Implementing Git Workflows on LakeFS",
+    "desc": "<p>In application development, nobody merges unreviewed, unvalidated pull requests directly into production. Yet in data engineering, batch ",
+    "link": "https://dev.to/techjunky94/zero-copy-data-branching-implementing-git-workflows-on-lakefs-481d",
     "topic": "general"
   },
   {
-    "title": "Four Companies, One Vibe Coder - Project Manager: How I Split Code, Domains and Invoices",
-    "desc": "<p>Most \"how I structure my projects\" posts are about one business. This one is about four, run by one person, sharing infrastructure and no",
-    "link": "https://dev.to/alexandroskyv/four-companies-one-vibe-coder-project-manager-how-i-split-code-domains-and-invoices-2oom",
+    "title": "Xray 26.12.22 dropped settings.vnext: what breaks and what to serve instead",
+    "desc": "<p>On 22 December 2026 Xray-core 26.12.22 stopped reading the nested <code>vnext</code> and <code>servers</code> lists. Within two days OneX",
+    "link": "https://dev.to/thuggervpn/xray-261222-dropped-settingsvnext-what-breaks-and-what-to-serve-instead-40ad",
     "topic": "general"
   },
   {
-    "title": "30 Days of K8s: Services(NodePort and ClusterIP)",
-    "desc": "<h1>\n  \n  \n  30 Days of K8s: Services (ClusterIP and NodePort)\n</h1>\n\n<p>A Kubernetes Service gives clients a stable way to reach an applica",
-    "link": "https://dev.to/ogheneroadaware/30-days-of-k8s-servicesnodeport-and-clusterip-29pd",
-    "topic": "kubernetes"
-  },
-  {
-    "title": "FiveM FXServer on Linux: Diagnosing svMain Hitch Warnings, OneSync Thread Contention & MariaDB Stalls",
-    "desc": "<p>When a Linux FiveM (<code>FXServer</code>) deployment prints <code>server thread hitch warning: timer interval of 184 milliseconds</code>",
-    "link": "https://dev.to/roy_huang_deploy/fivem-fxserver-on-linux-diagnosing-svmain-hitch-warnings-onesync-thread-contention-mariadb-26p2",
+    "title": "Six Shops, Six Authenticator Codes: How I Kept 2FA From Crossing Between Cloud Phones",
+    "desc": "<p>Last month my Saturday helper held the towel while I glazed a batch and asked me for a code. A supplier portal had texted a six-digit log",
+    "link": "https://dev.to/growthmktg/six-shops-six-authenticator-codes-how-i-kept-2fa-from-crossing-between-cloud-phones-35m",
     "topic": "general"
   },
   {
-    "title": "\u0637\u0631\u0627\u062d\u06cc \u0633\u0627\u06cc\u062a",
-    "desc": "<p>\u0627\u06af\u0631 \u0628\u0647 \u062f\u0646\u0628\u0627\u0644 <strong>\u0637\u0631\u0627\u062d\u06cc \u0633\u0627\u06cc\u062a \u0642\u0627\u0626\u0645\u0634\u0647\u0631</strong> \u0647\u0633\u062a\u06cc\u062f\u060c \u0627\u0646\u062a\u062e\u0627\u0628 \u06cc\u06a9 \u0632\u06cc\u0631\u0633\u0627\u062e\u062a \u062d\u0631\u0641\u0647\u200c\u0627\u06cc \u0648 \u0642\u0627\u0628\u0644 \u062a\u0648\u0633\u0639\u0647 \u0645\u06cc\u200c\u062a\u0648\u0627\u0646\u062f \u0645\u0633\u06cc\u0631 \u0631\u0634\u062f \u06a9\u0633\u0628\u200c\u0648\u06a9\u0627\u0631 \u0634\u0645\u0627 \u0631\u0627 \u062a\u063a\u06cc\u06cc\u0631 \u062f\u0647",
-    "link": "https://dev.to/mobin_mollapor_8c0cf73a27/trhy-syt-4pmp",
+    "title": "2026-12-25 Vulnerability Patch Digest: 3 Critical Priority Advisories",
+    "desc": "<blockquote>\n<p>3 of 3 confirmed in CISA KEV \u00b7 Highest CVSS severity: Critical</p>\n</blockquote>\n\n<h2>\n  \n  \n  Executive Summary\n</h2>\n\n<ul>",
+    "link": "https://dev.to/jeff_shin/2026-12-25-vulnerability-patch-digest-3-critical-priority-advisories-5hbe",
+    "topic": "secops"
+  },
+  {
+    "title": "Post-Quantum Planning Starts Before the Threat Is Visible",
+    "desc": "<blockquote>\n<p>TL;DR \u2022 Cloudflare now supports post-quantum authentication on the Cloudflare-to-origin connection via ML-DSA (FIPS 204) in ",
+    "link": "https://dev.to/echakiri/post-quantum-planning-starts-before-the-threat-is-visible-4452",
     "topic": "general"
   }
 ]
