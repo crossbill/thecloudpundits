@@ -1,50 +1,50 @@
 [
   {
-    "title": "Verification Is the Bottleneck: Why Our AI-Native Dev Environments Run on TiDB Branches",
-    "desc": "<blockquote>\n<p><em>AI assistance disclosure: This article was drafted with the help of Claude. All technical content, design decisions, cod",
-    "link": "https://dev.to/ryantsuji/verification-is-the-bottleneck-why-our-ai-native-dev-environments-run-on-tidb-branches-2369",
+    "title": "MonkeyAI Access Tickets: What a Group Grant Does Not Prove",
+    "desc": "<p>An access ticket asks you to confirm that member <code>u-77</code> can use team model <code>M-204</code> because the model is attached to",
+    "link": "https://dev.to/andrewcooper578/monkeyai-access-tickets-what-a-group-grant-does-not-prove-5557",
     "topic": "general"
   },
   {
-    "title": "AWS Cloud Security Roadmap, Phase 0 / Ch.3: Shell, Git and Python for Automation (Health Checks, Safe Git, a Log Parser)",
-    "desc": "<blockquote>\n<p><strong>This is Chapter 3 of a full series.</strong> The complete roadmap (networking \u2192 Linux \u2192 AWS \u2192 DevOps \u2192 DevSecOps \u2192 C",
-    "link": "https://dev.to/ichraf_sassi/aws-cloud-security-roadmap-phase-0-ch3-shell-git-and-python-for-automation-health-checks-2b4p",
-    "topic": "aws"
-  },
-  {
-    "title": "The MCP Authorization Trust Gap: Why Your LLM Still Trusts a Sticky Note Saying 'I Am Authorized",
-    "desc": "<p>One of the wildest security discussions on Hacker News this month is the <strong>MCP Authorization Trust Gap (MATG)</strong>.</p>\n\n<p>And",
-    "link": "https://dev.to/ooyu_a97cfac41c3/the-mcp-authorization-trust-gap-why-your-llm-still-trusts-a-sticky-note-saying-i-am-authorized-2dbj",
+    "title": "MonkeyAI Onboarding: Two Records Before a Model Handoff",
+    "desc": "<p>A new teammate can have a MonkeyAI member record and still have no team model to choose. That gap is easy to miss when an onboarding chec",
+    "link": "https://dev.to/christineclarke88/monkeyai-onboarding-two-records-before-a-model-handoff-553e",
     "topic": "general"
   },
   {
-    "title": "Running NVIDIA GPUs on Kubernetes and Serving LLMs with vLLM Without the Usual Footguns",
-    "desc": "<p>Getting GPUs to show up in Kubernetes is usually the easy part. You install the NVIDIA GPU Operator or the device plugin, <code>kubectl d",
-    "link": "https://dev.to/mshew001/running-nvidia-gpus-on-kubernetes-and-serving-llms-with-vllm-without-the-usual-footguns-n13",
-    "topic": "kubernetes"
-  },
-  {
-    "title": "DailiTech Migrates LINE MAN Wongnai's 5,000 Servers and 10 PB to AWS Thailand",
-    "desc": "<p>Cloud migrations usually force a choice. Copy your virtual machines as they are and hit the deadline, or refactor first and watch the clo",
-    "link": "https://dev.to/mango7777/dailitech-migrates-line-man-wongnais-5000-servers-and-10-pb-to-aws-thailand-13gh",
-    "topic": "aws"
-  },
-  {
-    "title": "GitHub Actions runner pricing in 2026 (free minutes and self-hosted costs)",
-    "desc": "<p>For a private repo on GitHub Free, the first 2,000 minutes a month on a standard two-core Linux x64 runner cost $0. At 5,000 minutes you ",
-    "link": "https://dev.to/openrunners/github-actions-runner-pricing-in-2026-free-minutes-self-hosted-costs-and-10-providers-3465",
+    "title": "Catching Leaked API Keys Locally With Shannon Entropy (18 Signatures + GitHub Actions SARIF Gate)",
+    "desc": "<p>Every week a developer pastes a <code>.env</code> file, a Docker config, or a stack trace into a third-party \"formatter\" or debug tool ju",
+    "link": "https://dev.to/itsolutionsglobal/catching-leaked-api-keys-locally-with-shannon-entropy-18-signatures-github-actions-sarif-gate-2kn2",
     "topic": "general"
   },
   {
-    "title": "Bots Attacked My Site. My Server Knew. I Didn't.",
-    "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cfor",
-    "link": "https://dev.to/digiapex_83e73b1ca343c8ff/bots-attacked-my-site-my-server-knew-i-didnt-1d45",
-    "topic": "secops"
+    "title": "Docker Image Layers Explained Simply in 60 Seconds",
+    "desc": "<h2>\n  \n  \n  Introduction\n</h2>\n\n<p>Most beginners skip Docker Image Layers because tutorials assume knowledge they do not have yet. Simple ",
+    "link": "https://dev.to/cybershieldprotect/docker-image-layers-explained-simply-in-60-seconds-5fed",
+    "topic": "docker"
   },
   {
-    "title": "Linux Memory Explained: Buffers, Cache, Swap and When to Worry",
-    "desc": "<h1>\n  \n  \n  Linux Memory Explained: Buffers, Cache, Swap and When to Worry\n</h1>\n\n<p>Almost every week someone sends me a screenshot of <co",
-    "link": "https://dev.to/sovrab/linux-memory-explained-buffers-cache-swap-and-when-to-worry-58hn",
+    "title": "Why AI Coding Agents Leak API Keys (and How Artifact-First Deployment Fixes It)",
+    "desc": "<p>AI coding agents like <strong>Cursor</strong>, <strong>Claude Code</strong>, <strong>Antigravity</strong>, and <strong>Windsurf</strong> ",
+    "link": "https://dev.to/platform_vigebit/why-ai-coding-agents-leak-api-keys-and-how-artifact-first-deployment-fixes-it-4h4",
+    "topic": "general"
+  },
+  {
+    "title": "Overlapping MonkeyAI Billing Views: Deduplicate Rows Before Comparing",
+    "desc": "<p>When a team reviews AI usage, two filtered lists can look internally correct yet overlap by one row. In MonkeyAI's billing details page, ",
+    "link": "https://dev.to/angelataylor999/overlapping-monkeyai-billing-views-deduplicate-rows-before-comparing-3o8e",
+    "topic": "general"
+  },
+  {
+    "title": "MonkeyAI Grant Rollback: Save Missing Keys, Not Blank Fields",
+    "desc": "<p>A team admin preparing to edit a model's access in the MonkeyAI admin UI may want a rollback record first. The trap is that a blank grant",
+    "link": "https://dev.to/michaelkim402/monkeyai-grant-rollback-save-missing-keys-not-blank-fields-19d5",
+    "topic": "general"
+  },
+  {
+    "title": "Running an Auditable B2B SaaS on Under $10/Month Without Cutting Reliability Corners",
+    "desc": "<p>You don't need a Kubernetes cluster to run a reliable B2B SaaS. This post describes the production setup behind Road Quote Desk, a tool t",
+    "link": "https://dev.to/roadquotedesk/running-an-auditable-b2b-saas-on-under-10month-without-cutting-reliability-corners-3od9",
     "topic": "general"
   }
 ]
