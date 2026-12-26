@@ -1,50 +1,50 @@
 [
   {
-    "title": "Cron and timezones: TZ= in crontab does nothing, and 02:30 jobs on DST nights (cron vs systemd timers)",
-    "desc": "<p>A crontab line like <code>30 2 * * *</code> looks unambiguous until the server clock is in UTC, or until the night the clocks change. I c",
-    "link": "https://dev.to/ricco020/cron-and-timezones-tz-in-crontab-does-nothing-and-0230-jobs-on-dst-nights-cron-vs-systemd-3c32",
+    "title": "SeaweedFS 403 AccessDenied on PutObject \u2014 When the Keys Are Right and the Bucket Is Missing",
+    "desc": "<p><em>A field story about an S3 upload that failed with SeaweedFS 403 AccessDenied in production only \u2014 the missing bucket almost nobody su",
+    "link": "https://dev.to/daanial/seaweedfs-403-accessdenied-on-putobject-when-the-keys-are-right-and-the-bucket-is-missing-2260",
     "topic": "general"
   },
   {
-    "title": "Sealing Release Trees and AI Model Weights Offline with Hybrid Ed25519 + ML-DSA-65",
-    "desc": "<p>A release is only as trustworthy as the path between the machine that built it and the machine that runs it. Along that path sit artifact",
-    "link": "https://dev.to/quorumsealgroup/sealing-release-trees-and-ai-model-weights-offline-with-hybrid-ed25519-ml-dsa-65-59kc",
-    "topic": "general"
-  },
-  {
-    "title": "Zero-Egress Atlassian Forge Security Architecture for Regulated SAP Enterprises (SOX & ISO 27001)",
-    "desc": "<p>As regulated enterprises accelerate SAP NetWeaver PI/PO to SAP Integration Suite (BTP CPI) migrations ahead of the December 31, 2027 end-",
-    "link": "https://dev.to/syncforgecloud/zero-egress-atlassian-forge-security-architecture-for-regulated-sap-enterprises-sox-iso-27001-3pp7",
-    "topic": "secops"
-  },
-  {
-    "title": "I made Valkey's old save method crash a container on purpose",
-    "desc": "<p>I keep half an eye on the Valkey blog since I wrote about its RDB compression setting a couple of months back, and a post from the 16th c",
-    "link": "https://dev.to/alexgeorgiev17/i-made-valkeys-old-save-method-crash-a-container-on-purpose-1pb5",
+    "title": "Woodpecker CI Tutorial: Self-Hosted Pipelines in Containers",
+    "desc": "<p>Woodpecker CI is a self-hosted continuous integration system with a small idea at its center: every pipeline step runs in a container ima",
+    "link": "https://dev.to/devopsjobupdates/woodpecker-ci-tutorial-self-hosted-pipelines-in-containers-14f1",
     "topic": "docker"
   },
   {
-    "title": "How to Audit GitHub Actions Workflows for Script Injection With zizmor and actionlint",
-    "desc": "<p>GitHub Actions workflow files under <code>.github/workflows/</code> are production code that executes with live credentials. Every job re",
-    "link": "https://dev.to/mango7777/how-to-audit-github-actions-workflows-for-script-injection-with-zizmor-and-actionlint-3g8",
+    "title": "Atlantis Tutorial: Run Terraform Plan and Apply From Pull Requests",
+    "desc": "<p>Atlantis is a self-hosted server that brings Terraform plan and apply into the pull request: it plans on PR changes, posts output as a co",
+    "link": "https://dev.to/devopsjobupdates/atlantis-tutorial-run-terraform-plan-and-apply-from-pull-requests-45ni",
+    "topic": "terraform"
+  },
+  {
+    "title": "pgBackRest Tutorial: PostgreSQL Backups, WAL Archiving and PITR",
+    "desc": "<p>If your PostgreSQL server disappeared in the next ten minutes, how much committed data would you lose and how long would recovery take? A",
+    "link": "https://dev.to/devopsjobupdates/pgbackrest-tutorial-postgresql-backups-wal-archiving-and-pitr-56jk",
     "topic": "general"
   },
   {
-    "title": "Building nulo.: A Minimalist Cloud NVMe VPS Panel with Flexible 2\u2013365 Day Billing, Browser SSH, and Zero-Downtime IPv4 Swap",
-    "desc": "<p>Over the past few months I built <a href=\"https://nulo-cloud.ru/?utm_source=devto&utm_medium=article&utm_campaign=launch\" rel=\"noopener n",
-    "link": "https://dev.to/siv_mak/building-nulo-a-minimalist-cloud-nvme-vps-panel-with-flexible-2-365-day-billing-browser-ssh-and-3lj7",
-    "topic": "general"
+    "title": "Teleport Tutorial: Short-Lived Certificates for SSH and Kubernetes",
+    "desc": "<p>Production access often means SSH keys copied into authorized_keys over years, a shared kubeconfig, and a VPN granting broad network reac",
+    "link": "https://dev.to/devopsjobupdates/teleport-tutorial-short-lived-certificates-for-ssh-and-kubernetes-5feo",
+    "topic": "kubernetes"
   },
   {
-    "title": "What a Model-Access Ticket Can Prove After the Client Check",
-    "desc": "<p>A teammate opens a conversation and cannot find the team model. An admin points to a saved model-editor screen as proof that access was c",
-    "link": "https://dev.to/omarkhalil795/what-a-model-access-ticket-can-prove-after-the-client-check-12n9",
-    "topic": "general"
+    "title": "Kubernetes Descheduler Tutorial: Rebalance Pods Without Downtime",
+    "desc": "<p>Kubernetes places a pod once, when it is pending, then lives with that decision. Weeks later nodes were added, pools replaced, and failur",
+    "link": "https://dev.to/devopsjobupdates/kubernetes-descheduler-tutorial-rebalance-pods-without-downtime-407h",
+    "topic": "kubernetes"
   },
   {
-    "title": "A fail-closed CI pipeline for a Flask app: scan first, OIDC, Vault, signed digests (and what I did not show)",
-    "desc": "<p>I spent December 2026 building and testing a CI/CD pipeline for a small Flask app: GitHub Actions, AWS ECR, and a local Kubernetes (kind)",
-    "link": "https://dev.to/tanayjdev/i-built-a-fail-closed-cicd-pipeline-trivy-aws-oidc-vault-sboms-and-signed-image-digests-14pn",
+    "title": "SOPS Tutorial: Encrypt Kubernetes Secrets for Git With age",
+    "desc": "<p>Every GitOps repository hits the same awkward file: a Kubernetes Secret the cluster needs, reviewers should see change, and that absolute",
+    "link": "https://dev.to/devopsjobupdates/sops-tutorial-encrypt-kubernetes-secrets-for-git-with-age-900",
+    "topic": "kubernetes"
+  },
+  {
+    "title": "A Practical Post-Quantum Readiness Checklist (OMB M-23-02 & NIST FIPS 203/204/205)",
+    "desc": "<p>Federal agencies and security-minded engineering teams are preparing for the transition to <strong>post-quantum cryptography (PQC)</stron",
+    "link": "https://dev.to/luis_12/a-practical-post-quantum-readiness-checklist-omb-m-23-02-nist-fips-203204205-kcp",
     "topic": "general"
   }
 ]
