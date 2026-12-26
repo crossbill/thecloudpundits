@@ -1,50 +1,50 @@
 [
   {
-    "title": "SeaweedFS 403 AccessDenied on PutObject \u2014 When the Keys Are Right and the Bucket Is Missing",
-    "desc": "<p><em>A field story about an S3 upload that failed with SeaweedFS 403 AccessDenied in production only \u2014 the missing bucket almost nobody su",
-    "link": "https://dev.to/daanial/seaweedfs-403-accessdenied-on-putobject-when-the-keys-are-right-and-the-bucket-is-missing-2260",
+    "title": "Why my release check failed while /ready returned 200",
+    "desc": "<p>I wanted a release check I could break on purpose. If a deployment pipeline stops on a bad build, I want to know which request failed and",
+    "link": "https://dev.to/sudiptapatra/why-my-release-check-failed-while-ready-returned-200-g8j",
     "topic": "general"
   },
   {
-    "title": "Woodpecker CI Tutorial: Self-Hosted Pipelines in Containers",
-    "desc": "<p>Woodpecker CI is a self-hosted continuous integration system with a small idea at its center: every pipeline step runs in a container ima",
-    "link": "https://dev.to/devopsjobupdates/woodpecker-ci-tutorial-self-hosted-pipelines-in-containers-14f1",
+    "title": "Your GPU container is Up but nvidia-smi says 'Failed to initialize NVML: Unknown Error' \u2014 cause and fix",
+    "desc": "<h2>\n  \n  \n  Quick answer\n</h2>\n\n<p>When a GPU container that used to work starts answering <code>Failed to initialize NVML: Unknown Error</",
+    "link": "https://dev.to/metaqsolapp/your-gpu-container-is-up-but-nvidia-smi-says-failed-to-initialize-nvml-unknown-error-cause-and-1mml",
     "topic": "docker"
   },
   {
-    "title": "Atlantis Tutorial: Run Terraform Plan and Apply From Pull Requests",
-    "desc": "<p>Atlantis is a self-hosted server that brings Terraform plan and apply into the pull request: it plans on PR changes, posts output as a co",
-    "link": "https://dev.to/devopsjobupdates/atlantis-tutorial-run-terraform-plan-and-apply-from-pull-requests-45ni",
-    "topic": "terraform"
-  },
-  {
-    "title": "pgBackRest Tutorial: PostgreSQL Backups, WAL Archiving and PITR",
-    "desc": "<p>If your PostgreSQL server disappeared in the next ten minutes, how much committed data would you lose and how long would recovery take? A",
-    "link": "https://dev.to/devopsjobupdates/pgbackrest-tutorial-postgresql-backups-wal-archiving-and-pitr-56jk",
+    "title": "Dated Log of SaaS Free Plans That Ended or Shrank (2025\u20132027 Shutdowns & Export Deadlines)",
+    "desc": "<p>I work on <a href=\"https://freshtoolslist.com\" rel=\"noopener noreferrer\">Fresh Tools List</a>, a dated directory of new software and tool",
+    "link": "https://dev.to/flowline_center_4fa2ef20e/dated-log-of-saas-free-plans-that-ended-or-shrank-2025-2027-shutdowns-export-deadlines-5ebe",
     "topic": "general"
   },
   {
-    "title": "Teleport Tutorial: Short-Lived Certificates for SSH and Kubernetes",
-    "desc": "<p>Production access often means SSH keys copied into authorized_keys over years, a shared kubeconfig, and a VPN granting broad network reac",
-    "link": "https://dev.to/devopsjobupdates/teleport-tutorial-short-lived-certificates-for-ssh-and-kubernetes-5feo",
-    "topic": "kubernetes"
+    "title": "From Scattered Scripts to a \"Molecular OS\": The Infrastructure Shift in Computational Biology",
+    "desc": "<p>Ask any computational chemist or bioinformatics engineer about their daily workflow, and you'll hear a familiar story.</p>\n\n<p>It usually",
+    "link": "https://dev.to/anas_90/from-scattered-scripts-to-a-molecular-os-the-infrastructure-shift-in-computational-biology-f73",
+    "topic": "general"
   },
   {
-    "title": "Kubernetes Descheduler Tutorial: Rebalance Pods Without Downtime",
-    "desc": "<p>Kubernetes places a pod once, when it is pending, then lives with that decision. Weeks later nodes were added, pools replaced, and failur",
-    "link": "https://dev.to/devopsjobupdates/kubernetes-descheduler-tutorial-rebalance-pods-without-downtime-407h",
-    "topic": "kubernetes"
+    "title": "Stop Claude Code, Cursor & Codex from Installing Malicious Packages (Free 13-Tool Remote MCP Server)",
+    "desc": "<p>AI coding agents like <strong>Claude Code</strong>, <strong>Cursor</strong>, and <strong>Codex</strong> run <code>npm install</code>, <co",
+    "link": "https://dev.to/pyro1121/stop-claude-code-cursor-codex-from-installing-malicious-packages-free-13-tool-remote-mcp-server-54b7",
+    "topic": "anthropic"
   },
   {
-    "title": "SOPS Tutorial: Encrypt Kubernetes Secrets for Git With age",
-    "desc": "<p>Every GitOps repository hits the same awkward file: a Kubernetes Secret the cluster needs, reviewers should see change, and that absolute",
-    "link": "https://dev.to/devopsjobupdates/sops-tutorial-encrypt-kubernetes-secrets-for-git-with-age-900",
-    "topic": "kubernetes"
+    "title": "My cron job for Friday to Sunday would never run on Debian",
+    "desc": "<p>I thought a cron line works the same on every Linux machine. It does not.</p>\n\n<p>I ran 14 schedules on Debian, Ubuntu, Fedora and Alpine",
+    "link": "https://dev.to/justbuild/my-cron-job-for-friday-to-sunday-would-never-run-on-debian-di9",
+    "topic": "general"
   },
   {
-    "title": "A Practical Post-Quantum Readiness Checklist (OMB M-23-02 & NIST FIPS 203/204/205)",
-    "desc": "<p>Federal agencies and security-minded engineering teams are preparing for the transition to <strong>post-quantum cryptography (PQC)</stron",
-    "link": "https://dev.to/luis_12/a-practical-post-quantum-readiness-checklist-omb-m-23-02-nist-fips-203204205-kcp",
+    "title": "Self-Hosted n8n in Brazil with Pix: n8n Cloud vs BRL VPS",
+    "desc": "<p>Running n8n in production from Brazil comes down to two distinct bills: n8n Cloud in euros or US dollars on an international credit card,",
+    "link": "https://dev.to/nuvits/self-hosted-n8n-in-brazil-with-pix-n8n-cloud-vs-brl-vps-1j2f",
+    "topic": "general"
+  },
+  {
+    "title": "S\u00e3o Paulo VPS: Nuvits vs Hostinger vs Locaweb vs DigitalOcean",
+    "desc": "<p>Choosing a VPS for users in Brazil comes down to four practical factors: where the hardware runs, what renewal costs after the first term",
+    "link": "https://dev.to/nuvits/sao-paulo-vps-nuvits-vs-hostinger-vs-locaweb-vs-digitalocean-4613",
     "topic": "general"
   }
 ]
