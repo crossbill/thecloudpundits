@@ -1,50 +1,50 @@
 [
   {
-    "title": "Docker Container \"unhealthy\": Why the Healthcheck Fails and Why Docker Won't Restart It",
-    "desc": "<p><em>Originally published on <a href=\"https://sysadminplaybook.com/docker/docker-container-unhealthy-healthcheck/\" rel=\"noopener noreferre",
-    "link": "https://dev.to/ooyu_a97cfac41c3/docker-container-unhealthy-why-the-healthcheck-fails-and-why-docker-wont-restart-it-50p2",
+    "title": "Which lock does your ALTER TABLE take? Measured on PostgreSQL 15 to 19",
+    "desc": "<p>Most schema changes finish in milliseconds. The danger is rarely the work itself. It is the lock.</p>\n\n<p>An <code>ALTER TABLE</code> tha",
+    "link": "https://dev.to/ricv/which-lock-does-your-alter-table-take-measured-on-postgresql-15-to-19-2220",
+    "topic": "general"
+  },
+  {
+    "title": "DockLiner: Docker deploys with automatic rollback, for people and AI assistants",
+    "desc": "<p>Updating a Docker app on your own server usually goes like this: SSH in, <code>git pull</code>, build, restart, and then find out whether",
+    "link": "https://dev.to/0xahmadyousuf/dockliner-docker-deploys-with-automatic-rollback-for-people-and-ai-assistants-2kof",
     "topic": "docker"
   },
   {
-    "title": "Practical Checklist for Launching a Fast, Secure Website in Saudi Arabia (DNS, SSL, SAR Domains & AI Search)",
-    "desc": "<p>Launching a website for a Saudi or Arabic-speaking audience is mostly about getting the boring infrastructure right before launch day. Us",
-    "link": "https://dev.to/dcs_sa/practical-checklist-for-launching-a-fast-secure-website-in-saudi-arabia-dns-ssl-sar-domains--1dfm",
+    "title": "iOS \u72ec\u4eab\u4f01\u4e1a\u7b7e\u4e0e\u5171\u4eab\u4f01\u4e1a\u7b7e\u5de5\u7a0b\u62c6\u89e3\uff1a\u8bc1\u4e66\u9694\u79bb\u673a\u5236\u3001\u8fde\u5e26\u6389\u7b7e\u6392\u67e5\u4e0e\u771f\u4f2a\u6838\u9a8c\u6e05\u5355",
+    "desc": "<p>\u5728 iOS \u5e94\u7528\u7684\u514d\u4e0a\u67b6\u5206\u53d1\u4e0e\u5185\u90e8\u6d4b\u8bd5\u5b9e\u8df5\u4e2d\uff0c\u91c7\u7528 Apple Developer Enterprise Program\uff08In-House\uff09\u8bc1\u4e66\u8fdb\u884c\u91cd\u7b7e\u540d\u662f\u6700\u5e38\u89c1\u7684\u65b9\u6848\u4e4b\u4e00\u3002\u4f46\u4e0d\u5c11\u7814\u53d1\u4e0e\u8fd0\u7ef4\u56e2\u961f\u5728\u5b9e\u9645\u90e8\u7f72\u65f6\u4f1a\u9047\u5230\u4e00\u4e2a\u56f0\u60d1\uff1a\u540c\u6837\u662f\u4f01\u4e1a\u8bc1\u4e66\u7b7e\u540d\uff0c\u4e3a\u4ec0\u4e48\u6709\u7684\u7b7e\u540d\u5305\u5728 iOS 17",
+    "link": "https://dev.to/xiangyangsign/ios-du-xiang-qi-ye-qian-yu-gong-xiang-qi-ye-qian-gong-cheng-chai-jie-zheng-shu-ge-chi-ji-zhi-lian-dai-diao-qian-pai-cha-yu-zhen-wei-he-yan-qing-dan-1cgc",
     "topic": "general"
   },
   {
-    "title": "Free Live SVG Security & AI-Readiness Badges + SPF/DMARC Checks in GitHub Actions",
-    "desc": "<p>Most security headers, TLS expiries, broken links, and <code>robots.txt</code> regressions slip into production silently because teams on",
-    "link": "https://dev.to/creasework/free-live-svg-security-ai-readiness-badges-spfdmarc-checks-in-github-actions-2c59",
-    "topic": "secops"
-  },
-  {
-    "title": "FieldDiff vs Issue History for Jira (2026): Word-Level Text Diffs Without External Data Egress",
-    "desc": "<p><em>Pricing and listing data verified December 24, 2026 (Atlassian Marketplace, 11-100 user Cloud tier).</em></p>\n\n<h2>\n  \n  \n  TL;DR Ver",
-    "link": "https://dev.to/isogramstudio/fielddiff-vs-issue-history-for-jira-2026-word-level-text-diffs-without-external-data-egress-4d03",
+    "title": "Automated DNS Record Auditing (A, AAAA, MX, TXT/SPF, and NS) via REST API",
+    "desc": "<p>DNS misconfigurations are one of the stealthiest causes of production incidents: a stray <code>TXT</code> record breaks SPF email authent",
+    "link": "https://dev.to/gugudata/automated-dns-record-auditing-a-aaaa-mx-txtspf-and-ns-via-rest-api-25kn",
     "topic": "general"
   },
   {
-    "title": "seder: Declarative In-Place Linux and Android Convergence Without Daemons",
-    "desc": "<p>Imperative setup scripts and Ansible task lists describe <em>steps</em> (\"remove package X\", \"symlink file Y\"). On a fresh install, clean",
-    "link": "https://dev.to/ben_sivan_94f68a633875c91/seder-declarative-in-place-linux-and-android-convergence-without-daemons-g51",
+    "title": "Folding at Home GPU Volunteer Guide, December 2026: How to Join with the Open Source Software Client",
+    "desc": "<p><strong>Short answer</strong>: To volunteer a GPU for Folding@home in 2026, follow 3 steps: download the free, open source client from fo",
+    "link": "https://dev.to/potluck/folding-at-home-gpu-volunteer-guide-december-2026-how-to-join-with-the-open-source-software-client-51np",
     "topic": "general"
   },
   {
-    "title": "Three GitHub Actions settings to check before your next iOS CI run",
-    "desc": "<p>When an iOS build in GitHub Actions starts taking longer or piling up runs on active pull requests, these three workflow checks are a pra",
-    "link": "https://dev.to/xenoci/three-github-actions-settings-to-check-before-your-next-ios-ci-run-40ln",
+    "title": "Six Cloud Phones, One Morning Check: 45 Lines That Catch a Drifted Shop Identity Before Buyers Do",
+    "desc": "<p>A Tuesday morning, a buyer of a stoneware teapot wrote to ask why her order confirmation said 11:40 pm when she had paid at 6:40 pm. Noth",
+    "link": "https://dev.to/growthmktg/six-cloud-phones-one-morning-check-45-lines-that-catch-a-drifted-shop-identity-before-buyers-do-e67",
     "topic": "general"
   },
   {
-    "title": "warden: Single-Loop Process Supervision, Namespaces, and Overlap-Free Timers",
-    "desc": "<p>Process supervisors usually fall into one of two extremes: heavyweight init suites spanning dozens of daemons and custom unit-file parser",
-    "link": "https://dev.to/ben_sivan_94f68a633875c91/warden-single-loop-process-supervision-namespaces-and-overlap-free-timers-fae",
+    "title": "A guard latch aborted a promotion; the delivery cadence kept waiting for it",
+    "desc": "<p>At 01:48Z on 2026-12-26 the automatic delivery cadence started promoting commit <code>a46bf349c</code>. Its checks passed. During activat",
+    "link": "https://dev.to/ilya_mozerov_867dbdd91feb/a-guard-latch-aborted-a-promotion-the-delivery-cadence-kept-waiting-for-it-1k00",
     "topic": "general"
   },
   {
-    "title": "France 2026 E-Invoicing API Guide: Validating Factur-X EN 16931 XML, EU VIES VAT & SEPA IBAN Mod-97 Without Calling an LLM",
-    "desc": "<p>France's mandatory B2B e-invoicing reform moves into production in two waves:</p>\n\n<ul>\n<li>\n<strong>September 1, 2026:</strong> Mandator",
-    "link": "https://dev.to/creasework/france-2026-e-invoicing-api-guide-validating-factur-x-en-16931-xml-eu-vies-vat-sepa-iban-mod-97-29ic",
+    "title": "My jq check printed false and still passed",
+    "desc": "<h1>\n  \n  \n  My jq check printed false and still passed\n</h1>\n\n<p>Would you let this command decide whether a whole feed is ready for a layo",
+    "link": "https://dev.to/panditshivam/my-jq-check-printed-false-and-still-passed-4fc4",
     "topic": "general"
   }
 ]
