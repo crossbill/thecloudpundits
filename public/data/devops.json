@@ -1,50 +1,50 @@
 [
   {
-    "title": "n8n WhatsApp Webhook Verify Token (2026): Fix Meta hub.challenge",
-    "desc": "<blockquote>\n<p><strong>Quick Takeaway:</strong> To resolve an n8n WhatsApp webhook verify token failure ('The callback URL or verify token ",
-    "link": "https://dev.to/so_mo_912916eaad5389ead0a/n8n-whatsapp-webhook-verify-token-2026-fix-meta-hubchallenge-4nj7",
+    "title": "Who owns TLS renewal in your cluster? cert-manager, DigiCert and Traefik",
+    "desc": "<p>Quick poll before the runbook: who owns TLS renewal in your Kubernetes cluster?</p>\n\n<p>A. cert-manager, with alerts we actually trust<br",
+    "link": "https://dev.to/devopstribune/who-owns-tls-renewal-in-your-cluster-cert-manager-digicert-and-traefik-kk6",
     "topic": "general"
   },
   {
-    "title": "docker pull adminer:latest patched nothing \u2014 check the version inside your container",
-    "desc": "<p>Adminer shipped 6.3.4 on 25 Dec 2026 fixing GHSA-ppcf-545x-q33p, a CVSS 9.8 pre-auth RCE through the login page (PDO PostgreSQL driver, n",
-    "link": "https://dev.to/phuongto/docker-pull-adminerlatest-patched-nothing-check-the-version-inside-your-container-599i",
-    "topic": "docker"
-  },
-  {
-    "title": "I Weighed \"IaC Is Dead\" Against the Case for Infrastructure Engineers in the AI Era",
-    "desc": "<p>JA version: <a href=\"https://zenn.dev/kentaro36/articles/iac-is-dead-infra-engineers-ai-era\" rel=\"noopener noreferrer\">https://zenn.dev/k",
-    "link": "https://dev.to/moruku36/i-weighed-iac-is-dead-against-the-case-for-infrastructure-engineers-in-the-ai-era-1m33",
+    "title": "PgBouncer Transaction Mode vs Session Mode: Which to Use",
+    "desc": "<p><em>Originally published on <a href=\"https://kuryzhev.cloud/2026/12/27/pgbouncer-transaction-mode-vs-session-mode-which-to-use\" rel=\"noop",
+    "link": "https://dev.to/oleksandr_kuryzhev_42873f/pgbouncer-transaction-mode-vs-session-mode-which-to-use-1lf9",
     "topic": "general"
   },
   {
-    "title": "Opsgenie End of Life: Your Options Before December 15, 2027",
-    "desc": "<p>Opsgenie end of life (EOL) is <strong><a href=\"https://www.atlassian.com/software/opsgenie/migration\" rel=\"noopener noreferrer\">December ",
-    "link": "https://dev.to/reliability-eng/opsgenie-end-of-life-your-options-before-december-15-2027-6g1",
+    "title": "Domain expiry: how not to lose a client's domain",
+    "desc": "<p><em>I'm the author of Tenium, an uptime monitoring service. This post explains why domain renewals fail, what happens after expiry, and a",
+    "link": "https://dev.to/teniumapp/domain-expiry-how-not-to-lose-a-clients-domain-d8h",
     "topic": "general"
   },
   {
-    "title": "Kafka Consumer Group Rebalancing Under Partition Skew: Lag Accumulation, Rebalance Storm, and the Static Membership Fix",
-    "desc": "<h2>\n  \n  \n  The Problem Nobody Diagnoses Until Lag Spikes\n</h2>\n\n<p>Your Kafka consumer group looks healthy in steady state: lag is bounded",
-    "link": "https://dev.to/neeraj_singhi_golang/kafka-consumer-group-rebalancing-under-partition-skew-lag-accumulation-rebalance-storm-and-the-2g66",
+    "title": "I read 14 customer bot logs and found three bugs nobody reported",
+    "desc": "<p>Fourteen bots run on one small server. The panel says for each one: running or stopped, memory, last log line. That is enough to keep the",
+    "link": "https://dev.to/mamalubitlal/i-read-14-customer-bot-logs-and-found-three-bugs-nobody-reported-242m",
     "topic": "general"
   },
   {
-    "title": "Back up before you update: a simple restore habit for a Linux VPS",
-    "desc": "<p>Most updates on a Linux server go through without trouble. The few that do not are much easier to handle when a recent backup exists and ",
-    "link": "https://dev.to/overnight_host/back-up-before-you-update-a-simple-restore-habit-for-a-linux-vps-7k3",
+    "title": "GitHub Actions Self-Hosted Runner on WSL2: How I Kept My Laravel CI Running When the Free Minutes Ran Out",
+    "desc": "<p><em>Originally published on <a href=\"https://promptpost.io/posts/self-hosted-runner\" rel=\"noopener noreferrer\">PromptPost</a>.</em></p>\n\n",
+    "link": "https://dev.to/dev_rishav/github-actions-self-hosted-runner-on-wsl2-how-i-kept-my-laravel-ci-running-when-the-free-minutes-3oab",
     "topic": "general"
   },
   {
-    "title": "Contained, clean, restored: notes on a hospital's ARTEX status page",
-    "desc": "<p>Orlando Health, a US hospital group, has had systems offline since the evening of 20 December. On 26 December its status page said that, ",
-    "link": "https://dev.to/veritaschain/contained-clean-restored-notes-on-a-hospitals-artex-status-page-19mo",
+    "title": "Prepaid vs monthly VoIP billing: the three numbers that should decide it",
+    "desc": "<p><em>Disclosure: I work on re-dial, a prepaid SIP termination provider, so I have a bias you should know about. This article was drafted w",
+    "link": "https://dev.to/redial_voip/prepaid-vs-monthly-voip-billing-the-three-numbers-that-should-decide-it-15hb",
     "topic": "general"
   },
   {
-    "title": "Understanding Terraform Cloud Run Triggers in the Associate Exam",
-    "desc": "<blockquote>\n<p>Learn how Terraform Cloud VCS integration triggers runs on push to the default branch and ace the HashiCorp Terraform Associ",
-    "link": "https://dev.to/no_by/understanding-terraform-cloud-run-triggers-in-the-associate-exam-4hhl",
-    "topic": "terraform"
+    "title": "WordPress: which versions still get updates",
+    "desc": "<p>Which versions still get updates, which only security fixes \u2014 and which none. Updated daily.</p>\n\n<p>Recommended: WordPress 7.2 (latest 7",
+    "link": "https://dev.to/mikweb2025design/wordpress-which-versions-still-get-updates-1bjb",
+    "topic": "general"
+  },
+  {
+    "title": "Can AI Predict System Failures Before They Happen?",
+    "desc": "<p><strong>Predicting failure needs two things: a warning sign in your data, and enough time to act on it.</strong> AI can help find the fir",
+    "link": "https://dev.to/mukhil_77/can-ai-predict-system-failures-before-they-happen-576a",
+    "topic": "general"
   }
 ]
