@@ -1,50 +1,50 @@
 [
   {
-    "title": "Why my release check failed while /ready returned 200",
-    "desc": "<p>I wanted a release check I could break on purpose. If a deployment pipeline stops on a bad build, I want to know which request failed and",
-    "link": "https://dev.to/sudiptapatra/why-my-release-check-failed-while-ready-returned-200-g8j",
+    "title": "n8n WhatsApp Webhook Verify Token (2026): Fix Meta hub.challenge",
+    "desc": "<blockquote>\n<p><strong>Quick Takeaway:</strong> To resolve an n8n WhatsApp webhook verify token failure ('The callback URL or verify token ",
+    "link": "https://dev.to/so_mo_912916eaad5389ead0a/n8n-whatsapp-webhook-verify-token-2026-fix-meta-hubchallenge-4nj7",
     "topic": "general"
   },
   {
-    "title": "Your GPU container is Up but nvidia-smi says 'Failed to initialize NVML: Unknown Error' \u2014 cause and fix",
-    "desc": "<h2>\n  \n  \n  Quick answer\n</h2>\n\n<p>When a GPU container that used to work starts answering <code>Failed to initialize NVML: Unknown Error</",
-    "link": "https://dev.to/metaqsolapp/your-gpu-container-is-up-but-nvidia-smi-says-failed-to-initialize-nvml-unknown-error-cause-and-1mml",
+    "title": "docker pull adminer:latest patched nothing \u2014 check the version inside your container",
+    "desc": "<p>Adminer shipped 6.3.4 on 25 Dec 2026 fixing GHSA-ppcf-545x-q33p, a CVSS 9.8 pre-auth RCE through the login page (PDO PostgreSQL driver, n",
+    "link": "https://dev.to/phuongto/docker-pull-adminerlatest-patched-nothing-check-the-version-inside-your-container-599i",
     "topic": "docker"
   },
   {
-    "title": "Dated Log of SaaS Free Plans That Ended or Shrank (2025\u20132027 Shutdowns & Export Deadlines)",
-    "desc": "<p>I work on <a href=\"https://freshtoolslist.com\" rel=\"noopener noreferrer\">Fresh Tools List</a>, a dated directory of new software and tool",
-    "link": "https://dev.to/flowline_center_4fa2ef20e/dated-log-of-saas-free-plans-that-ended-or-shrank-2025-2027-shutdowns-export-deadlines-5ebe",
+    "title": "I Weighed \"IaC Is Dead\" Against the Case for Infrastructure Engineers in the AI Era",
+    "desc": "<p>JA version: <a href=\"https://zenn.dev/kentaro36/articles/iac-is-dead-infra-engineers-ai-era\" rel=\"noopener noreferrer\">https://zenn.dev/k",
+    "link": "https://dev.to/moruku36/i-weighed-iac-is-dead-against-the-case-for-infrastructure-engineers-in-the-ai-era-1m33",
     "topic": "general"
   },
   {
-    "title": "From Scattered Scripts to a \"Molecular OS\": The Infrastructure Shift in Computational Biology",
-    "desc": "<p>Ask any computational chemist or bioinformatics engineer about their daily workflow, and you'll hear a familiar story.</p>\n\n<p>It usually",
-    "link": "https://dev.to/anas_90/from-scattered-scripts-to-a-molecular-os-the-infrastructure-shift-in-computational-biology-f73",
+    "title": "Opsgenie End of Life: Your Options Before December 15, 2027",
+    "desc": "<p>Opsgenie end of life (EOL) is <strong><a href=\"https://www.atlassian.com/software/opsgenie/migration\" rel=\"noopener noreferrer\">December ",
+    "link": "https://dev.to/reliability-eng/opsgenie-end-of-life-your-options-before-december-15-2027-6g1",
     "topic": "general"
   },
   {
-    "title": "Stop Claude Code, Cursor & Codex from Installing Malicious Packages (Free 13-Tool Remote MCP Server)",
-    "desc": "<p>AI coding agents like <strong>Claude Code</strong>, <strong>Cursor</strong>, and <strong>Codex</strong> run <code>npm install</code>, <co",
-    "link": "https://dev.to/pyro1121/stop-claude-code-cursor-codex-from-installing-malicious-packages-free-13-tool-remote-mcp-server-54b7",
-    "topic": "anthropic"
-  },
-  {
-    "title": "My cron job for Friday to Sunday would never run on Debian",
-    "desc": "<p>I thought a cron line works the same on every Linux machine. It does not.</p>\n\n<p>I ran 14 schedules on Debian, Ubuntu, Fedora and Alpine",
-    "link": "https://dev.to/justbuild/my-cron-job-for-friday-to-sunday-would-never-run-on-debian-di9",
+    "title": "Kafka Consumer Group Rebalancing Under Partition Skew: Lag Accumulation, Rebalance Storm, and the Static Membership Fix",
+    "desc": "<h2>\n  \n  \n  The Problem Nobody Diagnoses Until Lag Spikes\n</h2>\n\n<p>Your Kafka consumer group looks healthy in steady state: lag is bounded",
+    "link": "https://dev.to/neeraj_singhi_golang/kafka-consumer-group-rebalancing-under-partition-skew-lag-accumulation-rebalance-storm-and-the-2g66",
     "topic": "general"
   },
   {
-    "title": "Self-Hosted n8n in Brazil with Pix: n8n Cloud vs BRL VPS",
-    "desc": "<p>Running n8n in production from Brazil comes down to two distinct bills: n8n Cloud in euros or US dollars on an international credit card,",
-    "link": "https://dev.to/nuvits/self-hosted-n8n-in-brazil-with-pix-n8n-cloud-vs-brl-vps-1j2f",
+    "title": "Back up before you update: a simple restore habit for a Linux VPS",
+    "desc": "<p>Most updates on a Linux server go through without trouble. The few that do not are much easier to handle when a recent backup exists and ",
+    "link": "https://dev.to/overnight_host/back-up-before-you-update-a-simple-restore-habit-for-a-linux-vps-7k3",
     "topic": "general"
   },
   {
-    "title": "S\u00e3o Paulo VPS: Nuvits vs Hostinger vs Locaweb vs DigitalOcean",
-    "desc": "<p>Choosing a VPS for users in Brazil comes down to four practical factors: where the hardware runs, what renewal costs after the first term",
-    "link": "https://dev.to/nuvits/sao-paulo-vps-nuvits-vs-hostinger-vs-locaweb-vs-digitalocean-4613",
+    "title": "Contained, clean, restored: notes on a hospital's ARTEX status page",
+    "desc": "<p>Orlando Health, a US hospital group, has had systems offline since the evening of 20 December. On 26 December its status page said that, ",
+    "link": "https://dev.to/veritaschain/contained-clean-restored-notes-on-a-hospitals-artex-status-page-19mo",
     "topic": "general"
+  },
+  {
+    "title": "Understanding Terraform Cloud Run Triggers in the Associate Exam",
+    "desc": "<blockquote>\n<p>Learn how Terraform Cloud VCS integration triggers runs on push to the default branch and ace the HashiCorp Terraform Associ",
+    "link": "https://dev.to/no_by/understanding-terraform-cloud-run-triggers-in-the-associate-exam-4hhl",
+    "topic": "terraform"
   }
 ]
