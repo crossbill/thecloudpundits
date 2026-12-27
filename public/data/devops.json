@@ -1,50 +1,50 @@
 [
   {
-    "title": "The preview is green. Is it even running your commit?",
-    "desc": "<p>I work on ContextQA's Testing Lab. We made a small exercise around a release check I want a CI job to answer before I trust its test resu",
-    "link": "https://dev.to/barotdeep/the-preview-is-green-is-it-even-running-your-commit-l87",
+    "title": "2026 Practical Guide: Hardening Google Workspace, GCP Accounts & 2FA for Indie Developers",
+    "desc": "<p>Managing Google accounts, Google Cloud Platform (GCP) projects, and Search Console properties cleanly is one of those unglamorous DevOps ",
+    "link": "https://dev.to/awicesjpzmrn/2026-practical-guide-hardening-google-workspace-gcp-accounts-2fa-for-indie-developers-1acf",
+    "topic": "gcp"
+  },
+  {
+    "title": "A Secure Boot certificate is not forever: what expired in June, and what to check before it breaks a build",
+    "desc": "<p>A Secure Boot certificate is not forever, and most people found out in June. The Microsoft certificates that sign the boot components on ",
+    "link": "https://dev.to/raghdaosama/a-secure-boot-certificate-is-not-forever-what-expired-in-june-and-what-to-check-before-it-breaks-500",
     "topic": "general"
   },
   {
-    "title": "The Network Died Twice Tonight. My Offline Fallback Kept Working.",
-    "desc": "<p>Tonight the network on my box went down twice \u2014 once in the early afternoon, once again late at night. Same failure signature every time:",
-    "link": "https://dev.to/kaizhou_sec/the-network-died-twice-tonight-my-offline-fallback-kept-working-p2g",
+    "title": "My Minecraft server template had 0% health: the Java heap was bigger than the container",
+    "desc": "<p>I maintain an unofficial Minecraft (Paper) template on Railway. It worked in every test I ran. Then its first real user deployed it, and ",
+    "link": "https://dev.to/talha_ramzan_3878156fea8c/my-minecraft-server-template-had-0-health-the-java-heap-was-bigger-than-the-container-1hl2",
+    "topic": "docker"
+  },
+  {
+    "title": "Before upgrading Python, check the interpreter your application actually runs",
+    "desc": "<p>A successful <code>python --version</code> in your laptop terminal says nothing about the interpreter used by a worker, a container, or a",
+    "link": "https://dev.to/ricco020/before-upgrading-python-check-the-interpreter-your-application-actually-runs-87f",
     "topic": "general"
   },
   {
-    "title": "Building a Self-Healing Enterprise AIOps Platform: From Runtime Exception to Verified Code Patch",
-    "desc": "<h2>\n  \n  \n  Building a Self-Healing Enterprise AIOps Platform: From Runtime Exception to Verified Code Patch\n</h2>\n\n<p><em>An end-to-end ar",
-    "link": "https://dev.to/htotapally/building-a-self-healing-enterprise-aiops-platform-from-runtime-exception-to-verified-code-patch-2m6d",
+    "title": "AI Agent Model Deprecation: Regression-Test Data Extraction",
+    "desc": "<h1>\n  \n  \n  AI Agent Model Deprecation: Regression-Test Data Extraction\n</h1>\n\n<p>A production agent that reads supplier documents, invoice",
+    "link": "https://dev.to/botslavehq/ai-agent-model-deprecation-regression-test-data-extraction-33hh",
     "topic": "general"
   },
   {
-    "title": "A Claude Code .env hook: 3 of 3 hand-made leaks denied",
-    "desc": "<p>A Claude Code hook denied 3 of 3 hand-made calls carrying a <code>.env</code> value, and its one false positive, a public test hash, took",
-    "link": "https://dev.to/agentshipped/a-claude-code-env-hook-3-of-3-hand-made-leaks-denied-2993",
-    "topic": "anthropic"
+    "title": "How to set hard spend limits on AI coding agents before you leave a run going overnight",
+    "desc": "<p>Leaving a coding agent running overnight is handy until you check the bill. The catch is that a lot of \"limits\" only send an email. The r",
+    "link": "https://dev.to/agentrank/how-to-set-hard-spend-limits-on-ai-coding-agents-before-you-leave-a-run-going-overnight-5ccb",
+    "topic": "general"
   },
   {
-    "title": "Learning DevOps #3: Running a Nexus Artifact Repository on AWS EC2",
-    "desc": "<p>In <a href=\"https://dev.to/stmakori/learning-devops-2-deploying-a-java-react-app-on-aws-ec2-5ehh\">#2</a> I built a jar on my laptop and c",
-    "link": "https://dev.to/stmakori/learning-devops-3-running-a-nexus-artifact-repository-on-aws-ec2-3im5",
-    "topic": "aws"
+    "title": "systemd template units: what do %i and %I actually contain?",
+    "desc": "<p>A template lets one unit file run several named instances. The name after <code>@</code> identifies the instance. systemd also expands sp",
+    "link": "https://dev.to/ricco020/systemd-template-units-what-do-i-and-i-actually-contain-4fgl",
+    "topic": "general"
   },
   {
-    "title": "AWS Lambda Pricing: What You Pay and How to Cut the Bill",
-    "desc": "<p>AWS Lambda pricing has 2 main meters: a price per request and a price for every millisecond your code runs, multiplied by the memory you ",
-    "link": "https://dev.to/meteorops/aws-lambda-pricing-what-you-pay-and-how-to-cut-the-bill-2gmn",
-    "topic": "aws"
-  },
-  {
-    "title": "AWS Generative AI Developer Professional (AIP-C01): Full 5-Domain Breakdown for $300 Exam Prep",
-    "desc": "<p>AWS Certified Generative AI Developer \u2013 Professional (AIP-C01) is AWS's $300 flagship certification for engineers taking LLMs beyond toy ",
-    "link": "https://dev.to/gabriel_nio/aws-generative-ai-developer-professional-aip-c01-full-5-domain-breakdown-for-300-exam-prep-5dap",
-    "topic": "aws"
-  },
-  {
-    "title": "RAG vs Fine-Tuning vs Prompt Engineering on AWS AIF-C01: Cost, Accuracy, and Latency Trade-offs",
-    "desc": "<p>Almost every AWS AI Practitioner (AIF-C01) exam tests whether you jump straight to expensive model training when a cheaper, faster techni",
-    "link": "https://dev.to/gabriel_nio/rag-vs-fine-tuning-vs-prompt-engineering-on-aws-aif-c01-cost-accuracy-and-latency-trade-offs-5dm5",
-    "topic": "aws"
+    "title": "Nmap Authorized Audit Cheat Sheet (Practical Network Discovery Reference)",
+    "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cfor",
+    "link": "https://dev.to/oualid_lamzawak_1f5c58638/nmap-authorized-audit-cheat-sheet-practical-network-discovery-reference-383p",
+    "topic": "general"
   }
 ]
