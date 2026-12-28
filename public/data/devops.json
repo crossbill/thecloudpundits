@@ -1,50 +1,50 @@
 [
   {
-    "title": "2026 Practical Guide: Hardening Google Workspace, GCP Accounts & 2FA for Indie Developers",
-    "desc": "<p>Managing Google accounts, Google Cloud Platform (GCP) projects, and Search Console properties cleanly is one of those unglamorous DevOps ",
-    "link": "https://dev.to/awicesjpzmrn/2026-practical-guide-hardening-google-workspace-gcp-accounts-2fa-for-indie-developers-1acf",
-    "topic": "gcp"
-  },
-  {
-    "title": "A Secure Boot certificate is not forever: what expired in June, and what to check before it breaks a build",
-    "desc": "<p>A Secure Boot certificate is not forever, and most people found out in June. The Microsoft certificates that sign the boot components on ",
-    "link": "https://dev.to/raghdaosama/a-secure-boot-certificate-is-not-forever-what-expired-in-june-and-what-to-check-before-it-breaks-500",
+    "title": "CodePush Is Retired: What OTA Options Are Left for Bare React Native in 2026",
+    "desc": "<p>Microsoft retired Visual Studio App Center, and hosted CodePush with it, on <strong>March 31, 2025</strong>. If you run a bare React Nati",
+    "link": "https://dev.to/jadenvo259/codepush-is-retired-what-ota-options-are-left-for-bare-react-native-in-2026-48g1",
     "topic": "general"
   },
   {
-    "title": "My Minecraft server template had 0% health: the Java heap was bigger than the container",
-    "desc": "<p>I maintain an unofficial Minecraft (Paper) template on Railway. It worked in every test I ran. Then its first real user deployed it, and ",
-    "link": "https://dev.to/talha_ramzan_3878156fea8c/my-minecraft-server-template-had-0-health-the-java-heap-was-bigger-than-the-container-1hl2",
+    "title": "git push --force-with-lease ainda pode sobrescrever o commit de um colega depois do git fetch",
+    "desc": "<p><strong>TL;DR</strong></p>\n\n<ul>\n<li>Sem um valor expl\u00edcito, <code>git push --force-with-lease</code> compara o remoto com a sua <strong>",
+    "link": "https://dev.to/guih/git-push-force-with-lease-ainda-pode-sobrescrever-o-commit-de-um-colega-depois-do-git-fetch-43p3",
+    "topic": "general"
+  },
+  {
+    "title": "git push --force-with-lease can still overwrite a teammate's commit after git fetch",
+    "desc": "<p><strong>TL;DR</strong></p>\n\n<ul>\n<li>Without an explicit value, <code>git push --force-with-lease</code> compares the remote against your",
+    "link": "https://dev.to/guih/git-push-force-with-lease-can-still-overwrite-a-teammates-commit-after-git-fetch-3f16",
+    "topic": "general"
+  },
+  {
+    "title": "Your Minute Window Closed at :00 With 73% of Its Spans. One Span Stamped 90 Minutes Ahead Erased 210 Minutes.",
+    "desc": "<p>A one-minute dashboard looks like a fact. It is a decision: when you stop waiting for spans that have already happened but have not arriv",
+    "link": "https://dev.to/yuya_ai_lab/your-minute-window-closed-at-00-with-73-of-its-spans-one-span-stamped-90-minutes-ahead-erased-44h7",
+    "topic": "general"
+  },
+  {
+    "title": "Detecting Silent LLM API Downgrades and Quantization with a 4-Layer Fingerprinting Engine",
+    "desc": "<p>If you route production traffic through third-party LLM gateways, aggregators, or multi-provider resellers, you eventually run into an un",
+    "link": "https://dev.to/yingwei_le/detecting-silent-llm-api-downgrades-and-quantization-with-a-4-layer-fingerprinting-engine-121e",
+    "topic": "general"
+  },
+  {
+    "title": "\"Illegal instruction (core dumped)\" on AWS Graviton or a Raspberry Pi 4: checking aarch64 Python wheels for LSE and SVE before you ship",
+    "desc": "<p><em>AI disclosure: this article was written with AI assistance. We maintain the tool it describes, <a href=\"https://github.com/clearlinet",
+    "link": "https://dev.to/clearlinetools/illegal-instruction-core-dumped-on-aws-graviton-or-a-raspberry-pi-4-checking-aarch64-python-18j7",
+    "topic": "aws"
+  },
+  {
+    "title": "SOC 2 evidence for Linux servers: what the auditor asks for, and the commands that produce it",
+    "desc": "<p>I went to pull a login history from one of our Debian 13 servers and got <code>last: command not found</code>. Debian 13 removed <code>la",
+    "link": "https://dev.to/als-ops/soc-2-evidence-for-linux-servers-what-the-auditor-asks-for-and-the-commands-that-produce-it-10n",
+    "topic": "general"
+  },
+  {
+    "title": "Docker Build Cache: Why One Changed COPY Line Rebuilds Every RUN After It",
+    "desc": "<h2>\n  \n  \n  Why Docker cache questions keep appearing on exams\n</h2>\n\n<p>Docker build cache is one of those topics that seems trivial until",
+    "link": "https://dev.to/no_by/docker-build-cache-why-one-changed-copy-line-rebuilds-every-run-after-it-4f3i",
     "topic": "docker"
-  },
-  {
-    "title": "Before upgrading Python, check the interpreter your application actually runs",
-    "desc": "<p>A successful <code>python --version</code> in your laptop terminal says nothing about the interpreter used by a worker, a container, or a",
-    "link": "https://dev.to/ricco020/before-upgrading-python-check-the-interpreter-your-application-actually-runs-87f",
-    "topic": "general"
-  },
-  {
-    "title": "AI Agent Model Deprecation: Regression-Test Data Extraction",
-    "desc": "<h1>\n  \n  \n  AI Agent Model Deprecation: Regression-Test Data Extraction\n</h1>\n\n<p>A production agent that reads supplier documents, invoice",
-    "link": "https://dev.to/botslavehq/ai-agent-model-deprecation-regression-test-data-extraction-33hh",
-    "topic": "general"
-  },
-  {
-    "title": "How to set hard spend limits on AI coding agents before you leave a run going overnight",
-    "desc": "<p>Leaving a coding agent running overnight is handy until you check the bill. The catch is that a lot of \"limits\" only send an email. The r",
-    "link": "https://dev.to/agentrank/how-to-set-hard-spend-limits-on-ai-coding-agents-before-you-leave-a-run-going-overnight-5ccb",
-    "topic": "general"
-  },
-  {
-    "title": "systemd template units: what do %i and %I actually contain?",
-    "desc": "<p>A template lets one unit file run several named instances. The name after <code>@</code> identifies the instance. systemd also expands sp",
-    "link": "https://dev.to/ricco020/systemd-template-units-what-do-i-and-i-actually-contain-4fgl",
-    "topic": "general"
-  },
-  {
-    "title": "Nmap Authorized Audit Cheat Sheet (Practical Network Discovery Reference)",
-    "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cfor",
-    "link": "https://dev.to/oualid_lamzawak_1f5c58638/nmap-authorized-audit-cheat-sheet-practical-network-discovery-reference-383p",
-    "topic": "general"
   }
 ]
