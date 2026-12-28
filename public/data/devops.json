@@ -1,50 +1,50 @@
 [
   {
-    "title": "Running a Three-Department Stock Research DAG With WhatBark stock-lite",
-    "desc": "<p>Last week I wanted a repeatable way to research a single stock without pasting prompts into three chat windows. I wanted the fundamentals",
-    "link": "https://dev.to/whatbark/running-a-three-department-stock-research-dag-with-whatbark-stock-lite-54i3",
+    "title": "How I passed the Terraform Associate with an AI tutor, a home trainer and a few tiny games",
+    "desc": "<p>On 28 December 2026 the result screen said <strong>Pass</strong>: HashiCorp Certified Terraform Associate.</p>\n\n<p>Ten weeks earlier I wa",
+    "link": "https://dev.to/laurent_quastana/how-i-passed-the-terraform-associate-with-an-ai-tutor-a-home-trainer-and-a-few-tiny-games-3a21",
+    "topic": "terraform"
+  },
+  {
+    "title": "Show DEV: Planrim \u2014 a beta tool for Terraform security reviews",
+    "desc": "<p>I\u2019m building Planrim, an early-stage tool to help cloud and DevOps engineers review Terraform pull requests for unintended internet-to-da",
+    "link": "https://dev.to/usman3898/show-dev-planrim-a-beta-tool-for-terraform-security-reviews-4kk2",
+    "topic": "terraform"
+  },
+  {
+    "title": "Why an Editor Screenshot Cannot Close a Model Offboarding Ticket",
+    "desc": "<p>A team may try to close an offboarding ticket for a shared AI model by attaching an admin screenshot that shows empty group and member li",
+    "link": "https://dev.to/yukihuang840/why-an-editor-screenshot-cannot-close-a-model-offboarding-ticket-2apg",
     "topic": "general"
   },
   {
-    "title": "How to Connect AWS SNS to Lambda Reliably",
-    "desc": "<p>Hooking an SNS topic to a Lambda function takes two CLI commands. The hard part comes later, when an event goes missing and you have to w",
-    "link": "https://dev.to/vitaly_bykov_dd10957baace/how-to-connect-aws-sns-to-lambda-reliably-12na",
-    "topic": "aws"
+    "title": "HCP Terraform vs Pulumi vs Spacelift: Pricing Teardown",
+    "desc": "<p>Three infrastructure-as-code platforms, three incompatible meters. <a href=\"https://www.hashicorp.com/en/products/terraform/pricing\" rel=",
+    "link": "https://dev.to/neotsangbrief/hcp-terraform-vs-pulumi-vs-spacelift-pricing-teardown-55hd",
+    "topic": "terraform"
   },
   {
-    "title": "AWS Site-to-Site VPN: Hardening and Redundancy",
-    "desc": "<p>Getting an AWS Site-to-Site VPN tunnel to come up is the easy part. Keeping it secure, redundant and observable is where most setups fall",
-    "link": "https://dev.to/vitaly_bykov_dd10957baace/aws-site-to-site-vpn-hardening-and-redundancy-2o5a",
-    "topic": "aws"
-  },
-  {
-    "title": "Fire Risk Assessment London: Build a Facilities Risk Tracker for IT Teams",
-    "desc": "<p>When an engineering team works in a London office, even good incident-management tools rarely cover the building itself. A <a href=\"https",
-    "link": "https://dev.to/office_compliancemanagem/fire-risk-assessment-london-build-a-facilities-risk-tracker-for-it-teams-a51",
+    "title": "I indexed 1,846 VPS plans, 570 GPU routes, and 512 LLM APIs. Here are the actual 2026 price floors.",
+    "desc": "<p>I got tired of hosting pricing pages hiding annual lock-ins, renewal jumps, and regional markups behind \"$0.99/mo*\" banners.</p>\n\n<p>So I",
+    "link": "https://dev.to/offersninja/i-indexed-1846-vps-plans-570-gpu-routes-and-512-llm-apis-here-are-the-actual-2026-price-floors-ce2",
     "topic": "general"
   },
   {
-    "title": "Exporting Amazon RDS Data to S3",
-    "desc": "<p>When someone asks me to \"export RDS to S3\", my first question is always: what for? The phrase covers several different needs: analytics o",
-    "link": "https://dev.to/vitaly_bykov_dd10957baace/exporting-amazon-rds-data-to-s3-4gpc",
+    "title": "Direct Grant or Group Membership? A Least-Privilege Check",
+    "desc": "<p>A request for one model can be satisfied in two different editor-level places in MonkeyAI: add the member to a group that already has the",
+    "link": "https://dev.to/jamescooper313/direct-grant-or-group-membership-a-least-privilege-check-5b35",
     "topic": "general"
   },
   {
-    "title": "HTTP 503 Service Unavailable: causes & fix",
-    "desc": "<p>The service is temporarily unavailable. First find out who generates the 503: nginx itself (rate limit, return 503), the application (mai",
-    "link": "https://dev.to/mikweb2025design/http-503-service-unavailable-causes-fix-2ham",
+    "title": "MonkeyAI: The 'Grant' in Billing Isn't an Access Grant",
+    "desc": "<p>A support queue for a self-hosted AI workspace can receive two tickets with almost the same wording: 'The Atlas grant is missing.' One co",
+    "link": "https://dev.to/hiroshinguyen225/monkeyai-the-grant-in-billing-isnt-an-access-grant-dbe",
     "topic": "general"
   },
   {
-    "title": "journalctl in practice: filter your logs instead of scrolling forever",
-    "desc": "<p>\u201cThe site has been down since lunchtime and there's nothing in the log.\u201d Usually there is a lot in the log \u2013 just not on the first screen",
-    "link": "https://dev.to/mikweb2025design/journalctl-in-practice-filter-your-logs-instead-of-scrolling-forever-e8e",
-    "topic": "general"
-  },
-  {
-    "title": "Neutrino Hub 4-3: Let Your AI Agent Work Across All Your Computers: SSH, Remote Debugging and Permissions",
-    "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cfor",
-    "link": "https://dev.to/iffix/neutrino-hub-4-3-let-your-ai-agent-work-across-all-your-computers-ssh-remote-debugging-and-1859",
-    "topic": "general"
+    "title": "7 Anti-Patterns That Ruin Your CLAUDE.md",
+    "desc": "<p><code>CLAUDE.md</code> is loaded into the context window at the start of every conversation. A 700-line <code>CLAUDE.md</code> burns roug",
+    "link": "https://dev.to/hippo0913/7-anti-patterns-that-ruin-your-claudemd-2p4j",
+    "topic": "anthropic"
   }
 ]

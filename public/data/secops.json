@@ -1,5 +1,29 @@
 [
   {
+    "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+    "desc": "<p>An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories.</p>\n<",
+    "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+    "topic": "secops"
+  },
+  {
+    "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+    "desc": "<p>The company said \u201climited information\u201d about some customers was accessed and that affected users were told by email.</p>\n<p>The post <a h",
+    "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+    "topic": "secops"
+  },
+  {
+    "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+    "desc": "<p>The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company\u2019s US governmen",
+    "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+    "topic": "secops"
+  },
+  {
+    "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+    "desc": "<p>The court said the use of the smart glasses with built-in cameras can lead to \u201clarge-scale and structural\u201d privacy breaches.</p>\n<p>The p",
+    "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+    "topic": "general"
+  },
+  {
     "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
     "desc": "<p>PaperCut recommends disconnecting servers from the internet until patches are released on December 28.</p>\n<p>The post <a href=\"https://w",
     "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
@@ -22,29 +46,5 @@
     "desc": "<p>The vulnerabilities could allow attackers to create administrator accounts and use them to access the application.</p>\n<p>The post <a hre",
     "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
     "topic": "general"
-  },
-  {
-    "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
-    "desc": "<p>The vulnerabilities allow attackers to execute OS commands and obtain sensitive information.</p>\n<p>The post <a href=\"https://www.securit",
-    "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
-    "topic": "secops"
-  },
-  {
-    "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-    "desc": "<p>A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB\u2019s development, CI/CD, and production environments.</p>\n<p",
-    "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-    "topic": "secops"
-  },
-  {
-    "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-    "desc": "<p>The acquisition will bring Terra\u2019s AI-powered penetration testing and red teaming capabilities to the Cortex platform.</p>\n<p>The post <a",
-    "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-    "topic": "secops"
-  },
-  {
-    "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic\u2019s AI Scanner",
-    "desc": "<p>Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic\u2019s OSS Scanner since October.</p>\n<p>T",
-    "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-    "topic": "anthropic"
   }
 ]
