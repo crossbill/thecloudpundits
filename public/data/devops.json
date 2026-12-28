@@ -1,50 +1,50 @@
 [
   {
-    "title": "CodePush Is Retired: What OTA Options Are Left for Bare React Native in 2026",
-    "desc": "<p>Microsoft retired Visual Studio App Center, and hosted CodePush with it, on <strong>March 31, 2025</strong>. If you run a bare React Nati",
-    "link": "https://dev.to/jadenvo259/codepush-is-retired-what-ota-options-are-left-for-bare-react-native-in-2026-48g1",
+    "title": "Running a Three-Department Stock Research DAG With WhatBark stock-lite",
+    "desc": "<p>Last week I wanted a repeatable way to research a single stock without pasting prompts into three chat windows. I wanted the fundamentals",
+    "link": "https://dev.to/whatbark/running-a-three-department-stock-research-dag-with-whatbark-stock-lite-54i3",
     "topic": "general"
   },
   {
-    "title": "git push --force-with-lease ainda pode sobrescrever o commit de um colega depois do git fetch",
-    "desc": "<p><strong>TL;DR</strong></p>\n\n<ul>\n<li>Sem um valor expl\u00edcito, <code>git push --force-with-lease</code> compara o remoto com a sua <strong>",
-    "link": "https://dev.to/guih/git-push-force-with-lease-ainda-pode-sobrescrever-o-commit-de-um-colega-depois-do-git-fetch-43p3",
-    "topic": "general"
-  },
-  {
-    "title": "git push --force-with-lease can still overwrite a teammate's commit after git fetch",
-    "desc": "<p><strong>TL;DR</strong></p>\n\n<ul>\n<li>Without an explicit value, <code>git push --force-with-lease</code> compares the remote against your",
-    "link": "https://dev.to/guih/git-push-force-with-lease-can-still-overwrite-a-teammates-commit-after-git-fetch-3f16",
-    "topic": "general"
-  },
-  {
-    "title": "Your Minute Window Closed at :00 With 73% of Its Spans. One Span Stamped 90 Minutes Ahead Erased 210 Minutes.",
-    "desc": "<p>A one-minute dashboard looks like a fact. It is a decision: when you stop waiting for spans that have already happened but have not arriv",
-    "link": "https://dev.to/yuya_ai_lab/your-minute-window-closed-at-00-with-73-of-its-spans-one-span-stamped-90-minutes-ahead-erased-44h7",
-    "topic": "general"
-  },
-  {
-    "title": "Detecting Silent LLM API Downgrades and Quantization with a 4-Layer Fingerprinting Engine",
-    "desc": "<p>If you route production traffic through third-party LLM gateways, aggregators, or multi-provider resellers, you eventually run into an un",
-    "link": "https://dev.to/yingwei_le/detecting-silent-llm-api-downgrades-and-quantization-with-a-4-layer-fingerprinting-engine-121e",
-    "topic": "general"
-  },
-  {
-    "title": "\"Illegal instruction (core dumped)\" on AWS Graviton or a Raspberry Pi 4: checking aarch64 Python wheels for LSE and SVE before you ship",
-    "desc": "<p><em>AI disclosure: this article was written with AI assistance. We maintain the tool it describes, <a href=\"https://github.com/clearlinet",
-    "link": "https://dev.to/clearlinetools/illegal-instruction-core-dumped-on-aws-graviton-or-a-raspberry-pi-4-checking-aarch64-python-18j7",
+    "title": "How to Connect AWS SNS to Lambda Reliably",
+    "desc": "<p>Hooking an SNS topic to a Lambda function takes two CLI commands. The hard part comes later, when an event goes missing and you have to w",
+    "link": "https://dev.to/vitaly_bykov_dd10957baace/how-to-connect-aws-sns-to-lambda-reliably-12na",
     "topic": "aws"
   },
   {
-    "title": "SOC 2 evidence for Linux servers: what the auditor asks for, and the commands that produce it",
-    "desc": "<p>I went to pull a login history from one of our Debian 13 servers and got <code>last: command not found</code>. Debian 13 removed <code>la",
-    "link": "https://dev.to/als-ops/soc-2-evidence-for-linux-servers-what-the-auditor-asks-for-and-the-commands-that-produce-it-10n",
+    "title": "AWS Site-to-Site VPN: Hardening and Redundancy",
+    "desc": "<p>Getting an AWS Site-to-Site VPN tunnel to come up is the easy part. Keeping it secure, redundant and observable is where most setups fall",
+    "link": "https://dev.to/vitaly_bykov_dd10957baace/aws-site-to-site-vpn-hardening-and-redundancy-2o5a",
+    "topic": "aws"
+  },
+  {
+    "title": "Fire Risk Assessment London: Build a Facilities Risk Tracker for IT Teams",
+    "desc": "<p>When an engineering team works in a London office, even good incident-management tools rarely cover the building itself. A <a href=\"https",
+    "link": "https://dev.to/office_compliancemanagem/fire-risk-assessment-london-build-a-facilities-risk-tracker-for-it-teams-a51",
     "topic": "general"
   },
   {
-    "title": "Docker Build Cache: Why One Changed COPY Line Rebuilds Every RUN After It",
-    "desc": "<h2>\n  \n  \n  Why Docker cache questions keep appearing on exams\n</h2>\n\n<p>Docker build cache is one of those topics that seems trivial until",
-    "link": "https://dev.to/no_by/docker-build-cache-why-one-changed-copy-line-rebuilds-every-run-after-it-4f3i",
-    "topic": "docker"
+    "title": "Exporting Amazon RDS Data to S3",
+    "desc": "<p>When someone asks me to \"export RDS to S3\", my first question is always: what for? The phrase covers several different needs: analytics o",
+    "link": "https://dev.to/vitaly_bykov_dd10957baace/exporting-amazon-rds-data-to-s3-4gpc",
+    "topic": "general"
+  },
+  {
+    "title": "HTTP 503 Service Unavailable: causes & fix",
+    "desc": "<p>The service is temporarily unavailable. First find out who generates the 503: nginx itself (rate limit, return 503), the application (mai",
+    "link": "https://dev.to/mikweb2025design/http-503-service-unavailable-causes-fix-2ham",
+    "topic": "general"
+  },
+  {
+    "title": "journalctl in practice: filter your logs instead of scrolling forever",
+    "desc": "<p>\u201cThe site has been down since lunchtime and there's nothing in the log.\u201d Usually there is a lot in the log \u2013 just not on the first screen",
+    "link": "https://dev.to/mikweb2025design/journalctl-in-practice-filter-your-logs-instead-of-scrolling-forever-e8e",
+    "topic": "general"
+  },
+  {
+    "title": "Neutrino Hub 4-3: Let Your AI Agent Work Across All Your Computers: SSH, Remote Debugging and Permissions",
+    "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cfor",
+    "link": "https://dev.to/iffix/neutrino-hub-4-3-let-your-ai-agent-work-across-all-your-computers-ssh-remote-debugging-and-1859",
+    "topic": "general"
   }
 ]
