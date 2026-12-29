@@ -1,5 +1,23 @@
 [
   {
+    "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+    "desc": "<p>Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments.</p>\n<p>The post <a href=\"https://www.secu",
+    "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+    "topic": "general"
+  },
+  {
+    "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+    "desc": "<p>PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution.</p>\n<p>The post <a href=\"",
+    "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+    "topic": "general"
+  },
+  {
+    "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+    "desc": "<p>The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack.</p>\n<",
+    "link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+    "topic": "secops"
+  },
+  {
     "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
     "desc": "<p>An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories.</p>\n<",
     "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
@@ -28,23 +46,5 @@
     "desc": "<p>PaperCut recommends disconnecting servers from the internet until patches are released on December 28.</p>\n<p>The post <a href=\"https://w",
     "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
     "topic": "secops"
-  },
-  {
-    "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-    "desc": "<p>Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces.</p>\n<p",
-    "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
-    "topic": "secops"
-  },
-  {
-    "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-    "desc": "<p>Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB ",
-    "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-    "topic": "general"
-  },
-  {
-    "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-    "desc": "<p>The vulnerabilities could allow attackers to create administrator accounts and use them to access the application.</p>\n<p>The post <a hre",
-    "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
-    "topic": "general"
   }
 ]
