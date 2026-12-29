@@ -1,50 +1,50 @@
 [
   {
-    "title": "How I passed the Terraform Associate with an AI tutor, a home trainer and a few tiny games",
-    "desc": "<p>On 28 December 2026 the result screen said <strong>Pass</strong>: HashiCorp Certified Terraform Associate.</p>\n\n<p>Ten weeks earlier I wa",
-    "link": "https://dev.to/laurent_quastana/how-i-passed-the-terraform-associate-with-an-ai-tutor-a-home-trainer-and-a-few-tiny-games-3a21",
-    "topic": "terraform"
-  },
-  {
-    "title": "Show DEV: Planrim \u2014 a beta tool for Terraform security reviews",
-    "desc": "<p>I\u2019m building Planrim, an early-stage tool to help cloud and DevOps engineers review Terraform pull requests for unintended internet-to-da",
-    "link": "https://dev.to/usman3898/show-dev-planrim-a-beta-tool-for-terraform-security-reviews-4kk2",
-    "topic": "terraform"
-  },
-  {
-    "title": "Why an Editor Screenshot Cannot Close a Model Offboarding Ticket",
-    "desc": "<p>A team may try to close an offboarding ticket for a shared AI model by attaching an admin screenshot that shows empty group and member li",
-    "link": "https://dev.to/yukihuang840/why-an-editor-screenshot-cannot-close-a-model-offboarding-ticket-2apg",
+    "title": "Constant-Time Verification Failures in Polyglot Receivers: Length Leaks, Base64 Padding, and Encoding Bugs",
+    "desc": "<p>Cryptographic verification looks like a solved problem: compute a MAC, call a constant-time comparison helper, and reject mismatches. The",
+    "link": "https://dev.to/instawebhook/constant-time-verification-failures-in-polyglot-receivers-length-leaks-base64-padding-and-5dm6",
     "topic": "general"
   },
   {
-    "title": "HCP Terraform vs Pulumi vs Spacelift: Pricing Teardown",
-    "desc": "<p>Three infrastructure-as-code platforms, three incompatible meters. <a href=\"https://www.hashicorp.com/en/products/terraform/pricing\" rel=",
-    "link": "https://dev.to/neotsangbrief/hcp-terraform-vs-pulumi-vs-spacelift-pricing-teardown-55hd",
-    "topic": "terraform"
-  },
-  {
-    "title": "I indexed 1,846 VPS plans, 570 GPU routes, and 512 LLM APIs. Here are the actual 2026 price floors.",
-    "desc": "<p>I got tired of hosting pricing pages hiding annual lock-ins, renewal jumps, and regional markups behind \"$0.99/mo*\" banners.</p>\n\n<p>So I",
-    "link": "https://dev.to/offersninja/i-indexed-1846-vps-plans-570-gpu-routes-and-512-llm-apis-here-are-the-actual-2026-price-floors-ce2",
+    "title": "Gmail\u2019s January 2027 Cutoff: How the POP and Gmailify Retirements Can Break Client Renewal Notices",
+    "desc": "<p>Many small businesses and agencies have long relied on a simple setup: a custom-domain mailbox such as <code>admin@clientdomain.com</code",
+    "link": "https://dev.to/instarenewal/gmails-january-2027-cutoff-how-the-pop-and-gmailify-retirements-can-break-client-renewal-notices-3b38",
     "topic": "general"
   },
   {
-    "title": "Direct Grant or Group Membership? A Least-Privilege Check",
-    "desc": "<p>A request for one model can be satisfied in two different editor-level places in MonkeyAI: add the member to a group that already has the",
-    "link": "https://dev.to/jamescooper313/direct-grant-or-group-membership-a-least-privilege-check-5b35",
+    "title": "How to Review Code as AI Speeds Up Coding",
+    "desc": "<p>AI tools can now write code changes in minutes. <strong>My concern is what happens next:</strong> can another engineer understand why the",
+    "link": "https://dev.to/jamesjf7/how-to-review-code-as-ai-speeds-up-coding-ko6",
     "topic": "general"
   },
   {
-    "title": "MonkeyAI: The 'Grant' in Billing Isn't an Access Grant",
-    "desc": "<p>A support queue for a self-hosted AI workspace can receive two tickets with almost the same wording: 'The Atlas grant is missing.' One co",
-    "link": "https://dev.to/hiroshinguyen225/monkeyai-the-grant-in-billing-isnt-an-access-grant-dbe",
+    "title": "Ph\u00e2n t\u00edch K\u1ef9 thu\u1eadt: Windows 11 Home vs Pro cho Doanh nghi\u1ec7p & L\u1eadp tr\u00ecnh vi\u00ean",
+    "desc": "<h1>\n  \n  \n  Ph\u00e2n t\u00edch K\u1ef9 thu\u1eadt: Windows 11 Home vs Pro cho Doanh nghi\u1ec7p & L\u1eadp tr\u00ecnh vi\u00ean\n</h1>\n\n<p>Khi tri\u1ec3n khai m\u00f4i tr\u01b0\u1eddng l\u00e0m vi\u1ec7c k\u1ef9 th",
+    "link": "https://dev.to/vietlicense_org/phan-tich-ky-thuat-windows-11-home-vs-pro-cho-doanh-nghiep-lap-trinh-vien-i0e",
     "topic": "general"
   },
   {
-    "title": "7 Anti-Patterns That Ruin Your CLAUDE.md",
-    "desc": "<p><code>CLAUDE.md</code> is loaded into the context window at the start of every conversation. A 700-line <code>CLAUDE.md</code> burns roug",
-    "link": "https://dev.to/hippo0913/7-anti-patterns-that-ruin-your-claudemd-2p4j",
-    "topic": "anthropic"
+    "title": "Free MCP Server Security Scanner: How to Audit Python & TypeScript MCP Servers for Command Injection, Path Traversal, and Rug Pulls",
+    "desc": "<p>AI coding assistants and autonomous agents increasingly connect to local filesystems, browsers, cloud APIs, and production databases over",
+    "link": "https://dev.to/med_ned/free-mcp-server-security-scanner-how-to-audit-python-typescript-mcp-servers-for-command-3g66",
+    "topic": "secops"
+  },
+  {
+    "title": "Compiling EU AI Act Art. 50 & Annex IV Technical Files Directly From Git PRs (vs $10k GRC Portals)",
+    "desc": "<p>Since August 2, 2026, EU AI Act Article 50 transparency rules have applied to teams shipping user-facing chatbots and generated media int",
+    "link": "https://dev.to/limbslayer5/compiling-eu-ai-act-art-50-annex-iv-technical-files-directly-from-git-prs-vs-10k-grc-portals-37if",
+    "topic": "general"
+  },
+  {
+    "title": "Configure Feature Flags During Staged Application Launches (Node.js Safe Fallback)",
+    "desc": "<p>Short answer: set the flag in the backend, keep a deterministic fallback, and record the delivery outcome and cost attribution with the s",
+    "link": "https://dev.to/xandercross2748/configure-feature-flags-during-staged-application-launches-nodejs-safe-fallback-5him",
+    "topic": "general"
+  },
+  {
+    "title": "Calendly Won\u2019t Let You Change a Webhook URL: Set Up Local Testing Once",
+    "desc": "<p>Calendly\u2019s API has no endpoint for updating a webhook subscription. You can create, read, list and delete one, but the callback URL you r",
+    "link": "https://dev.to/instatunnel/calendly-wont-let-you-change-a-webhook-url-set-up-local-testing-once-2lmp",
+    "topic": "general"
   }
 ]
