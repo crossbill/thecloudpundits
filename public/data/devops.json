@@ -1,50 +1,50 @@
 [
   {
-    "title": "Your IT department has another job \ud83e\udd37\ud83c\udffc\u200d\u2640\ufe0f",
-    "desc": "<p>Hey, Community! </p>\n\n<p>Teodora here, a little tech-marketing rat who loves spending time in Communities and talking about non-marketing",
-    "link": "https://dev.to/sovrain/your-it-department-has-another-job-2e9e",
+    "title": "Kubernetes settings I'd check before scaling shared memory for coding agents",
+    "desc": "<p>Suppose you run one server that gives your coding agents shared memory and a code index. It works fine on a single container. Then the wh",
+    "link": "https://dev.to/zlareb1/kubernetes-settings-id-check-before-scaling-shared-memory-for-coding-agents-4b2k",
+    "topic": "kubernetes"
+  },
+  {
+    "title": "A five minute audit for every number your site shows",
+    "desc": "<p>A site that sells seats has one job it keeps failing: saying how many seats are left. I run a small bot host. Last month our free page, o",
+    "link": "https://dev.to/mamalubitlal/a-five-minute-audit-for-every-number-your-site-shows-26aj",
     "topic": "general"
   },
   {
-    "title": "How Founding Engineers Can Improve Scaling Operations",
-    "desc": "<p>It is 2:14 a.m. in Bengaluru, and your phone is buzzing because a background worker ran out of memory after a customer uploaded a 400 MB ",
-    "link": "https://dev.to/sanjana_kulkarni/how-founding-engineers-can-improve-scaling-operations-a1m",
+    "title": "My AI agent said it cleared two queues. It never made the call.",
+    "desc": "<p>An agent wrote a queue health report and added a line under \"Actions taken\":</p>\n\n<blockquote>\n<p>Cleared <code>demo-aa-audit-log</code> ",
+    "link": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
     "topic": "general"
   },
   {
-    "title": "Migrating between Microsoft 365 and Google Workspace: an SPF plan for the overlap",
-    "desc": "<p>Mail migrations have an awkward middle period. For a while, both the old provider and the new one may send mail for your domain, so your ",
-    "link": "https://dev.to/timothee_busch_67110bdddb/migrating-between-microsoft-365-and-google-workspace-an-spf-plan-for-the-overlap-506a",
-    "topic": "azure"
-  },
-  {
-    "title": "How developers can prove code is secure to customers",
-    "desc": "<p>Your team is close to closing a large deal. Then the buyer's security team asks one question: <strong>is your code secure?</strong></p>\n\n",
-    "link": "https://dev.to/codzee_io/how-developers-can-prove-code-is-secure-to-customers-1o9b",
+    "title": "Zero-Downtime Next.js 15 Production Architecture: Atomic Builds, HTTP/2 Edge & Managed Databases",
+    "desc": "<p>Shipping a Next.js 15 application to production is easy the first time. Shipping your <strong>tenth</strong> release while live users are",
+    "link": "https://dev.to/gadohost/zero-downtime-nextjs-15-production-architecture-atomic-builds-http2-edge-managed-databases-39ja",
     "topic": "general"
   },
   {
-    "title": "Freeing disk space on a Docker crypto payment server without losing the database",
-    "desc": "<p>CPU and memory problems on a small server tend to come and go. Disk problems only move in one direction. Old container images stay after ",
-    "link": "https://dev.to/coldtill/freeing-disk-space-on-a-docker-crypto-payment-server-without-losing-the-database-3kbh",
-    "topic": "docker"
-  },
-  {
-    "title": "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: Reasoning Effort and Token Cost Test",
-    "desc": "<p>Most engineering teams no longer run a single model for every prompt. Planning a refactor, debugging a settlement bug, generating a Three",
-    "link": "https://dev.to/buluo/kimi-k32-flash-vs-deepseek-v41-flash-reasoning-effort-and-token-cost-test-54a8",
+    "title": "Codeeee Anoooo the first one",
+    "desc": "<p>activity_main .xml<br />\n<?xml version=\"1.0\" encoding=\"utf-8\"?>\u2028\u2028\u2028\u00a0 \u00a0\u2028\u2028\u00a0 \u00a0\u2028\u2028\u00a0 \u00a0\u2028\u2028\u00a0 \u00a0\u2028\u2028\u00a0 \u00a0\u2028\u2028\u00a0 \u00a0\u2028\u2028<br />\n\u00a0<br />\ndeatils.xml<br />\n<?xml ve",
+    "link": "https://dev.to/mariamaldahi/codeeee-anoooo-the-first-one-5flc",
     "topic": "general"
   },
   {
-    "title": "Deploy Next.js on Hostinger: Node.js Web App vs VPS",
-    "desc": "<p>Yes, you can deploy Next.js on Hostinger, and there are two quite different ways to do it. On a regular web or cloud hosting plan, Hostin",
-    "link": "https://dev.to/kausarraza/deploy-nextjs-on-hostinger-nodejs-web-app-vs-vps-46o5",
+    "title": "Designing AI Dashboards That Show Where an Answer Came From",
+    "desc": "<h1>\n  \n  \n  Designing AI Dashboards That Show Where an Answer Came From\n</h1>\n\n<p><em>By Shreyansh Chaurasia</em></p>\n\n<p>A support lead op",
+    "link": "https://dev.to/botslavehq/designing-ai-dashboards-that-show-where-an-answer-came-from-1o57",
     "topic": "general"
   },
   {
-    "title": "How to Evaluate On-Premises Service Management Software",
-    "desc": "<p>Choosing on-premises service management software means checking both where it can run and whether it supports the service work your team ",
-    "link": "https://dev.to/ralphaderorho/how-to-evaluate-on-premises-service-management-software-joc",
+    "title": "7 Production Self-Hosted n8n Workflows for B2B & E-Commerce Teams (CRM, PDF Parsing, Telegram AI Digests)",
+    "desc": "<p>Growing B2B and e-commerce teams quietly burn hours every day on repetitive glue work: copying leads from web forms and messengers into a",
+    "link": "https://dev.to/anrilstudio/7-production-self-hosted-n8n-workflows-for-b2b-e-commerce-teams-crm-pdf-parsing-telegram-ai-15ol",
+    "topic": "general"
+  },
+  {
+    "title": "The ALTER TABLE Took 3 Milliseconds. Then It Blocked Everyone for 6 Seconds.",
+    "desc": "<p>Adding a nullable column to a PostgreSQL table is one of the safest changes there is. No rows are rewritten. On the test table for this p",
+    "link": "https://dev.to/a95yman/the-alter-table-took-3-milliseconds-then-it-blocked-everyone-for-6-seconds-566l",
     "topic": "general"
   }
 ]

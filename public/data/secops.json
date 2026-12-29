@@ -1,5 +1,29 @@
 [
   {
+    "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+    "desc": "<p>A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models.</p>\n<p>The post <a href=\"",
+    "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+    "topic": "general"
+  },
+  {
+    "title": "CISO Conversations: James Blake, CISO of CISOs",
+    "desc": "<p>James Blake is a British \u2013 one could say \u2018very British\u2019 \u2013 cybersecurity expert.</p>\n<p>The post <a href=\"https://www.securityweek.com/cis",
+    "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+    "topic": "general"
+  },
+  {
+    "title": "Red Hat Investigating Ansible Galaxy Hack",
+    "desc": "<p>A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public ",
+    "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+    "topic": "general"
+  },
+  {
+    "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+    "desc": "<p>An attacker exploited an Apache Axis flaw in Citrix\u2019s Endpoint Management cloud service, stealing customer data.</p>\n<p>The post <a href=",
+    "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+    "topic": "secops"
+  },
+  {
     "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
     "desc": "<p>Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments.</p>\n<p>The post <a href=\"https://www.secu",
     "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
@@ -21,30 +45,6 @@
     "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
     "desc": "<p>An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories.</p>\n<",
     "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
-    "topic": "secops"
-  },
-  {
-    "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-    "desc": "<p>The company said \u201climited information\u201d about some customers was accessed and that affected users were told by email.</p>\n<p>The post <a h",
-    "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-    "topic": "secops"
-  },
-  {
-    "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-    "desc": "<p>The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company\u2019s US governmen",
-    "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-    "topic": "secops"
-  },
-  {
-    "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-    "desc": "<p>The court said the use of the smart glasses with built-in cameras can lead to \u201clarge-scale and structural\u201d privacy breaches.</p>\n<p>The p",
-    "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-    "topic": "general"
-  },
-  {
-    "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-    "desc": "<p>PaperCut recommends disconnecting servers from the internet until patches are released on December 28.</p>\n<p>The post <a href=\"https://w",
-    "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
     "topic": "secops"
   }
 ]
