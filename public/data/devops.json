@@ -1,50 +1,50 @@
 [
   {
-    "title": "launchd Exit Code 78: My Jobs Never Started Because Their Logs Were on an External Drive",
-    "desc": "<p><em>Originally published on <a href=\"https://hexisteme.github.io/notes/launchd-exit-78-log-path-external-drive.html\" rel=\"noopener norefe",
-    "link": "https://dev.to/hexisteme/launchd-exit-code-78-my-jobs-never-started-because-their-logs-were-on-an-external-drive-2klm",
+    "title": "Progressive Delivery: Canary Releases for US SaaS Teams",
+    "desc": "<p>Deploying to every customer at once is a bet. Sometimes the bet pays off and the release is boring, which is exactly what everyone wants.",
+    "link": "https://dev.to/aakashbuilds/progressive-delivery-canary-releases-for-us-saas-teams-5d1n",
     "topic": "general"
   },
   {
-    "title": "Container images can build successfully and still fail to start: benchmarking Binwake, CST and Tare",
-    "desc": "<p><em>By Karri Jothirmai, maintainer of Binwake. The measurements below are maintainer-run and are not an independent evaluation. AI-assist",
-    "link": "https://dev.to/jothirmai/container-images-can-build-successfully-and-still-fail-to-start-benchmarking-binwake-cst-and-tare-36l2",
-    "topic": "docker"
-  },
-  {
-    "title": "Trap: a green pipeline with a broken app (add smoke tests)",
-    "desc": "<p><em>After this post your pipeline can check that the app you shipped really answers.</em></p>\n\n<h2>\n  \n  \n  What you see\n</h2>\n\n<p>Every ",
-    "link": "https://dev.to/cratesium/trap-a-green-pipeline-with-a-broken-app-add-smoke-tests-19n5",
+    "title": "KV Cache and Causal Masking for Multi-Token Decoding: A Numerical Debugging Case",
+    "desc": "<p>KV cache can reduce repeated attention computation during autoregressive generation, but batching multiple new positions introduces a sub",
+    "link": "https://dev.to/4sapi/kv-cache-and-causal-masking-for-multi-token-decoding-a-numerical-debugging-case-1me",
     "topic": "general"
   },
   {
-    "title": "Trap: the container is killed for using too much memory",
-    "desc": "<p><em>After this post you can tell why your container died and give Java a safe amount of memory.</em></p>\n\n<h2>\n  \n  \n  What you see\n</h2>",
-    "link": "https://dev.to/cratesium/trap-the-container-is-killed-for-using-too-much-memory-27f1",
-    "topic": "docker"
-  },
-  {
-    "title": "Graceful shutdown",
-    "desc": "<p><em>After this post your app can finish its current work before it stops.</em></p>\n\n<p>When a bank closes for the day, the guard locks th",
-    "link": "https://dev.to/cratesium/graceful-shutdown-38mm",
+    "title": "How to check your PHP version before 8.2 support ends",
+    "desc": "<p>Run <code>php -v</code> on an Ubuntu 24.04 server and it may say 8.3.6. The PHP project fixed the PHP2Shell holes in 8.3.36. So that serv",
+    "link": "https://dev.to/mcsventures/how-to-check-your-php-version-before-82-support-ends-331a",
     "topic": "general"
   },
   {
-    "title": "Rolling, blue-green and canary deployments, explained simply",
-    "desc": "<p><em>After this post you can explain three safe ways to ship a new version and pick one.</em></p>\n\n<p>A tea shop wants to replace its two ",
-    "link": "https://dev.to/cratesium/rolling-blue-green-and-canary-deployments-explained-simply-2bjh",
+    "title": "Name-based rules won't catch AI pentest agents. Here's what does.",
+    "desc": "<blockquote>\n<p>Defensive research. All testing was done against a local, deliberately vulnerable lab I own. This is not a ready-to-run atta",
+    "link": "https://dev.to/windexm/name-based-rules-wont-catch-ai-pentest-agents-heres-what-does-2071",
     "topic": "general"
   },
   {
-    "title": "Running Flyway migrations in the pipeline",
-    "desc": "<p><em>After this post you can test your migrations on each push and run them before a release.</em></p>\n\n<p>Before a new play opens, the cr",
-    "link": "https://dev.to/cratesium/running-flyway-migrations-in-the-pipeline-1bko",
+    "title": "Replacing Fastlane frameit (2027): Zero ImageMagick, April 2027 iPhone Duo Sizes, 80 Languages & MCP Server",
+    "desc": "<p>If you ship iOS, macOS, or Android apps with Fastlane, <code>fastlane deliver</code> and <code>fastlane supply</code> are rock solid. The",
+    "link": "https://dev.to/snapapp/replacing-fastlane-frameit-2027-zero-imagemagick-april-2027-iphone-duo-sizes-80-languages--4im4",
     "topic": "general"
   },
   {
-    "title": "Building and pushing a Docker image in the pipeline",
-    "desc": "<p><em>After this post each good change on your main branch becomes a ready Docker image.</em></p>\n\n<p>A bakery bakes, then puts each loaf i",
-    "link": "https://dev.to/cratesium/building-and-pushing-a-docker-image-in-the-pipeline-1ld",
-    "topic": "docker"
+    "title": "A Developer's View of AI Readiness: Workflow, Knowledge and Governance Gaps",
+    "desc": "<p>A customer asks to close their account, and the ticket goes to your new AI agent. It opens the runbook and starts at step one. Step three",
+    "link": "https://dev.to/startupcafe/a-developers-view-of-ai-readiness-workflow-knowledge-and-governance-gaps-1b6m",
+    "topic": "general"
+  },
+  {
+    "title": "Let's Encrypt moves to 64-day certificates on 10 February 2027: make your renewal lifetime-proof",
+    "desc": "<p>On 10 February 2027, Let's Encrypt cuts the lifetime of its default certificates from 90 to 64 days. On 16 February 2028, it drops to 45 ",
+    "link": "https://dev.to/julesrobineau/lets-encrypt-moves-to-64-day-certificates-on-10-february-2027-make-your-renewal-lifetime-proof-553g",
+    "topic": "general"
+  },
+  {
+    "title": "You Can't Rent 8 TB Month-to-Month Cheaply. Split the Box Instead.",
+    "desc": "<p><em>Disclosure: this article contains an affiliate link to PrivateByte, and it was written with AI assistance. I have not run this setup ",
+    "link": "https://dev.to/alicecom/you-cant-rent-8-tb-month-to-month-cheaply-split-the-box-instead-5a3n",
+    "topic": "general"
   }
 ]
