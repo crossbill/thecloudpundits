@@ -1,50 +1,50 @@
 [
   {
-    "title": "Progressive Delivery: Canary Releases for US SaaS Teams",
-    "desc": "<p>Deploying to every customer at once is a bet. Sometimes the bet pays off and the release is boring, which is exactly what everyone wants.",
-    "link": "https://dev.to/aakashbuilds/progressive-delivery-canary-releases-for-us-saas-teams-5d1n",
+    "title": "You Pulled a New Docker Image. Why Is the Container Still Running Old Code?",
+    "desc": "<p>A successful image pull does not mean your application has been updated.</p>\n\n<p>Imagine a Compose service called <code>web</code>. You p",
+    "link": "https://dev.to/daniel_carvajal_7afbd0082/you-pulled-a-new-docker-image-why-is-the-container-still-running-old-code-322h",
+    "topic": "docker"
+  },
+  {
+    "title": "AWS EKS Pricing: What You Pay and How to Cut the Bill",
+    "desc": "<p>AWS EKS pricing starts with a flat fee of $0.10 per hour for every cluster, which is $73.00 a month. By default that fee becomes $0.60 pe",
+    "link": "https://dev.to/meteorops/aws-eks-pricing-what-you-pay-and-how-to-cut-the-bill-17kg",
+    "topic": "aws"
+  },
+  {
+    "title": "Kinesis Data Streams vs Data Firehose vs Amazon MSK: Exact AWS DEA-C01 Rules",
+    "desc": "<p>Domain 1 of AWS DEA-C01 revolves around choosing the lowest-ops ingestion pipeline for real-time telemetry, clickstreams, and CDC feeds. ",
+    "link": "https://dev.to/gabriel_nio/kinesis-data-streams-vs-data-firehose-vs-amazon-msk-exact-aws-dea-c01-rules-1hj2",
+    "topic": "aws"
+  },
+  {
+    "title": "AWS DEA-C01 Data Engineering Blueprint: Glue vs EMR vs Athena vs Redshift Serverless",
+    "desc": "<p>AWS Certified Data Engineer Associate (DEA-C01) loves giving you a realistic S3 data lake problem and offering four services that could t",
+    "link": "https://dev.to/gabriel_nio/aws-dea-c01-data-engineering-blueprint-glue-vs-emr-vs-athena-vs-redshift-serverless-ma4",
+    "topic": "aws"
+  },
+  {
+    "title": "Build a migration page that only lists live docs",
+    "desc": "<p>Most cutover docs rot because they link Notion pages and \u201ccoming soon\u201d checklists.</p>\n\n<p>We use one boring rule on LicenseChain\u2019s publi",
+    "link": "https://dev.to/licensechainapp/build-a-migration-page-that-only-lists-live-docs-1dlc",
     "topic": "general"
   },
   {
-    "title": "KV Cache and Causal Masking for Multi-Token Decoding: A Numerical Debugging Case",
-    "desc": "<p>KV cache can reduce repeated attention computation during autoregressive generation, but batching multiple new positions introduces a sub",
-    "link": "https://dev.to/4sapi/kv-cache-and-causal-masking-for-multi-token-decoding-a-numerical-debugging-case-1me",
+    "title": "Before 2027: Audit Gemini API Spending, Auto-Reloads, and Shared Billing Accounts",
+    "desc": "<p>Use December 30 and 31 to inspect the Gemini API projects you plan to carry into 2027. A forgotten scheduled job, an automatic credit rel",
+    "link": "https://dev.to/tg960_t_2fe3a4c1a404058ad/before-2027-audit-gemini-api-spending-auto-reloads-and-shared-billing-accounts-5apc",
     "topic": "general"
   },
   {
-    "title": "How to check your PHP version before 8.2 support ends",
-    "desc": "<p>Run <code>php -v</code> on an Ubuntu 24.04 server and it may say 8.3.6. The PHP project fixed the PHP2Shell holes in 8.3.36. So that serv",
-    "link": "https://dev.to/mcsventures/how-to-check-your-php-version-before-82-support-ends-331a",
+    "title": "Verified Mark Certificates (VMCs): What They Are, How They Work and How to Get One",
+    "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cfor",
+    "link": "https://dev.to/arknetdigital/verified-mark-certificates-vmcs-what-they-are-how-they-work-and-how-to-get-one-23gn",
     "topic": "general"
   },
   {
-    "title": "Name-based rules won't catch AI pentest agents. Here's what does.",
-    "desc": "<blockquote>\n<p>Defensive research. All testing was done against a local, deliberately vulnerable lab I own. This is not a ready-to-run atta",
-    "link": "https://dev.to/windexm/name-based-rules-wont-catch-ai-pentest-agents-heres-what-does-2071",
-    "topic": "general"
-  },
-  {
-    "title": "Replacing Fastlane frameit (2027): Zero ImageMagick, April 2027 iPhone Duo Sizes, 80 Languages & MCP Server",
-    "desc": "<p>If you ship iOS, macOS, or Android apps with Fastlane, <code>fastlane deliver</code> and <code>fastlane supply</code> are rock solid. The",
-    "link": "https://dev.to/snapapp/replacing-fastlane-frameit-2027-zero-imagemagick-april-2027-iphone-duo-sizes-80-languages--4im4",
-    "topic": "general"
-  },
-  {
-    "title": "A Developer's View of AI Readiness: Workflow, Knowledge and Governance Gaps",
-    "desc": "<p>A customer asks to close their account, and the ticket goes to your new AI agent. It opens the runbook and starts at step one. Step three",
-    "link": "https://dev.to/startupcafe/a-developers-view-of-ai-readiness-workflow-knowledge-and-governance-gaps-1b6m",
-    "topic": "general"
-  },
-  {
-    "title": "Let's Encrypt moves to 64-day certificates on 10 February 2027: make your renewal lifetime-proof",
-    "desc": "<p>On 10 February 2027, Let's Encrypt cuts the lifetime of its default certificates from 90 to 64 days. On 16 February 2028, it drops to 45 ",
-    "link": "https://dev.to/julesrobineau/lets-encrypt-moves-to-64-day-certificates-on-10-february-2027-make-your-renewal-lifetime-proof-553g",
-    "topic": "general"
-  },
-  {
-    "title": "You Can't Rent 8 TB Month-to-Month Cheaply. Split the Box Instead.",
-    "desc": "<p><em>Disclosure: this article contains an affiliate link to PrivateByte, and it was written with AI assistance. I have not run this setup ",
-    "link": "https://dev.to/alicecom/you-cant-rent-8-tb-month-to-month-cheaply-split-the-box-instead-5a3n",
+    "title": "Automate Release Notes from Git Commits with AI",
+    "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cfor",
+    "link": "https://dev.to/instanceofma/automate-release-notes-from-git-commits-with-ai-4o6i",
     "topic": "general"
   }
 ]
