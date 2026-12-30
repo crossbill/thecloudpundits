@@ -1,50 +1,50 @@
 [
   {
-    "title": "Kubernetes settings I'd check before scaling shared memory for coding agents",
-    "desc": "<p>Suppose you run one server that gives your coding agents shared memory and a code index. It works fine on a single container. Then the wh",
-    "link": "https://dev.to/zlareb1/kubernetes-settings-id-check-before-scaling-shared-memory-for-coding-agents-4b2k",
-    "topic": "kubernetes"
-  },
-  {
-    "title": "A five minute audit for every number your site shows",
-    "desc": "<p>A site that sells seats has one job it keeps failing: saying how many seats are left. I run a small bot host. Last month our free page, o",
-    "link": "https://dev.to/mamalubitlal/a-five-minute-audit-for-every-number-your-site-shows-26aj",
+    "title": "launchd Exit Code 78: My Jobs Never Started Because Their Logs Were on an External Drive",
+    "desc": "<p><em>Originally published on <a href=\"https://hexisteme.github.io/notes/launchd-exit-78-log-path-external-drive.html\" rel=\"noopener norefe",
+    "link": "https://dev.to/hexisteme/launchd-exit-code-78-my-jobs-never-started-because-their-logs-were-on-an-external-drive-2klm",
     "topic": "general"
   },
   {
-    "title": "My AI agent said it cleared two queues. It never made the call.",
-    "desc": "<p>An agent wrote a queue health report and added a line under \"Actions taken\":</p>\n\n<blockquote>\n<p>Cleared <code>demo-aa-audit-log</code> ",
-    "link": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
+    "title": "Container images can build successfully and still fail to start: benchmarking Binwake, CST and Tare",
+    "desc": "<p><em>By Karri Jothirmai, maintainer of Binwake. The measurements below are maintainer-run and are not an independent evaluation. AI-assist",
+    "link": "https://dev.to/jothirmai/container-images-can-build-successfully-and-still-fail-to-start-benchmarking-binwake-cst-and-tare-36l2",
+    "topic": "docker"
+  },
+  {
+    "title": "Trap: a green pipeline with a broken app (add smoke tests)",
+    "desc": "<p><em>After this post your pipeline can check that the app you shipped really answers.</em></p>\n\n<h2>\n  \n  \n  What you see\n</h2>\n\n<p>Every ",
+    "link": "https://dev.to/cratesium/trap-a-green-pipeline-with-a-broken-app-add-smoke-tests-19n5",
     "topic": "general"
   },
   {
-    "title": "Zero-Downtime Next.js 15 Production Architecture: Atomic Builds, HTTP/2 Edge & Managed Databases",
-    "desc": "<p>Shipping a Next.js 15 application to production is easy the first time. Shipping your <strong>tenth</strong> release while live users are",
-    "link": "https://dev.to/gadohost/zero-downtime-nextjs-15-production-architecture-atomic-builds-http2-edge-managed-databases-39ja",
+    "title": "Trap: the container is killed for using too much memory",
+    "desc": "<p><em>After this post you can tell why your container died and give Java a safe amount of memory.</em></p>\n\n<h2>\n  \n  \n  What you see\n</h2>",
+    "link": "https://dev.to/cratesium/trap-the-container-is-killed-for-using-too-much-memory-27f1",
+    "topic": "docker"
+  },
+  {
+    "title": "Graceful shutdown",
+    "desc": "<p><em>After this post your app can finish its current work before it stops.</em></p>\n\n<p>When a bank closes for the day, the guard locks th",
+    "link": "https://dev.to/cratesium/graceful-shutdown-38mm",
     "topic": "general"
   },
   {
-    "title": "Codeeee Anoooo the first one",
-    "desc": "<p>activity_main .xml<br />\n<?xml version=\"1.0\" encoding=\"utf-8\"?>\u2028\u2028\u2028\u00a0 \u00a0\u2028\u2028\u00a0 \u00a0\u2028\u2028\u00a0 \u00a0\u2028\u2028\u00a0 \u00a0\u2028\u2028\u00a0 \u00a0\u2028\u2028\u00a0 \u00a0\u2028\u2028<br />\n\u00a0<br />\ndeatils.xml<br />\n<?xml ve",
-    "link": "https://dev.to/mariamaldahi/codeeee-anoooo-the-first-one-5flc",
+    "title": "Rolling, blue-green and canary deployments, explained simply",
+    "desc": "<p><em>After this post you can explain three safe ways to ship a new version and pick one.</em></p>\n\n<p>A tea shop wants to replace its two ",
+    "link": "https://dev.to/cratesium/rolling-blue-green-and-canary-deployments-explained-simply-2bjh",
     "topic": "general"
   },
   {
-    "title": "Designing AI Dashboards That Show Where an Answer Came From",
-    "desc": "<h1>\n  \n  \n  Designing AI Dashboards That Show Where an Answer Came From\n</h1>\n\n<p><em>By Shreyansh Chaurasia</em></p>\n\n<p>A support lead op",
-    "link": "https://dev.to/botslavehq/designing-ai-dashboards-that-show-where-an-answer-came-from-1o57",
+    "title": "Running Flyway migrations in the pipeline",
+    "desc": "<p><em>After this post you can test your migrations on each push and run them before a release.</em></p>\n\n<p>Before a new play opens, the cr",
+    "link": "https://dev.to/cratesium/running-flyway-migrations-in-the-pipeline-1bko",
     "topic": "general"
   },
   {
-    "title": "7 Production Self-Hosted n8n Workflows for B2B & E-Commerce Teams (CRM, PDF Parsing, Telegram AI Digests)",
-    "desc": "<p>Growing B2B and e-commerce teams quietly burn hours every day on repetitive glue work: copying leads from web forms and messengers into a",
-    "link": "https://dev.to/anrilstudio/7-production-self-hosted-n8n-workflows-for-b2b-e-commerce-teams-crm-pdf-parsing-telegram-ai-15ol",
-    "topic": "general"
-  },
-  {
-    "title": "The ALTER TABLE Took 3 Milliseconds. Then It Blocked Everyone for 6 Seconds.",
-    "desc": "<p>Adding a nullable column to a PostgreSQL table is one of the safest changes there is. No rows are rewritten. On the test table for this p",
-    "link": "https://dev.to/a95yman/the-alter-table-took-3-milliseconds-then-it-blocked-everyone-for-6-seconds-566l",
-    "topic": "general"
+    "title": "Building and pushing a Docker image in the pipeline",
+    "desc": "<p><em>After this post each good change on your main branch becomes a ready Docker image.</em></p>\n\n<p>A bakery bakes, then puts each loaf i",
+    "link": "https://dev.to/cratesium/building-and-pushing-a-docker-image-in-the-pipeline-1ld",
+    "topic": "docker"
   }
 ]
