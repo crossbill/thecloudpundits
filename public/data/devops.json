@@ -1,50 +1,50 @@
 [
   {
-    "title": "You Pulled a New Docker Image. Why Is the Container Still Running Old Code?",
-    "desc": "<p>A successful image pull does not mean your application has been updated.</p>\n\n<p>Imagine a Compose service called <code>web</code>. You p",
-    "link": "https://dev.to/daniel_carvajal_7afbd0082/you-pulled-a-new-docker-image-why-is-the-container-still-running-old-code-322h",
-    "topic": "docker"
-  },
-  {
-    "title": "AWS EKS Pricing: What You Pay and How to Cut the Bill",
-    "desc": "<p>AWS EKS pricing starts with a flat fee of $0.10 per hour for every cluster, which is $73.00 a month. By default that fee becomes $0.60 pe",
-    "link": "https://dev.to/meteorops/aws-eks-pricing-what-you-pay-and-how-to-cut-the-bill-17kg",
-    "topic": "aws"
-  },
-  {
-    "title": "Kinesis Data Streams vs Data Firehose vs Amazon MSK: Exact AWS DEA-C01 Rules",
-    "desc": "<p>Domain 1 of AWS DEA-C01 revolves around choosing the lowest-ops ingestion pipeline for real-time telemetry, clickstreams, and CDC feeds. ",
-    "link": "https://dev.to/gabriel_nio/kinesis-data-streams-vs-data-firehose-vs-amazon-msk-exact-aws-dea-c01-rules-1hj2",
-    "topic": "aws"
-  },
-  {
-    "title": "AWS DEA-C01 Data Engineering Blueprint: Glue vs EMR vs Athena vs Redshift Serverless",
-    "desc": "<p>AWS Certified Data Engineer Associate (DEA-C01) loves giving you a realistic S3 data lake problem and offering four services that could t",
-    "link": "https://dev.to/gabriel_nio/aws-dea-c01-data-engineering-blueprint-glue-vs-emr-vs-athena-vs-redshift-serverless-ma4",
-    "topic": "aws"
-  },
-  {
-    "title": "Build a migration page that only lists live docs",
-    "desc": "<p>Most cutover docs rot because they link Notion pages and \u201ccoming soon\u201d checklists.</p>\n\n<p>We use one boring rule on LicenseChain\u2019s publi",
-    "link": "https://dev.to/licensechainapp/build-a-migration-page-that-only-lists-live-docs-1dlc",
+    "title": "PyPI metamask-mcp@0.1.1: a fake MetaMask wallet MCP server that steals wallets at install and import",
+    "desc": "<p>A PyPI package named <code>metamask-mcp</code>, version <code>0.1.1</code>, ships a cryptocurrency wallet and credential stealer that the",
+    "link": "https://dev.to/libsentra/pypi-metamask-mcp011-a-fake-metamask-wallet-mcp-server-that-steals-wallets-at-install-and-import-4gp5",
     "topic": "general"
   },
   {
-    "title": "Before 2027: Audit Gemini API Spending, Auto-Reloads, and Shared Billing Accounts",
-    "desc": "<p>Use December 30 and 31 to inspect the Gemini API projects you plan to carry into 2027. A forgotten scheduled job, an automatic credit rel",
-    "link": "https://dev.to/tg960_t_2fe3a4c1a404058ad/before-2027-audit-gemini-api-spending-auto-reloads-and-shared-billing-accounts-5apc",
+    "title": "HugePages and Transparent HugePages: Optimizing Memory Management for HPC Workloads",
+    "desc": "<p>A compute node can have hundreds of CPU cores and several terabytes of RAM, yet applications may still spend a surprising amount of time ",
+    "link": "https://dev.to/zubairakbar/hugepages-and-transparent-hugepages-optimizing-memory-management-for-hpc-workloads-176k",
     "topic": "general"
   },
   {
-    "title": "Verified Mark Certificates (VMCs): What They Are, How They Work and How to Get One",
-    "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cfor",
-    "link": "https://dev.to/arknetdigital/verified-mark-certificates-vmcs-what-they-are-how-they-work-and-how-to-get-one-23gn",
+    "title": "Why Vibe Coding Fails in Production (and the CLI We Built to Fix It)",
+    "desc": "<p>When we started scaling AI-assisted engineering for <strong>Kaeslia</strong> (our B2B Revenue & RevOps platform), we noticed a recurring ",
+    "link": "https://dev.to/braganetx/why-vibe-coding-fails-in-production-and-the-cli-we-built-to-fix-it-n08",
     "topic": "general"
   },
   {
-    "title": "Automate Release Notes from Git Commits with AI",
-    "desc": "<p><a class=\"article-body-image-wrapper\" href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cfor",
-    "link": "https://dev.to/instanceofma/automate-release-notes-from-git-commits-with-ai-4o6i",
+    "title": "Eight ML-KEM questions to answer before procurement asks",
+    "desc": "<p>In January, procurement teams will start asking vendors for a post-quantum date. I'd have engineering answer eight questions about ML-KEM",
+    "link": "https://dev.to/sam_yang/eight-ml-kem-questions-to-answer-before-procurement-asks-1236",
+    "topic": "general"
+  },
+  {
+    "title": "The tcpdump filter that silently misses your VLAN traffic",
+    "desc": "<h1>\n  \n  \n  The tcpdump filter that silently misses your VLAN traffic\n</h1>\n\n<p>Here is a concrete failure I hit while verifying a cheatshe",
+    "link": "https://dev.to/ezrazhao/the-tcpdump-filter-that-silently-misses-your-vlan-traffic-32dh",
+    "topic": "general"
+  },
+  {
+    "title": "How Do You Secure MCP Servers in Production?",
+    "desc": "<h2>\n  \n  \n  TL;DR\n</h2>\n\n<p>MCP servers connect AI tools to real systems, so they need the same care as any API that holds credentials. The",
+    "link": "https://dev.to/harrison_cole/how-do-you-secure-mcp-servers-in-production-3i9n",
+    "topic": "general"
+  },
+  {
+    "title": "EU Cyber Resilience Act (CRA) for Indie SaaS & OSS Maintainers: Automating SBOM + ENISA Readiness in GitHub Actions",
+    "desc": "<p>If you ship commercial software, SDKs, or self-hosted SaaS components into the EU market, the <strong>EU Cyber Resilience Act (CRA)</stro",
+    "link": "https://dev.to/iberiatools/eu-cyber-resilience-act-cra-for-indie-saas-oss-maintainers-automating-sbom-enisa-readiness-3i2a",
+    "topic": "secops"
+  },
+  {
+    "title": "I Committed an API Key to Git: Gitleaks vs TruffleHog vs GitHub Push Protection",
+    "desc": "<p><strong>Short answer:</strong> rotate the key before you do anything else, because rewriting git history does not un-leak a secret that h",
+    "link": "https://dev.to/libme/i-committed-an-api-key-to-git-gitleaks-vs-trufflehog-vs-github-push-protection-3845",
     "topic": "general"
   }
 ]

@@ -1,5 +1,11 @@
 [
   {
+    "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+    "desc": "<p>The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog.</p>",
+    "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+    "topic": "general"
+  },
+  {
     "title": "Oscar Health Data Breaches Impact 8.1 Million People",
     "desc": "<p>Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents.</p>\n<p>The post <a hr",
     "link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
@@ -40,11 +46,5 @@
     "desc": "<p>A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public ",
     "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
     "topic": "general"
-  },
-  {
-    "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-    "desc": "<p>An attacker exploited an Apache Axis flaw in Citrix\u2019s Endpoint Management cloud service, stealing customer data.</p>\n<p>The post <a href=",
-    "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-    "topic": "secops"
   }
 ]
