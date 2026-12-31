@@ -1,5 +1,17 @@
 [
   {
+    "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+    "desc": "<p>Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero",
+    "link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+    "topic": "anthropic"
+  },
+  {
+    "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+    "desc": "<p>CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution.</p>\n<p",
+    "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+    "topic": "general"
+  },
+  {
     "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
     "desc": "<p>Hackers compromised two employee accounts and used them to copy customer information from Zoho\u2019s systems.</p>\n<p>The post <a href=\"https:",
     "link": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
@@ -34,17 +46,5 @@
     "desc": "<p>The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM.</p>\n<p>The post <a href=\"https://www.secur",
     "link": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
     "topic": "secops"
-  },
-  {
-    "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
-    "desc": "<p>ezTaxReturn provides online services for preparing and filing federal and state tax returns.</p>\n<p>The post <a href=\"https://www.securit",
-    "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
-    "topic": "secops"
-  },
-  {
-    "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
-    "desc": "<p>A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models.</p>\n<p>The post <a href=\"",
-    "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
-    "topic": "general"
   }
 ]

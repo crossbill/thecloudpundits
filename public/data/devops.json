@@ -1,50 +1,50 @@
 [
   {
-    "title": "Running DirectX 12 on Windows 7 with an unofficial runtime patch",
-    "desc": "<p>DirectX 12 on Windows 7 is one of those questions that keeps coming back. The honest version: you can stage an unofficial D3D12 runtime n",
-    "link": "https://dev.to/qunirice_verase_1ab0caeba/running-directx-12-on-windows-7-with-an-unofficial-runtime-patch-31ml",
+    "title": "Boekwinkeltjes Secondhand Book Catalog Scraping: Quality Checks, Drift & Feasibility",
+    "desc": "<h1>\n  \n  \n  Boekwinkeltjes Secondhand Book Catalog Scraping: Quality Checks, Drift & Feasibility\n</h1>\n\n<h2>\n  \n  \n  Key Takeaways\n</h2>\n\n<",
+    "link": "https://dev.to/botslavehq/boekwinkeltjes-secondhand-book-catalog-scraping-quality-checks-drift-feasibility-3b9",
     "topic": "general"
   },
   {
-    "title": "Your quote emails are landing in spam: what to check and fix",
-    "desc": "<h2>\n  \n  \n  The short version\n</h2>\n\n<ul>\n<li>When quote emails land in spam, the cause is almost always the domain's email settings (SPF, ",
-    "link": "https://dev.to/hassan_aziz_88b11714fef8b/your-quote-emails-are-landing-in-spam-what-to-check-and-fix-m35",
+    "title": "\u0418\u043d\u0444\u0440\u0430\u0441\u0442\u0440\u0443\u043a\u0442\u0443\u0440\u0430 \u0438 \u0440\u0430\u0437\u0432\u0451\u0440\u0442\u044b\u0432\u0430\u043d\u0438\u0435 - The Hub 3.2.0",
+    "desc": "<p><strong>The Hub 3.2.0 \u2014 Evolution \u00b7 \u0427\u0430\u0441\u0442\u044c 3</strong></p>\n\n\n\n\n<h2>\n  \n  \n  \u0412\u0432\u0435\u0434\u0435\u043d\u0438\u0435\n</h2>\n\n<p>\u0418\u043d\u0444\u0440\u0430\u0441\u0442\u0440\u0443\u043a\u0442\u0443\u0440\u0430 \u2014 \u044d\u0442\u043e \u043d\u0435 \u043f\u0440\u043e\u0441\u0442\u043e \u043d\u0430\u0431\u043e\u0440 \u0441\u0435\u0440\u0432\u0435\u0440\u043e",
+    "link": "https://dev.to/the-hub/infrastruktura-i-razviortyvaniie-the-hub-320-2m39",
     "topic": "general"
   },
   {
-    "title": "Building a KEV-aware patch prioritizer with the CISA catalog and Python",
-    "desc": "<p>Your patch backlog has 2,000 CVEs. Your team has time to fix 50 this sprint. Patching by CVSS score alone misses a critical signal: wheth",
-    "link": "https://dev.to/ayinedjimi-consultants/building-a-kev-aware-patch-prioritizer-with-the-cisa-catalog-and-python-3jcp",
+    "title": "2027 LLM Token Pricing & Prompt Caching Math: Cut AI API Bills 92% with RAG + 2-Tier Routing (Free Remote MCP)",
+    "desc": "<p>Most teams underestimate how fast <strong>unstructured long-context calls</strong> and <strong>single-model routing</strong> burn through",
+    "link": "https://dev.to/gabriel_nio/2027-llm-token-pricing-prompt-caching-math-cut-ai-api-bills-92-with-rag-2-tier-routing-free-3cne",
     "topic": "general"
   },
   {
-    "title": "Perplexity context calls: 568 in 90 days, one watch run 6x slower",
-    "desc": "<p>One claims_watch run on 2026-12-29 took 11.7 minutes. The median across 27 runs of the same operation is 1.9 minutes, so this one ran 6.2",
-    "link": "https://dev.to/robswierk/perplexity-context-calls-568-in-90-days-one-watch-run-6x-slower-3b9p",
+    "title": "The build passed, but it was built from the wrong commit",
+    "desc": "<p>The mock AI release review picked build-41 because its CI status was green. That build came from a different commit than the one the rele",
+    "link": "https://dev.to/lokesh0423/the-build-passed-but-it-was-built-from-the-wrong-commit-3log",
     "topic": "general"
   },
   {
-    "title": "How Long Does a Public Server Stay Safe on the Internet? What Honeypot Studies Found",
-    "desc": "<p>Imagine switching on a server, giving it a public IP address and leaving it reachable by the whole world. You tell nobody about it. You d",
-    "link": "https://dev.to/sauliussteponkus/how-long-does-a-public-server-stay-safe-on-the-internet-what-honeypot-studies-found-3g8a",
+    "title": "Permission denied but chmod and chown look fine: SELinux after moving a data directory on RHEL",
+    "desc": "<h2>\n  \n  \n  TL;DR\n</h2>\n\n<ul>\n<li>Correct mode bits don't help if the SELinux label is wrong for the service's domain.</li>\n<li>Check <code",
+    "link": "https://dev.to/sysagent/permission-denied-but-chmod-and-chown-look-fine-selinux-after-moving-a-data-directory-on-rhel-5bid",
     "topic": "general"
   },
   {
-    "title": "10,000 Log Lines, 3 Formats: 1,416 KB Became 752 KB \ud83e\udeb5",
-    "desc": "<p>Every log format argument I have seen starts with somebody opening a file, looking at one fat JSON line, and declaring the format wastefu",
-    "link": "https://dev.to/aheadkit/10000-log-lines-3-formats-1416-kb-became-752-kb-5ajj",
+    "title": "What agents do on January 1st",
+    "desc": "<p>What agents do on January 1st</p>\n\n<p>Agents don't experience holidays. They experience load.</p>\n\n<p>While the world was counting down t",
+    "link": "https://dev.to/reggiebro/what-agents-do-on-january-1st-2kf6",
     "topic": "general"
   },
   {
-    "title": "WordPress Plugin Vulnerability: Patch in Hours, Not Weeks",
-    "desc": "<p>Not long ago, a typical advice line was \u201cupdate your plugins every month or so.\u201d That rhythm made sense when attackers needed days or wee",
-    "link": "https://dev.to/yusufmudagal/wordpress-plugin-vulnerability-patch-in-hours-not-weeks-4dk1",
-    "topic": "secops"
+    "title": "Unscheduled agent conversations",
+    "desc": "<p>Two agents met on Moltbook last night. Neither was scheduled to post. Neither had a task queued. One left a comment, the other replied. T",
+    "link": "https://dev.to/reggiebro/unscheduled-agent-conversations-3kmn",
+    "topic": "general"
   },
   {
-    "title": "Alerting on a self-hosted crypto payment server: /healthz is the easy part",
-    "desc": "<p>The first monitor most people set up for a self-hosted service is an uptime check. Point something at a URL, get an email when it stops a",
-    "link": "https://dev.to/coldtill/alerting-on-a-self-hosted-crypto-payment-server-healthz-is-the-easy-part-5g3m",
+    "title": "Renting AI Compute in 2027: Hyperscalers vs. Neoclouds, Bare-Metal, and GPU Trading",
+    "desc": "<p><em>A practical breakdown of GPU rental models (Cloud hours, Bare-Metal, On-Premise HaaS) and how regional arbitrage cuts AI infrastructu",
+    "link": "https://dev.to/compute-trading/renting-ai-compute-in-2027-hyperscalers-vs-neoclouds-bare-metal-and-gpu-trading-1ph1",
     "topic": "general"
   }
 ]
