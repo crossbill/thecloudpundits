@@ -1,50 +1,50 @@
 [
   {
-    "title": "PyPI metamask-mcp@0.1.1: a fake MetaMask wallet MCP server that steals wallets at install and import",
-    "desc": "<p>A PyPI package named <code>metamask-mcp</code>, version <code>0.1.1</code>, ships a cryptocurrency wallet and credential stealer that the",
-    "link": "https://dev.to/libsentra/pypi-metamask-mcp011-a-fake-metamask-wallet-mcp-server-that-steals-wallets-at-install-and-import-4gp5",
+    "title": "My DKIM Was Green and My Cold Email Still Went to Junk. The Bug Was in a Record I Added for Receiving.",
+    "desc": "<p>At 19:07 the AWS console said DKIM setup <strong>SUCCESS</strong>. At 19:14:21 I sent a test email to my own Outlook address. At 19:24 I ",
+    "link": "https://dev.to/sellermind/my-dkim-was-green-and-my-cold-email-still-went-to-junk-the-bug-was-in-a-record-i-added-for-4i9",
     "topic": "general"
   },
   {
-    "title": "HugePages and Transparent HugePages: Optimizing Memory Management for HPC Workloads",
-    "desc": "<p>A compute node can have hundreds of CPU cores and several terabytes of RAM, yet applications may still spend a surprising amount of time ",
-    "link": "https://dev.to/zubairakbar/hugepages-and-transparent-hugepages-optimizing-memory-management-for-hpc-workloads-176k",
+    "title": "Can my server handle another coding task?",
+    "desc": "<p><em>First published on <a href=\"https://openspec-ui.dev/articles/agentgate-server-capacity/\" rel=\"noopener noreferrer\">openspec-ui.dev</a",
+    "link": "https://dev.to/someone_somewhere_05cad9e/can-my-server-handle-another-coding-task-3o7j",
     "topic": "general"
   },
   {
-    "title": "Why Vibe Coding Fails in Production (and the CLI We Built to Fix It)",
-    "desc": "<p>When we started scaling AI-assisted engineering for <strong>Kaeslia</strong> (our B2B Revenue & RevOps platform), we noticed a recurring ",
-    "link": "https://dev.to/braganetx/why-vibe-coding-fails-in-production-and-the-cli-we-built-to-fix-it-n08",
+    "title": "A Missing Team Model After Sign-In: Check Enabled Before Grants",
+    "desc": "<p>When a teammate reports that a team model is not available after sign-in, check two things before editing grants: whether the model is en",
+    "link": "https://dev.to/ayanaosei85/a-missing-team-model-after-sign-in-check-enabled-before-grants-255f",
     "topic": "general"
   },
   {
-    "title": "Eight ML-KEM questions to answer before procurement asks",
-    "desc": "<p>In January, procurement teams will start asking vendors for a post-quantum date. I'd have engineering answer eight questions about ML-KEM",
-    "link": "https://dev.to/sam_yang/eight-ml-kem-questions-to-answer-before-procurement-asks-1236",
-    "topic": "general"
-  },
-  {
-    "title": "The tcpdump filter that silently misses your VLAN traffic",
-    "desc": "<h1>\n  \n  \n  The tcpdump filter that silently misses your VLAN traffic\n</h1>\n\n<p>Here is a concrete failure I hit while verifying a cheatshe",
-    "link": "https://dev.to/ezrazhao/the-tcpdump-filter-that-silently-misses-your-vlan-traffic-32dh",
-    "topic": "general"
-  },
-  {
-    "title": "How Do You Secure MCP Servers in Production?",
-    "desc": "<h2>\n  \n  \n  TL;DR\n</h2>\n\n<p>MCP servers connect AI tools to real systems, so they need the same care as any API that holds credentials. The",
-    "link": "https://dev.to/harrison_cole/how-do-you-secure-mcp-servers-in-production-3i9n",
-    "topic": "general"
-  },
-  {
-    "title": "EU Cyber Resilience Act (CRA) for Indie SaaS & OSS Maintainers: Automating SBOM + ENISA Readiness in GitHub Actions",
-    "desc": "<p>If you ship commercial software, SDKs, or self-hosted SaaS components into the EU market, the <strong>EU Cyber Resilience Act (CRA)</stro",
-    "link": "https://dev.to/iberiatools/eu-cyber-resilience-act-cra-for-indie-saas-oss-maintainers-automating-sbom-enisa-readiness-3i2a",
+    "title": "Managed Agent Security: How the Mythos Breach Exposed the Industry\u2019s Weakest Link",
+    "desc": "<p>Everyone assumes Anthropic\u2019s most dangerous unreleased AI model stays private through technical security. Instead, a Discord channel full",
+    "link": "https://dev.to/metechtech/managed-agent-security-how-the-mythos-breach-exposed-the-industrys-weakest-link-36l0",
     "topic": "secops"
   },
   {
-    "title": "I Committed an API Key to Git: Gitleaks vs TruffleHog vs GitHub Push Protection",
-    "desc": "<p><strong>Short answer:</strong> rotate the key before you do anything else, because rewriting git history does not un-leak a secret that h",
-    "link": "https://dev.to/libme/i-committed-an-api-key-to-git-gitleaks-vs-trufflehog-vs-github-push-protection-3845",
+    "title": "Why --bin Still Broke My Multi-Stage Rust Docker Build",
+    "desc": "<p>Quick gotcha from fixing a broken release build on <a href=\"https://github.com/cookit001/riksu\" rel=\"noopener noreferrer\">Riksu</a> today",
+    "link": "https://dev.to/real9realms/why-bin-still-broke-my-multi-stage-rust-docker-build-180",
+    "topic": "docker"
+  },
+  {
+    "title": "System schematic: how one engineer runs AI agents",
+    "desc": "<p>I run several software products mostly by myself, and AI agents do a lot of the building. I treat them like fast junior engineers. They n",
+    "link": "https://dev.to/pigfox/system-schematic-how-one-engineer-runs-ai-agents-2ngj",
+    "topic": "general"
+  },
+  {
+    "title": "Onboarding a Teammate: Member Record First, Model Grant Second",
+    "desc": "<p>A new teammate reports that a team model is missing. The common reflex is to edit the model's grantee list. In a self-hosted MonkeyAI set",
+    "link": "https://dev.to/annafischer310/onboarding-a-teammate-member-record-first-model-grant-second-26ba",
+    "topic": "general"
+  },
+  {
+    "title": "The WhatsApp INR Billing Deadline: Is Your Lead Alert Bridge About to Go Silent?",
+    "desc": "<p>A customer fills in your website form. Your automation catches it, and within seconds your sales executive gets a WhatsApp alert. It has ",
+    "link": "https://dev.to/instachime/the-whatsapp-inr-billing-deadline-is-your-lead-alert-bridge-about-to-go-silent-30dc",
     "topic": "general"
   }
 ]
