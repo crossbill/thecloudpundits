@@ -1,5 +1,17 @@
 [
   {
+    "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+    "desc": "<p>Hackers compromised two employee accounts and used them to copy customer information from Zoho\u2019s systems.</p>\n<p>The post <a href=\"https:",
+    "link": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+    "topic": "secops"
+  },
+  {
+    "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+    "desc": "<p>Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next.</p>\n<p>",
+    "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+    "topic": "general"
+  },
+  {
     "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
     "desc": "<p>The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog.</p>",
     "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
@@ -33,18 +45,6 @@
     "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
     "desc": "<p>A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models.</p>\n<p>The post <a href=\"",
     "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
-    "topic": "general"
-  },
-  {
-    "title": "CISO Conversations: James Blake, CISO of CISOs",
-    "desc": "<p>James Blake is a British \u2013 one could say \u2018very British\u2019 \u2013 cybersecurity expert.</p>\n<p>The post <a href=\"https://www.securityweek.com/cis",
-    "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
-    "topic": "general"
-  },
-  {
-    "title": "Red Hat Investigating Ansible Galaxy Hack",
-    "desc": "<p>A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public ",
-    "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
     "topic": "general"
   }
 ]

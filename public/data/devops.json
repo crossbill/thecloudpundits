@@ -1,50 +1,50 @@
 [
   {
-    "title": "My DKIM Was Green and My Cold Email Still Went to Junk. The Bug Was in a Record I Added for Receiving.",
-    "desc": "<p>At 19:07 the AWS console said DKIM setup <strong>SUCCESS</strong>. At 19:14:21 I sent a test email to my own Outlook address. At 19:24 I ",
-    "link": "https://dev.to/sellermind/my-dkim-was-green-and-my-cold-email-still-went-to-junk-the-bug-was-in-a-record-i-added-for-4i9",
+    "title": "Running DirectX 12 on Windows 7 with an unofficial runtime patch",
+    "desc": "<p>DirectX 12 on Windows 7 is one of those questions that keeps coming back. The honest version: you can stage an unofficial D3D12 runtime n",
+    "link": "https://dev.to/qunirice_verase_1ab0caeba/running-directx-12-on-windows-7-with-an-unofficial-runtime-patch-31ml",
     "topic": "general"
   },
   {
-    "title": "Can my server handle another coding task?",
-    "desc": "<p><em>First published on <a href=\"https://openspec-ui.dev/articles/agentgate-server-capacity/\" rel=\"noopener noreferrer\">openspec-ui.dev</a",
-    "link": "https://dev.to/someone_somewhere_05cad9e/can-my-server-handle-another-coding-task-3o7j",
+    "title": "Your quote emails are landing in spam: what to check and fix",
+    "desc": "<h2>\n  \n  \n  The short version\n</h2>\n\n<ul>\n<li>When quote emails land in spam, the cause is almost always the domain's email settings (SPF, ",
+    "link": "https://dev.to/hassan_aziz_88b11714fef8b/your-quote-emails-are-landing-in-spam-what-to-check-and-fix-m35",
     "topic": "general"
   },
   {
-    "title": "A Missing Team Model After Sign-In: Check Enabled Before Grants",
-    "desc": "<p>When a teammate reports that a team model is not available after sign-in, check two things before editing grants: whether the model is en",
-    "link": "https://dev.to/ayanaosei85/a-missing-team-model-after-sign-in-check-enabled-before-grants-255f",
+    "title": "Building a KEV-aware patch prioritizer with the CISA catalog and Python",
+    "desc": "<p>Your patch backlog has 2,000 CVEs. Your team has time to fix 50 this sprint. Patching by CVSS score alone misses a critical signal: wheth",
+    "link": "https://dev.to/ayinedjimi-consultants/building-a-kev-aware-patch-prioritizer-with-the-cisa-catalog-and-python-3jcp",
     "topic": "general"
   },
   {
-    "title": "Managed Agent Security: How the Mythos Breach Exposed the Industry\u2019s Weakest Link",
-    "desc": "<p>Everyone assumes Anthropic\u2019s most dangerous unreleased AI model stays private through technical security. Instead, a Discord channel full",
-    "link": "https://dev.to/metechtech/managed-agent-security-how-the-mythos-breach-exposed-the-industrys-weakest-link-36l0",
+    "title": "Perplexity context calls: 568 in 90 days, one watch run 6x slower",
+    "desc": "<p>One claims_watch run on 2026-12-29 took 11.7 minutes. The median across 27 runs of the same operation is 1.9 minutes, so this one ran 6.2",
+    "link": "https://dev.to/robswierk/perplexity-context-calls-568-in-90-days-one-watch-run-6x-slower-3b9p",
+    "topic": "general"
+  },
+  {
+    "title": "How Long Does a Public Server Stay Safe on the Internet? What Honeypot Studies Found",
+    "desc": "<p>Imagine switching on a server, giving it a public IP address and leaving it reachable by the whole world. You tell nobody about it. You d",
+    "link": "https://dev.to/sauliussteponkus/how-long-does-a-public-server-stay-safe-on-the-internet-what-honeypot-studies-found-3g8a",
+    "topic": "general"
+  },
+  {
+    "title": "10,000 Log Lines, 3 Formats: 1,416 KB Became 752 KB \ud83e\udeb5",
+    "desc": "<p>Every log format argument I have seen starts with somebody opening a file, looking at one fat JSON line, and declaring the format wastefu",
+    "link": "https://dev.to/aheadkit/10000-log-lines-3-formats-1416-kb-became-752-kb-5ajj",
+    "topic": "general"
+  },
+  {
+    "title": "WordPress Plugin Vulnerability: Patch in Hours, Not Weeks",
+    "desc": "<p>Not long ago, a typical advice line was \u201cupdate your plugins every month or so.\u201d That rhythm made sense when attackers needed days or wee",
+    "link": "https://dev.to/yusufmudagal/wordpress-plugin-vulnerability-patch-in-hours-not-weeks-4dk1",
     "topic": "secops"
   },
   {
-    "title": "Why --bin Still Broke My Multi-Stage Rust Docker Build",
-    "desc": "<p>Quick gotcha from fixing a broken release build on <a href=\"https://github.com/cookit001/riksu\" rel=\"noopener noreferrer\">Riksu</a> today",
-    "link": "https://dev.to/real9realms/why-bin-still-broke-my-multi-stage-rust-docker-build-180",
-    "topic": "docker"
-  },
-  {
-    "title": "System schematic: how one engineer runs AI agents",
-    "desc": "<p>I run several software products mostly by myself, and AI agents do a lot of the building. I treat them like fast junior engineers. They n",
-    "link": "https://dev.to/pigfox/system-schematic-how-one-engineer-runs-ai-agents-2ngj",
-    "topic": "general"
-  },
-  {
-    "title": "Onboarding a Teammate: Member Record First, Model Grant Second",
-    "desc": "<p>A new teammate reports that a team model is missing. The common reflex is to edit the model's grantee list. In a self-hosted MonkeyAI set",
-    "link": "https://dev.to/annafischer310/onboarding-a-teammate-member-record-first-model-grant-second-26ba",
-    "topic": "general"
-  },
-  {
-    "title": "The WhatsApp INR Billing Deadline: Is Your Lead Alert Bridge About to Go Silent?",
-    "desc": "<p>A customer fills in your website form. Your automation catches it, and within seconds your sales executive gets a WhatsApp alert. It has ",
-    "link": "https://dev.to/instachime/the-whatsapp-inr-billing-deadline-is-your-lead-alert-bridge-about-to-go-silent-30dc",
+    "title": "Alerting on a self-hosted crypto payment server: /healthz is the easy part",
+    "desc": "<p>The first monitor most people set up for a self-hosted service is an uptime check. Point something at a URL, get an email when it stops a",
+    "link": "https://dev.to/coldtill/alerting-on-a-self-hosted-crypto-payment-server-healthz-is-the-easy-part-5g3m",
     "topic": "general"
   }
 ]
