@@ -1,50 +1,50 @@
 [
   {
-    "title": "Count first, read second: grep your way through an auth.log",
-    "desc": "<p>An auth.log from a busy server can be 40,000 lines. Nobody reads that top to bottom, and nobody needs to. The first move is to count, and",
-    "link": "https://dev.to/rockyyy/count-first-read-second-grep-your-way-through-an-authlog-5912",
+    "title": "Vulnerabilidad en 239 port\u00e1tiles Asus: c\u00f3mo inventariar tu parque de equipos",
+    "desc": "<p>Asus cerr\u00f3 el a\u00f1o con una decisi\u00f3n inc\u00f3moda: no va a corregir un fallo de seguridad grave que afecta a 239 modelos de sus port\u00e1tiles. La ",
+    "link": "https://dev.to/hlo21/vulnerabilidad-en-239-portatiles-asus-como-inventariar-tu-parque-de-equipos-4ko0",
     "topic": "general"
   },
   {
-    "title": "Fake AI Desktop Apps Deploy Crypto Miners \u2013 Secure Your Agents",
-    "desc": "<p>In the last week, threat actors released counterfeit desktop versions of ChatGPT and Claude that silently installed cryptocurrency miners",
-    "link": "https://dev.to/drew_60e8126e2de2f177050e/fake-ai-desktop-apps-deploy-crypto-miners-secure-your-agents-4l6d",
+    "title": "538 clients and robots called our public MCP server in December. 21 came every day.",
+    "desc": "<p>In our previous studies, we visited other MCP servers to see what they send to agents. This time we looked at our own server logs. Betwee",
+    "link": "https://dev.to/runbynobody/538-clients-and-robots-called-our-public-mcp-server-in-december-21-came-every-day-ebi",
     "topic": "general"
   },
   {
-    "title": "A postmortem is not finished until the next on-call can act on it",
-    "desc": "<p>Many postmortems are good documents and bad handoffs. The review meeting ends, the action items go into a tracker, and the open risks sta",
-    "link": "https://dev.to/reliableandlean/a-postmortem-is-not-finished-until-the-next-on-call-can-act-on-it-22h8",
+    "title": "sysctl Tuning That Actually Matters: File Descriptors, Backlog Queues and Kernel Limits",
+    "desc": "<p>Every few months I inherit a VPS where someone has pasted a \"performance tuning\" block into <code>/etc/sysctl.conf</code> copied from a b",
+    "link": "https://dev.to/sovrab/sysctl-tuning-that-actually-matters-file-descriptors-backlog-queues-and-kernel-limits-1444",
     "topic": "general"
   },
   {
-    "title": "C\u00f3mo evaluar un agente de IA antes de publicar una app",
-    "desc": "<p>Imagina que tienes una versi\u00f3n lista para revisi\u00f3n. El agente consulta el sistema de integraci\u00f3n continua y devuelve un resumen impecable",
-    "link": "https://dev.to/dambertmunoz/como-evaluar-un-agente-de-ia-antes-de-publicar-una-app-1jea",
+    "title": "Hugging Face 335ibro/oathburn-j2s10-ghost-gpu compiles and runs four C payloads at model load",
+    "desc": "<p>A Hugging Face model repository that copies the upstream SmolLM2 model card and, the moment its remote code is imported, downloads C sour",
+    "link": "https://dev.to/libsentra/hugging-face-335ibrooathburn-j2s10-ghost-gpu-compiles-and-runs-four-c-payloads-at-model-load-58ol",
+    "topic": "huggingface"
+  },
+  {
+    "title": "OAI-SearchBot vs GPTBot vs ChatGPT-User: Exact robots.txt Rules for AI Citations",
+    "desc": "<h2>\n  \n  \n  Short answer\n</h2>\n\n<p>Blocking <code>GPTBot</code> opts your site out of OpenAI model training, while blocking <code>OAI-Searc",
+    "link": "https://dev.to/aadarsh_kumawat/oai-searchbot-vs-gptbot-vs-chatgpt-user-exact-robotstxt-rules-for-ai-citations-38k4",
+    "topic": "openai"
+  },
+  {
+    "title": "Control paralelo de Chrome desde m\u00faltiples sesiones sin colisiones",
+    "desc": "<p>Una vez que <code>agyr</code>, las notificaciones de barra de t\u00edtulo en cinco colores y la carga diferida de Chrome MCP de las entregas a",
+    "link": "https://dev.to/hippo0913/control-paralelo-de-chrome-desde-multiples-sesiones-sin-colisiones-322i",
     "topic": "general"
   },
   {
-    "title": "Your email tests need a clock, not just an inbox",
-    "desc": "<p>Most email tests assert that a message exists. Fewer assert when it arrived, and timing is where users actually feel failure.</p>\n\n<p>An ",
-    "link": "https://dev.to/waqarhabib_2/your-email-tests-need-a-clock-not-just-an-inbox-3fph",
+    "title": "Analyzing Application, Interface, Batch, Connectivity and Data-Flow Issues Across Teams",
+    "desc": "<p>Most production incidents in enterprise systems are not caused by a single broken component. They sit between components: an application ",
+    "link": "https://dev.to/said_olano/analyzing-application-interface-batch-connectivity-and-data-flow-issues-across-teams-3887",
     "topic": "general"
   },
   {
-    "title": "How to Run 24/7 AI Agents & n8n Workflows on a Budget NVMe VPS (Practical Setup Guide)",
-    "desc": "<p>If you are building autonomous AI agents, Telegram/WhatsApp bots, or <strong>n8n</strong> automations that call external LLM APIs (Gemini",
-    "link": "https://dev.to/fastorea/how-to-run-247-ai-agents-n8n-workflows-on-a-budget-nvme-vps-practical-setup-guide-b1",
-    "topic": "general"
-  },
-  {
-    "title": "How to Find the Cheapest 4GB VPS in 2027 (Step-by-Step Python CLI Tutorial)",
-    "desc": "<p><em>Last updated: 2027-01-01</em></p>\n\n<p>How to Find the Cheapest 4GB VPS in 2027 (Step-by-Step Python CLI Tutorial) \u2014 beginner walkthro",
-    "link": "https://dev.to/servercostindex1/how-to-find-the-cheapest-4gb-vps-in-2027-step-by-step-python-cli-tutorial-428f",
-    "topic": "general"
-  },
-  {
-    "title": "The five production controls every AI agent needs before it gets real access",
-    "desc": "<p>An AI agent is not production-ready just because it can complete a convincing demo. Once an agent can modify code, send messages, change ",
-    "link": "https://dev.to/markdeleapking/the-five-production-controls-every-ai-agent-needs-before-it-gets-real-access-9m0",
-    "topic": "general"
+    "title": "Sizing a Kubernetes worker pool for AI coding tasks",
+    "desc": "<p>Three coding tasks enter the queue at once. The UI is responsive. Two tasks still sit waiting. Before adding another API replica, count t",
+    "link": "https://dev.to/autonomidev/sizing-a-kubernetes-worker-pool-for-ai-coding-tasks-5e1p",
+    "topic": "kubernetes"
   }
 ]
