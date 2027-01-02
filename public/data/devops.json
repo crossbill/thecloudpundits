@@ -1,50 +1,50 @@
 [
   {
-    "title": "Why my container ignored the shutdown signal I sent it",
-    "desc": "<p>I restart containers for a living and had never once checked what actually happens when one of them doesn't cooperate. I assumed a plain ",
-    "link": "https://dev.to/alexgeorgiev17/why-my-container-ignored-the-shutdown-signal-i-sent-it-5h7i",
-    "topic": "docker"
-  },
-  {
-    "title": "Spotting live Ollama and vLLM models on production hosts without touching GPUs",
-    "desc": "<p>Outbound proxy logs catch calls to <code>api.openai.com</code> and <code>api.anthropic.com</code>. They see nothing when a service talks ",
-    "link": "https://dev.to/karon_sh/spotting-live-ollama-and-vllm-models-on-production-hosts-without-touching-gpus-lm2",
+    "title": "Why 300-Page AI Policies Fail: Building a 3-Stage Local Credential Guard (Regex + OpenVINO + mitmproxy)",
+    "desc": "<p>Every enterprise I talk to seems stuck between two broken extremes when it comes to AI coding tools:</p>\n\n<ol>\n<li>\n<strong>The 300-page ",
+    "link": "https://dev.to/efstathios_efstathiou_299/why-300-page-ai-policies-fail-building-a-3-stage-local-credential-guard-regex-openvino--5gp8",
     "topic": "general"
   },
   {
-    "title": "MonkeyAI Model Missing in the Client? A Triage Table",
-    "desc": "<p>A teammate signs in to the client and reports that the team model is missing from the picker. Before editing grants, separate three obser",
-    "link": "https://dev.to/jonasnowak762/monkeyai-model-missing-in-the-client-a-triage-table-cha",
+    "title": "What 16,577 One-Star Developer Reviews Taught Us About MCP Parameter Coercion and Local IDE Tools",
+    "desc": "<p>When building developer tools, most indie teams guess what stops engineers from adopting or paying for a tool. Instead of guessing, we an",
+    "link": "https://dev.to/gojoshua8282/what-16577-one-star-developer-reviews-taught-us-about-mcp-parameter-coercion-and-local-ide-tools-3dbh",
     "topic": "general"
   },
   {
-    "title": "Readers told me what my code reviewer was missing. I built it, re-ran the real PRs, and they found 11 more problems",
-    "desc": "<p>Two posts ago I ran my code reviewer on six Apache pull requests. Last time it was eight more. Both posts got comments from people who ru",
-    "link": "https://dev.to/isabitech/readers-told-me-what-my-code-reviewer-was-missing-i-built-it-re-ran-the-real-prs-and-they-found-1a3j",
+    "title": "Stop Overpaying for Cloud Backups",
+    "desc": "<p>Most small teams treat backups as a simple checkbox. You turn them on, you forget about them, and you pay the monthly fee. But for a lean",
+    "link": "https://dev.to/malikjefferson261/stop-overpaying-for-cloud-backups-17pc",
     "topic": "general"
   },
   {
-    "title": "The Cloud Is Not Someone Else's Computer: Shared Responsibility, Landing Zones, and the Architecture of Trust on AWS and Azure",
-    "desc": "<p><em>Why cloud security failures are rarely cloud failures \u2014 and why the most important cloud architecture decision happens before the fir",
-    "link": "https://dev.to/mohammadshafaquearif/the-cloud-is-not-someone-elses-computer-shared-responsibility-landing-zones-and-the-pp4",
-    "topic": "aws"
-  },
-  {
-    "title": "MonkeyAI: Why Isn't This Model in One Member's Picker?",
-    "desc": "<p>Suppose a teammate reports that a model is missing from the conversation picker even though someone believed the model was enabled and gr",
-    "link": "https://dev.to/rachelcooper58/monkeyai-why-isnt-this-model-in-one-members-picker-546d",
+    "title": "4 Air-Gapped <100 KB 2027 Compliance Auditors: FDA 524B (7.5ms), CNSA 2.0 PQC (8.9ms), EU CBAM/Battery (6.98ms), UCP600 (7ms)",
+    "desc": "<p>Four mandatory 2027 regulatory enforcement gates now block product clearance, customs entry, and export settlement when machine-readable ",
+    "link": "https://dev.to/physmatlab/4-air-gapped-100-kb-2027-compliance-auditors-fda-524b-75ms-cnsa-20-pqc-89ms-eu-1iie",
     "topic": "general"
   },
   {
-    "title": "Hidden Call Home: What a Toy Phone on Amazon Taught Me About Supply\u2011Chain Security",
-    "desc": "<h2>\n  \n  \n  1. What was released / announced\n</h2>\n\n<p>Earlier this week a popular <strong>$9 \u201ctalk\u2011around\u2011the\u2011clock\u201d toy phone</strong> on",
-    "link": "https://dev.to/naveenmalothu/hidden-call-home-what-a-toy-phone-on-amazon-taught-me-about-supply-chain-security-1jf4",
+    "title": "Q1 2027 Cybersecurity Training Budget & Lab Matcher: Comparing 17 Platforms Against 9,249 Live Roles",
+    "desc": "<p>Q1 training budgets and headcount approvals unlock Monday, January 4. Before spending $300 to $1,500 of a self-funded or employer-reimbur",
+    "link": "https://dev.to/cyberjobscc/q1-2027-cybersecurity-training-budget-lab-matcher-comparing-17-platforms-against-9249-live-roles-2hla",
     "topic": "secops"
   },
   {
-    "title": "Automating SAP PI/PO 2027 Migration Docs & CPILint Governance Inside Confluence and Jira",
-    "desc": "<p>As SAP Process Orchestration (PI/PO) 7.5 approaches its 2027 end-of-maintenance deadline, enterprise integration teams face a massive doc",
-    "link": "https://dev.to/syncforgecloud/automating-sap-pipo-2027-migration-docs-cpilint-governance-inside-confluence-and-jira-1dp7",
+    "title": "Validating LLM Action-Boundary Fixtures with JSON Schema in Promptfoo CI",
+    "desc": "<p>Most LLM evaluation setups focus heavily on answer quality or tone. When you are testing security and compliance workflows, the harder fa",
+    "link": "https://dev.to/lucky162k/validating-llm-action-boundary-fixtures-with-json-schema-in-promptfoo-ci-3hc5",
+    "topic": "general"
+  },
+  {
+    "title": "WP-Cron Not Running? Diagnose WordPress Scheduled Tasks Before Changing the Server",
+    "desc": "<p><em>A practical WP-CLI and Linux workflow to distinguish missing cron triggers, blocked loopbacks, failing callbacks, and WooCommerce Act",
+    "link": "https://dev.to/olvy/wp-cron-not-running-diagnose-wordpress-scheduled-tasks-before-changing-the-server-alo",
+    "topic": "general"
+  },
+  {
+    "title": "Malicious npm packages and leaked API keys threaten AI agents",
+    "desc": "<p>A fake Web3 accelerator slipped malicious npm packages into the AI\u2011credit pipeline, while a legacy console exposed the API keys that powe",
+    "link": "https://dev.to/drew_60e8126e2de2f177050e/malicious-npm-packages-and-leaked-api-keys-threaten-ai-agents-1o14",
     "topic": "general"
   }
 ]
