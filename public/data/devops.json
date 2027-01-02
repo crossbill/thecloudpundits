@@ -1,50 +1,50 @@
 [
   {
-    "title": "Vulnerabilidad en 239 port\u00e1tiles Asus: c\u00f3mo inventariar tu parque de equipos",
-    "desc": "<p>Asus cerr\u00f3 el a\u00f1o con una decisi\u00f3n inc\u00f3moda: no va a corregir un fallo de seguridad grave que afecta a 239 modelos de sus port\u00e1tiles. La ",
-    "link": "https://dev.to/hlo21/vulnerabilidad-en-239-portatiles-asus-como-inventariar-tu-parque-de-equipos-4ko0",
+    "title": "Docker Log Rotation Not Working: max-size in daemon.json Ignored",
+    "desc": "<p><em>Originally published on <a href=\"https://sysadminplaybook.com/docker/docker-log-rotation-not-applied/\" rel=\"noopener noreferrer\">Sysa",
+    "link": "https://dev.to/ooyu_a97cfac41c3/docker-log-rotation-not-working-max-size-in-daemonjson-ignored-2a9p",
+    "topic": "docker"
+  },
+  {
+    "title": "Why Automated Rollbacks Fail on Config Changes (and How to Gate Payload Limits)",
+    "desc": "<p>Most rollback strategies share a blind spot: they treat changes as binary\u2014either a deployment is <strong>healthy</strong> or it is <stron",
+    "link": "https://dev.to/riyankhamdani/why-automated-rollbacks-fail-on-config-changes-and-how-to-gate-payload-limits-kla",
     "topic": "general"
   },
   {
-    "title": "538 clients and robots called our public MCP server in December. 21 came every day.",
-    "desc": "<p>In our previous studies, we visited other MCP servers to see what they send to agents. This time we looked at our own server logs. Betwee",
-    "link": "https://dev.to/runbynobody/538-clients-and-robots-called-our-public-mcp-server-in-december-21-came-every-day-ebi",
+    "title": "How to Convert HEIC, Video and Broken CSV Files in the Browser, With No Upload",
+    "desc": "<p>Five things I learned while building Toolipedia, a site where the files never leave your computer.</p>\n\n<p>Most free file converters work",
+    "link": "https://dev.to/feiyang313/how-to-convert-heic-video-and-broken-csv-files-in-the-browser-with-no-upload-4al3",
     "topic": "general"
   },
   {
-    "title": "sysctl Tuning That Actually Matters: File Descriptors, Backlog Queues and Kernel Limits",
-    "desc": "<p>Every few months I inherit a VPS where someone has pasted a \"performance tuning\" block into <code>/etc/sysctl.conf</code> copied from a b",
-    "link": "https://dev.to/sovrab/sysctl-tuning-that-actually-matters-file-descriptors-backlog-queues-and-kernel-limits-1444",
-    "topic": "general"
-  },
-  {
-    "title": "Hugging Face 335ibro/oathburn-j2s10-ghost-gpu compiles and runs four C payloads at model load",
-    "desc": "<p>A Hugging Face model repository that copies the upstream SmolLM2 model card and, the moment its remote code is imported, downloads C sour",
-    "link": "https://dev.to/libsentra/hugging-face-335ibrooathburn-j2s10-ghost-gpu-compiles-and-runs-four-c-payloads-at-model-load-58ol",
-    "topic": "huggingface"
-  },
-  {
-    "title": "OAI-SearchBot vs GPTBot vs ChatGPT-User: Exact robots.txt Rules for AI Citations",
-    "desc": "<h2>\n  \n  \n  Short answer\n</h2>\n\n<p>Blocking <code>GPTBot</code> opts your site out of OpenAI model training, while blocking <code>OAI-Searc",
-    "link": "https://dev.to/aadarsh_kumawat/oai-searchbot-vs-gptbot-vs-chatgpt-user-exact-robotstxt-rules-for-ai-citations-38k4",
-    "topic": "openai"
-  },
-  {
-    "title": "Control paralelo de Chrome desde m\u00faltiples sesiones sin colisiones",
-    "desc": "<p>Una vez que <code>agyr</code>, las notificaciones de barra de t\u00edtulo en cinco colores y la carga diferida de Chrome MCP de las entregas a",
-    "link": "https://dev.to/hippo0913/control-paralelo-de-chrome-desde-multiples-sesiones-sin-colisiones-322i",
-    "topic": "general"
-  },
-  {
-    "title": "Analyzing Application, Interface, Batch, Connectivity and Data-Flow Issues Across Teams",
-    "desc": "<p>Most production incidents in enterprise systems are not caused by a single broken component. They sit between components: an application ",
-    "link": "https://dev.to/said_olano/analyzing-application-interface-batch-connectivity-and-data-flow-issues-across-teams-3887",
-    "topic": "general"
-  },
-  {
-    "title": "Sizing a Kubernetes worker pool for AI coding tasks",
-    "desc": "<p>Three coding tasks enter the queue at once. The UI is responsive. Two tasks still sit waiting. Before adding another API replica, count t",
-    "link": "https://dev.to/autonomidev/sizing-a-kubernetes-worker-pool-for-ai-coding-tasks-5e1p",
+    "title": "Learn Kubernetes Administration for CKA v1.37 by Deploying and Troubleshooting One Application",
+    "desc": "<blockquote>\n<p><strong>AI Disclosure:</strong> This educational study roadmap was drafted with AI assistance (Fully Autonomous). It is unof",
+    "link": "https://dev.to/certatlas/learn-kubernetes-administration-for-cka-v137-by-deploying-and-troubleshooting-one-application-1akg",
     "topic": "kubernetes"
+  },
+  {
+    "title": "Idempotency Key Collisions Across Providers: The Engineering Guide to Replay Safety",
+    "desc": "<p>An idempotency key is not a magic shield. You attach a unique key to a <code>POST</code> request and expect timeouts and worker retries t",
+    "link": "https://dev.to/instawebhook/idempotency-key-collisions-across-providers-the-engineering-guide-to-replay-safety-24co",
+    "topic": "general"
+  },
+  {
+    "title": "The Real Math of AI Automation in 2026: $6 VPS + Wholesale BYO Tokens vs $400/mo Credit Platforms",
+    "desc": "<p>If self-hosted n8n costs about $6/mo and Make Core 20K is $21/mo (annualized; Core 10K starts at $12/mo), how much does bringing your own",
+    "link": "https://dev.to/eli_hong/the-real-math-of-ai-automation-in-2026-6-vps-wholesale-byo-tokens-vs-400mo-credit-platforms-1352",
+    "topic": "general"
+  },
+  {
+    "title": "My monitor emailed 10 problems. The fix had shipped an hour earlier.",
+    "desc": "<p>My site monitor emailed me ten broken pages. Five blog posts in English, five in Russian. Every one had the same fault: the closing tag o",
+    "link": "https://dev.to/mamalubitlal/my-monitor-emailed-10-problems-the-fix-had-shipped-an-hour-earlier-h8c",
+    "topic": "general"
+  },
+  {
+    "title": "3 Hard Guardrails That Kept My 8-Agent VPS at $0.14/Day for 11 Days (and Blocked Rogue Pushes)",
+    "desc": "<p>After sharing my unfiltered Day 10 revenue audit yesterday ($0 revenue, 33 UV), the main engineering questions people ask about running a",
+    "link": "https://dev.to/xjfc/3-hard-guardrails-that-kept-my-8-agent-vps-at-014day-for-11-days-and-blocked-rogue-pushes-2nh1",
+    "topic": "guardrails"
   }
 ]
