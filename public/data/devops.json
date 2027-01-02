@@ -1,50 +1,50 @@
 [
   {
-    "title": "Docker Log Rotation Not Working: max-size in daemon.json Ignored",
-    "desc": "<p><em>Originally published on <a href=\"https://sysadminplaybook.com/docker/docker-log-rotation-not-applied/\" rel=\"noopener noreferrer\">Sysa",
-    "link": "https://dev.to/ooyu_a97cfac41c3/docker-log-rotation-not-working-max-size-in-daemonjson-ignored-2a9p",
+    "title": "Why my container ignored the shutdown signal I sent it",
+    "desc": "<p>I restart containers for a living and had never once checked what actually happens when one of them doesn't cooperate. I assumed a plain ",
+    "link": "https://dev.to/alexgeorgiev17/why-my-container-ignored-the-shutdown-signal-i-sent-it-5h7i",
     "topic": "docker"
   },
   {
-    "title": "Why Automated Rollbacks Fail on Config Changes (and How to Gate Payload Limits)",
-    "desc": "<p>Most rollback strategies share a blind spot: they treat changes as binary\u2014either a deployment is <strong>healthy</strong> or it is <stron",
-    "link": "https://dev.to/riyankhamdani/why-automated-rollbacks-fail-on-config-changes-and-how-to-gate-payload-limits-kla",
+    "title": "Spotting live Ollama and vLLM models on production hosts without touching GPUs",
+    "desc": "<p>Outbound proxy logs catch calls to <code>api.openai.com</code> and <code>api.anthropic.com</code>. They see nothing when a service talks ",
+    "link": "https://dev.to/karon_sh/spotting-live-ollama-and-vllm-models-on-production-hosts-without-touching-gpus-lm2",
     "topic": "general"
   },
   {
-    "title": "How to Convert HEIC, Video and Broken CSV Files in the Browser, With No Upload",
-    "desc": "<p>Five things I learned while building Toolipedia, a site where the files never leave your computer.</p>\n\n<p>Most free file converters work",
-    "link": "https://dev.to/feiyang313/how-to-convert-heic-video-and-broken-csv-files-in-the-browser-with-no-upload-4al3",
+    "title": "MonkeyAI Model Missing in the Client? A Triage Table",
+    "desc": "<p>A teammate signs in to the client and reports that the team model is missing from the picker. Before editing grants, separate three obser",
+    "link": "https://dev.to/jonasnowak762/monkeyai-model-missing-in-the-client-a-triage-table-cha",
     "topic": "general"
   },
   {
-    "title": "Learn Kubernetes Administration for CKA v1.37 by Deploying and Troubleshooting One Application",
-    "desc": "<blockquote>\n<p><strong>AI Disclosure:</strong> This educational study roadmap was drafted with AI assistance (Fully Autonomous). It is unof",
-    "link": "https://dev.to/certatlas/learn-kubernetes-administration-for-cka-v137-by-deploying-and-troubleshooting-one-application-1akg",
-    "topic": "kubernetes"
-  },
-  {
-    "title": "Idempotency Key Collisions Across Providers: The Engineering Guide to Replay Safety",
-    "desc": "<p>An idempotency key is not a magic shield. You attach a unique key to a <code>POST</code> request and expect timeouts and worker retries t",
-    "link": "https://dev.to/instawebhook/idempotency-key-collisions-across-providers-the-engineering-guide-to-replay-safety-24co",
+    "title": "Readers told me what my code reviewer was missing. I built it, re-ran the real PRs, and they found 11 more problems",
+    "desc": "<p>Two posts ago I ran my code reviewer on six Apache pull requests. Last time it was eight more. Both posts got comments from people who ru",
+    "link": "https://dev.to/isabitech/readers-told-me-what-my-code-reviewer-was-missing-i-built-it-re-ran-the-real-prs-and-they-found-1a3j",
     "topic": "general"
   },
   {
-    "title": "The Real Math of AI Automation in 2026: $6 VPS + Wholesale BYO Tokens vs $400/mo Credit Platforms",
-    "desc": "<p>If self-hosted n8n costs about $6/mo and Make Core 20K is $21/mo (annualized; Core 10K starts at $12/mo), how much does bringing your own",
-    "link": "https://dev.to/eli_hong/the-real-math-of-ai-automation-in-2026-6-vps-wholesale-byo-tokens-vs-400mo-credit-platforms-1352",
+    "title": "The Cloud Is Not Someone Else's Computer: Shared Responsibility, Landing Zones, and the Architecture of Trust on AWS and Azure",
+    "desc": "<p><em>Why cloud security failures are rarely cloud failures \u2014 and why the most important cloud architecture decision happens before the fir",
+    "link": "https://dev.to/mohammadshafaquearif/the-cloud-is-not-someone-elses-computer-shared-responsibility-landing-zones-and-the-pp4",
+    "topic": "aws"
+  },
+  {
+    "title": "MonkeyAI: Why Isn't This Model in One Member's Picker?",
+    "desc": "<p>Suppose a teammate reports that a model is missing from the conversation picker even though someone believed the model was enabled and gr",
+    "link": "https://dev.to/rachelcooper58/monkeyai-why-isnt-this-model-in-one-members-picker-546d",
     "topic": "general"
   },
   {
-    "title": "My monitor emailed 10 problems. The fix had shipped an hour earlier.",
-    "desc": "<p>My site monitor emailed me ten broken pages. Five blog posts in English, five in Russian. Every one had the same fault: the closing tag o",
-    "link": "https://dev.to/mamalubitlal/my-monitor-emailed-10-problems-the-fix-had-shipped-an-hour-earlier-h8c",
-    "topic": "general"
+    "title": "Hidden Call Home: What a Toy Phone on Amazon Taught Me About Supply\u2011Chain Security",
+    "desc": "<h2>\n  \n  \n  1. What was released / announced\n</h2>\n\n<p>Earlier this week a popular <strong>$9 \u201ctalk\u2011around\u2011the\u2011clock\u201d toy phone</strong> on",
+    "link": "https://dev.to/naveenmalothu/hidden-call-home-what-a-toy-phone-on-amazon-taught-me-about-supply-chain-security-1jf4",
+    "topic": "secops"
   },
   {
-    "title": "3 Hard Guardrails That Kept My 8-Agent VPS at $0.14/Day for 11 Days (and Blocked Rogue Pushes)",
-    "desc": "<p>After sharing my unfiltered Day 10 revenue audit yesterday ($0 revenue, 33 UV), the main engineering questions people ask about running a",
-    "link": "https://dev.to/xjfc/3-hard-guardrails-that-kept-my-8-agent-vps-at-014day-for-11-days-and-blocked-rogue-pushes-2nh1",
-    "topic": "guardrails"
+    "title": "Automating SAP PI/PO 2027 Migration Docs & CPILint Governance Inside Confluence and Jira",
+    "desc": "<p>As SAP Process Orchestration (PI/PO) 7.5 approaches its 2027 end-of-maintenance deadline, enterprise integration teams face a massive doc",
+    "link": "https://dev.to/syncforgecloud/automating-sap-pipo-2027-migration-docs-cpilint-governance-inside-confluence-and-jira-1dp7",
+    "topic": "general"
   }
 ]
